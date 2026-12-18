@@ -1,0 +1,1051 @@
+{
+	autofocus_id: "344F4FF28BDFECEF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ars_nouveau"
+	group: "1E6B9A0C4D2F7853"
+	icon: "ars_nouveau:novice_spell_book"
+	id: "7A553E3B69EFB2B5"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"&dArs Nouveau&r lets you build your own spells out of &eglyphs&r: a form (how it is cast), effects (what it does) and augments (tweaks)."
+				""
+				"The &eWorn Notebook&r is the mod's guidebook. Keep it handy: every block and ritual has a page."
+			]
+			icon: "ars_nouveau:worn_notebook"
+			id: "344F4FF28BDFECEF"
+			rewards: [
+				{
+					count: 8
+					id: "6079C48AD419CD28"
+					item: "minecraft:amethyst_shard"
+					type: "item"
+				}
+				{
+					id: "3440819F8D52B80C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "A magic you design"
+			tasks: [
+				{
+					id: "2B34FAAF5A065D44"
+					item: "ars_nouveau:worn_notebook"
+					type: "item"
+				}
+			]
+			title: "Ars Nouveau"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"344F4FF28BDFECEF"
+			]
+			description: [
+				"Build an &eImbuement Chamber&r and put amethyst or lapis inside. It slowly gathers source by itself and turns the item into a &eSource Gem&r."
+				""
+				"Source gems go into almost every Ars recipe."
+			]
+			id: "743C2F7D3AE1F101"
+			rewards: [
+				{
+					count: 4
+					id: "199FB06D4FD549B3"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Magic, crystallised"
+			tasks: [
+				{
+					id: "1E0A4D403AA77F40"
+					item: "ars_nouveau:imbuement_chamber"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "3BFC4634F843A4F7"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			title: "Source Gems"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"743C2F7D3AE1F101"
+			]
+			description: [
+				"A &eSource Jar&r stores source made by nearby &eSourcelinks&r. Machines like the Imbuement Chamber and Enchanting Apparatus pull from jars to work faster."
+			]
+			id: "0F555780AF99DD8E"
+			rewards: [
+				{
+					id: "7B801629E5C9F27C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Storing magic"
+			tasks: [
+				{
+					id: "140BC78BC29039A9"
+					item: "ars_nouveau:source_jar"
+					type: "item"
+				}
+			]
+			title: "Bottled Source"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"0F555780AF99DD8E"
+			]
+			description: [
+				"Each sourcelink turns something into source:"
+				"&eAgronomic&r - growing crops and trees"
+				"&eVolcanic&r - burning fuel"
+				"&eMycelial&r - food"
+				"&eVitalic&r - animals breeding and mobs dying"
+				"&eAlchemical&r - potions"
+				""
+				"Build whichever suits your base."
+			]
+			icon: "ars_nouveau:agronomic_sourcelink"
+			id: "020B2ADE12221338"
+			rewards: [
+				{
+					count: 4
+					id: "78EFAA775557F840"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			subtitle: "Pick your sourcelink"
+			tasks: [
+				{
+					id: "259C48CF39E42C22"
+					item: "ars_nouveau:agronomic_sourcelink"
+					type: "item"
+				}
+			]
+			title: "Making Source"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"020B2ADE12221338"
+			]
+			description: [
+				"&eSource Relays&r carry source between jars across your base. Link them with the &eDominion Wand&r: click one, then the other."
+			]
+			id: "4E0D495164A514E5"
+			rewards: [
+				{
+					id: "3399B8BB75B0B72C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Relays and the Dominion Wand"
+			tasks: [
+				{
+					count: 2L
+					id: "44F086AA5A8C8208"
+					item: "ars_nouveau:relay"
+					type: "item"
+				}
+				{
+					id: "27A1705816A17888"
+					item: "ars_nouveau:dominion_wand"
+					type: "item"
+				}
+			]
+			title: "Source on the Move"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4E0D495164A514E5"
+			]
+			description: [
+				"&ePotion Jars&r hold potions as a fluid; a &ePotion Melder&r combines two potions into one with both effects. Feed them to an Alchemical Sourcelink for source."
+			]
+			id: "3A2E8A69E0296B63"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "53F11986E7118921"
+					item: "minecraft:nether_wart"
+					type: "item"
+				}
+			]
+			subtitle: "Jars of potions"
+			tasks: [
+				{
+					id: "44D08B67C088C3A9"
+					item: "ars_nouveau:potion_jar"
+					type: "item"
+				}
+				{
+					id: "2A15B286244BA7BF"
+					item: "ars_nouveau:potion_melder"
+					type: "item"
+				}
+			]
+			title: "Potion Brewing"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"344F4FF28BDFECEF"
+			]
+			description: [
+				"Craft a &eNovice Spell Book&r and open its spell screen with the &eOpen Book&r key (look under Ars Nouveau in Controls)."
+				""
+				"A simple first spell: &eProjectile&r + &eBreak&r. It flies off and breaks the block it hits. Every spell costs mana; your mana bar shows how much you have."
+			]
+			id: "5F7B4DADBDF214E5"
+			rewards: [
+				{
+					id: "2B25075F5DA9EA79"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Your first spell book"
+			tasks: [
+				{
+					id: "4F358CEAC397E1B1"
+					item: "ars_nouveau:novice_spell_book"
+					type: "item"
+				}
+			]
+			title: "Spellcaster"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5F7B4DADBDF214E5"
+				"743C2F7D3AE1F101"
+			]
+			description: [
+				"Use your spell book on a &eScribes Table&r to see every glyph. Pick one, throw the listed items on the table, and it unlocks for a few levels of XP."
+			]
+			id: "4D843D873B295403"
+			rewards: [
+				{
+					count: 8
+					id: "3A9D1E161BA6D6E9"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			subtitle: "Learn new spells"
+			tasks: [
+				{
+					id: "4E831D5E70ADA7FB"
+					item: "ars_nouveau:scribes_table"
+					type: "item"
+				}
+			]
+			title: "Glyph Crafting"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4D843D873B295403"
+			]
+			description: [
+				"Try a few different glyphs. &eTouch&r casts on what you click, &eSelf&r casts on you, &eLight&r places a magic light, &eHeal&r... heals. Combine them however you like!"
+			]
+			icon: "ars_nouveau:glyph_projectile"
+			id: "5EA02452D7171F78"
+			rewards: [
+				{
+					id: "3D8CD0E3BB53E6CC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Collect some glyphs"
+			tasks: [
+				{
+					id: "42E2DD59CACE6A06"
+					item: "ars_nouveau:glyph_touch"
+					type: "item"
+				}
+				{
+					id: "18A9803562715371"
+					item: "ars_nouveau:glyph_harm"
+					type: "item"
+				}
+				{
+					id: "0126AD9D0F81B4DA"
+					item: "ars_nouveau:glyph_light"
+					type: "item"
+				}
+			]
+			title: "Mix and Match"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4D843D873B295403"
+				"0F555780AF99DD8E"
+			]
+			description: [
+				"The &eEnchanting Apparatus&r sits on an &eArcane Core&r with &eArcane Pedestals&r around it. Put ingredients on the pedestals and the main item in the apparatus, then give it a moment and some source."
+			]
+			id: "0B761E70124343AB"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3360CDBAF4A91857"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "The heart of Ars crafting"
+			tasks: [
+				{
+					id: "40D8F09F15389D9B"
+					item: "ars_nouveau:enchanting_apparatus"
+					type: "item"
+				}
+				{
+					id: "32BA96E3FE60E898"
+					item: "ars_nouveau:arcane_core"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6C87478E2C06F756"
+					item: "ars_nouveau:arcane_pedestal"
+					type: "item"
+				}
+			]
+			title: "Enchanting Apparatus"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0B761E70124343AB"
+			]
+			description: [
+				"The &eApprentice Spell Book&r unlocks tier two glyphs. Upgrading keeps all the glyphs and spells you already had."
+			]
+			id: "37D629A0CE87D2F9"
+			rewards: [
+				{
+					count: 8
+					id: "6C7C7F00CD31DB78"
+					item: "ars_nouveau:source_gem"
+					type: "item"
+				}
+			]
+			subtitle: "Tier 2 spells"
+			tasks: [
+				{
+					id: "0E991C7DCC375CEC"
+					item: "ars_nouveau:apprentice_spell_book"
+					type: "item"
+				}
+			]
+			title: "Apprentice"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"37D629A0CE87D2F9"
+			]
+			description: [
+				"The &eArchmage Spell Book&r unlocks the most powerful glyphs. You are a real wizard now!"
+			]
+			id: "4A38BBF5B8EC6C10"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003B49A8F56F22D"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "682EC0259D7A8D4D"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "The full spell library"
+			tasks: [
+				{
+					id: "6C13F3C12B2E738D"
+					item: "ars_nouveau:archmage_spell_book"
+					type: "item"
+				}
+			]
+			title: "Archmage"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4A38BBF5B8EC6C10"
+			]
+			description: [
+				"The &eEnchanter's Sword&r casts its inscribed spell on whatever it hits, and the &eSpell Bow&r turns arrows into spell arrows. Inscribe them at the Scribes Table."
+			]
+			icon: "ars_nouveau:enchanters_sword"
+			id: "387DA3E304E8ADCF"
+			optional: true
+			rewards: [
+				{
+					id: "208F9F0BE1BAADBA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Magic weapons"
+			tasks: [
+				{
+					id: "506DEE7788C90545"
+					item: "ars_nouveau:enchanters_sword"
+					type: "item"
+				}
+				{
+					id: "79013574CED73F92"
+					item: "ars_nouveau:spell_bow"
+					type: "item"
+				}
+			]
+			title: "Spellblade"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0B761E70124343AB"
+			]
+			description: [
+				"Craft magebloom seeds in the Enchanting Apparatus and plant them. Mageblooms boost Agronomic Sourcelinks while they grow, and give &eMagebloom Fiber&r for armor and threads."
+			]
+			id: "05E8BFBE8B52FF91"
+			rewards: [
+				{
+					count: 8
+					id: "455F774BA05B64B3"
+					item: "ars_nouveau:magebloom_fiber"
+					type: "item"
+				}
+			]
+			subtitle: "A very magic flower"
+			tasks: [
+				{
+					count: 4L
+					id: "31F523E7CF6EBCCC"
+					item: "ars_nouveau:magebloom"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1D36CB8341863B30"
+					item: "ars_nouveau:magebloom_fiber"
+					type: "item"
+				}
+			]
+			title: "Magebloom"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"05E8BFBE8B52FF91"
+			]
+			description: [
+				"Ars has three armor sets: &eSorcerer&r (mana and spells), &eArcanist&r (balanced) and &eBattlemage&r (tough). Each piece raises your max mana and regen. Make a full set of whichever you like."
+			]
+			icon: "ars_nouveau:sorcerer_robes"
+			id: "3F390C972E966332"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "24FBBCC3E6AC169F"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Mage robes"
+			tasks: [
+				{
+					id: "7ABC96E25C5BD092"
+					title: "Robed up"
+					type: "checkmark"
+				}
+			]
+			title: "Dress the Part"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3F390C972E966332"
+			]
+			description: [
+				"&eThreads&r slot into your magic armor for perks like spell power, extra mana, gliding or repairing. Upgrade the armor at the apparatus to unlock more thread slots."
+			]
+			icon: "ars_nouveau:blank_thread"
+			id: "79760896C68F442B"
+			rewards: [
+				{
+					id: "0280353A6B9A1342"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Armor perks"
+			tasks: [
+				{
+					id: "44BE908A6116F929"
+					item: "ars_nouveau:blank_thread"
+					type: "item"
+				}
+				{
+					id: "4D56440990B70584"
+					item: "ars_nouveau:thread_spellpower"
+					type: "item"
+				}
+			]
+			title: "Threads of Fate"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"79760896C68F442B"
+			]
+			description: [
+				"Rings of discount make spells cheaper, and amulets boost your mana pool or regen. Worn in Curios slots."
+			]
+			id: "5DB7B5777CAFEBF3"
+			optional: true
+			rewards: [
+				{
+					id: "210633C0197A3B53"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Rings and amulets"
+			tasks: [
+				{
+					id: "248F423E0FB37D51"
+					item: "ars_nouveau:ring_of_lesser_discount"
+					type: "item"
+				}
+				{
+					id: "50EE7CB4913D99AA"
+					item: "ars_nouveau:amulet_of_mana_regen"
+					type: "item"
+				}
+			]
+			title: "Trinkets"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0B761E70124343AB"
+			]
+			description: [
+				"A &eStarbuncle&r carries items from one chest to another. Use its charm to summon it, then use the Dominion Wand to link where it takes items from and where it puts them."
+			]
+			id: "2EA6F7553F2A477F"
+			rewards: [
+				{
+					count: 16
+					id: "6604FEF935980717"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+			]
+			subtitle: "The cutest delivery service"
+			tasks: [
+				{
+					id: "407A3FD9C9B572DA"
+					item: "ars_nouveau:starbuncle_charm"
+					type: "item"
+				}
+			]
+			title: "Starby!"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2EA6F7553F2A477F"
+			]
+			description: [
+				"A &eWhirlisprig&r tends nearby plants and gathers their drops. It loves a varied garden: more kinds of plants nearby means more drops."
+			]
+			id: "3D9E068F5C5BB1AA"
+			rewards: [
+				{
+					count: 16
+					id: "268E9A34E05EFF9E"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Whirlisprig"
+			tasks: [
+				{
+					id: "71188A4B0732BA45"
+					item: "ars_nouveau:whirlisprig_charm"
+					type: "item"
+				}
+			]
+			title: "Green Thumb"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2EA6F7553F2A477F"
+			]
+			description: [
+				"A &eDrygmy&r collects drops from nearby creatures without hurting them. Put it near a mob pen and it does the rest."
+			]
+			id: "312CC708E4CF2159"
+			rewards: [
+				{
+					id: "7661ABF36F934C83"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Drygmy"
+			tasks: [
+				{
+					id: "3E3C5E5541E6DE3A"
+					item: "ars_nouveau:drygmy_charm"
+					type: "item"
+				}
+			]
+			title: "Mob Drops, Peacefully"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2EA6F7553F2A477F"
+			]
+			description: [
+				"A &eWixie&r crafts items and brews potions for a little source. Get its token by casting Dispel on a half-health Witch, then use the &eWixie Charm&r on a cauldron. Use the item you want on the cauldron to set the recipe; it pulls ingredients from nearby chests."
+			]
+			id: "4241209166346756"
+			rewards: [
+				{
+					id: "5AEC26A197AFF902"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Wixie"
+			tasks: [
+				{
+					id: "596134D3F4CDD666"
+					item: "ars_nouveau:wixie_charm"
+					type: "item"
+				}
+			]
+			title: "Little Brewer"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4241209166346756"
+				"6C7C506A60941082"
+			]
+			description: [
+				"Perform a &eRitual of Binding&r near a creature to get its &eBound Script&r. Use the script to make it your &efamiliar&r: it follows you and gives a bonus. Summon or dismiss it with the familiar key."
+			]
+			id: "091FC2F02E023550"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7FFA90593CF7DCE6"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "A pet that helps"
+			tasks: [
+				{
+					id: "50605BC49754AE7D"
+					item: "ars_nouveau:ritual_binding"
+					type: "item"
+				}
+				{
+					id: "522ADB5326BCBCC6"
+					item: "ars_nouveau:familiar_starbuncle"
+					type: "item"
+				}
+			]
+			title: "Familiar Friend"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2EA6F7553F2A477F"
+				"64BEDC730CDE1105"
+			]
+			description: [
+				"&eArs Creo&r links Ars and Create. The &eStarbuncle Wheel&r lets a Starbuncle run inside to make rotation. A gold block in front of the wheel makes it spin faster."
+			]
+			icon: "ars_creo:starbuncle_wheel"
+			id: "44E4FC06C6C0E258"
+			rewards: [
+				{
+					id: "5CA820C18BC6D379"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+			]
+			subtitle: "Ars Creo"
+			tasks: [
+				{
+					id: "1A6592E3D0D88E27"
+					item: "ars_creo:starbuncle_wheel"
+					type: "item"
+				}
+			]
+			title: "Hamster Power"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"0B761E70124343AB"
+			]
+			description: [
+				"A &eStorage Lectern&r lets you browse and craft from all your linked chests and &eRepositories&r in one screen. Each &eBookwyrm&r bound to it lets it link more inventories."
+			]
+			id: "5FD0C5B5E811F397"
+			optional: true
+			rewards: [
+				{
+					id: "6CA8A94CE50123CA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Lecterns and repositories"
+			tasks: [
+				{
+					id: "1E5D13AF3F1E5E99"
+					item: "ars_nouveau:storage_lectern"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "20469CDD3905C4C2"
+					item: "ars_nouveau:repository"
+					type: "item"
+				}
+			]
+			title: "Magical Storage"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"743C2F7D3AE1F101"
+			]
+			description: [
+				"&eRituals&r are one-off tablets placed on a &eRitual Brazier&r. Light it with source nearby and the ritual takes effect. Your &eWorn Notebook&r has a full page on this."
+			]
+			id: "6C7C506A60941082"
+			rewards: [
+				{
+					id: "1C0ABA70C528CC7E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Big magic, small fire"
+			tasks: [
+				{
+					id: "0A97A1862C836D2D"
+					item: "ars_nouveau:ritual_brazier"
+					type: "item"
+				}
+			]
+			title: "Ritual Brazier"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6C7C506A60941082"
+			]
+			description: [
+				"The &eRitual of Sunrise&r makes it day and the &eRitual of Moonfall&r makes it night. Cloudshaping changes the weather."
+			]
+			id: "23ABCB82A370A994"
+			rewards: [
+				{
+					id: "2556B451993D039F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Control the sky"
+			tasks: [
+				{
+					id: "7C53339E1501C8AA"
+					item: "ars_nouveau:ritual_sunrise"
+					type: "item"
+				}
+				{
+					id: "78D2B32FDE3D34A5"
+					item: "ars_nouveau:ritual_moonfall"
+					type: "item"
+				}
+			]
+			title: "Day and Night"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"23ABCB82A370A994"
+			]
+			description: [
+				"The &eRitual of Flight&r lets players near the brazier fly for a while, fuelled by source. Perfect for building tall things."
+			]
+			id: "1C9450E0EABB1044"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D1AA8C247D8043B"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Ritual of Flight"
+			tasks: [
+				{
+					id: "473DFA2CFC495FEF"
+					item: "ars_nouveau:ritual_flight"
+					type: "item"
+				}
+			]
+			title: "Take Flight"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"23ABCB82A370A994"
+			]
+			description: [
+				"The &eRituals of Fertility&r, &eHarvest&r and &eOvergrowth&r grow and gather crops and plants around the brazier."
+			]
+			icon: "ars_nouveau:ritual_harvest"
+			id: "02D253AE41783405"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "65E7D351CC4BE13C"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Grow, harvest, repeat"
+			tasks: [
+				{
+					id: "536D992D9192BE01"
+					item: "ars_nouveau:ritual_harvest"
+					type: "item"
+				}
+				{
+					id: "59BC4050A1E9195D"
+					item: "ars_nouveau:ritual_fertility"
+					type: "item"
+				}
+			]
+			title: "Farm Rituals"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6C7C506A60941082"
+			]
+			description: [
+				"A &eSpell Turret&r casts a spell whenever it gets a redstone signal, like a magic dispenser. Give it a piece of inscribed &eSpell Parchment&r with a Touch or Projectile spell. Turret + Break makes a tidy block breaker."
+			]
+			id: "428E83F4A6463F3B"
+			rewards: [
+				{
+					id: "2C0F9A670A00B538"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Automatic magic"
+			tasks: [
+				{
+					id: "1B250AE37901BA23"
+					item: "ars_nouveau:basic_spell_turret"
+					type: "item"
+				}
+			]
+			title: "Spell Turret"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"428E83F4A6463F3B"
+			]
+			description: [
+				"A &eWarp Scroll&r remembers a location and teleports you there when used (it is consumed). The &eStable Warp Scroll&r can be used again and again."
+			]
+			id: "7F426A49573876CD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5655B8B72A96DB21"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Teleport home"
+			tasks: [
+				{
+					count: 2L
+					id: "7C8E2CFA7C8F2858"
+					item: "ars_nouveau:warp_scroll"
+					type: "item"
+				}
+				{
+					id: "4763F1894324CFB2"
+					item: "ars_nouveau:stable_warp_scroll"
+					type: "item"
+				}
+			]
+			title: "Warp Scrolls"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"6C7C506A60941082"
+			]
+			description: [
+				"&eWilden&r are wild magical creatures. Hunters, Stalkers and Guardians drop horns, wings and spikes used in Ars recipes."
+			]
+			icon: "ars_nouveau:wilden_horn"
+			id: "7FC3F3EE7304FAAF"
+			rewards: [
+				{
+					id: "396217FE37587119"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "The Wilden"
+			tasks: [
+				{
+					entity: "ars_nouveau:wilden_hunter"
+					icon: "ars_nouveau:wilden_horn"
+					id: "5FCA8B0A72741F7F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ars_nouveau:wilden_stalker"
+					icon: "ars_nouveau:wilden_wing"
+					id: "27AF767909F11BF4"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ars_nouveau:wilden_guardian"
+					icon: "ars_nouveau:wilden_spike"
+					id: "5EBC07137F45AB73"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Into the Wild"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"7FC3F3EE7304FAAF"
+			]
+			description: [
+				"A Wilden summoning ritual calls the &eWilden Chimera&r, a tough mid-level boss (the notebook has the details). Tier 2 spells and gear are recommended. Beat it for a &eWilden Tribute&r. Bring friends!"
+			]
+			icon: "ars_nouveau:wilden_tribute"
+			id: "283C8A822027A114"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2CC72627D8344B09"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Boss fight!"
+			tasks: [
+				{
+					id: "47B4711005281749"
+					item: "ars_nouveau:wilden_tribute"
+					type: "item"
+				}
+			]
+			title: "The Wilden Chimera"
+			x: 8.0d
+			y: -4.5d
+		}
+	]
+	subtitle: [
+		"Write your own spells"
+	]
+	title: "Ars Nouveau"
+}

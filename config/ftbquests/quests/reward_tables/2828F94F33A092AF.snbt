@@ -1,0 +1,60 @@
+{
+	id: "2828F94F33A092AF"
+	loot_crate: {
+		color: 11566312
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "cozy_epic"
+	}
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 6
+			item: "minecraft:diamond"
+			weight: 10.0d
+		}
+		{
+			count: 2
+			item: "minecraft:netherite_scrap"
+			weight: 5.0d
+		}
+		{
+			item: "minecraft:enchanted_golden_apple"
+			weight: 3.0d
+		}
+		{
+			count: 4
+			item: "create:precision_mechanism"
+			weight: 8.0d
+		}
+		{
+			count: 16
+			item: "minecraft:emerald"
+			weight: 8.0d
+		}
+		{
+			item: "minecraft:totem_of_undying"
+			weight: 4.0d
+		}
+		{
+			count: 32
+			item: "minecraft:experience_bottle"
+			weight: 8.0d
+		}
+		{
+			count: 3
+			item: "minecraft:name_tag"
+			weight: 5.0d
+		}
+		{
+			count: 2
+			item: "minecraft:ancient_debris"
+			weight: 4.0d
+		}
+	]
+	title: "Gilded Crate"
+}

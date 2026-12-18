@@ -1,0 +1,841 @@
+{
+	autofocus_id: "14FF22FF48BD20B6"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "travel"
+	group: "3B5C83FCB565F8F8"
+	icon: "immersive_aircraft:biplane"
+	id: "711BC4E7C118D1B4"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"There is a big world out there, and a few more besides. Build a plane, sail a ship, glide off a cliff, and visit every dimension in the pack."
+			]
+			icon: "minecraft:filled_map"
+			id: "14FF22FF48BD20B6"
+			rewards: [
+				{
+					count: 2
+					id: "27F34D59E0FDC3B1"
+					item: "minecraft:map"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4512B1FD96329777"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Adventure awaits"
+			tasks: [
+				{
+					id: "557231230B761B47"
+					title: "Pack a lunch and go"
+					type: "checkmark"
+				}
+			]
+			title: "Over the Hills and Far Away"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"25C398834A500FEC"
+				"099BC5A075538599"
+				"21A7022FFA07301D"
+				"1E5265C0098852B2"
+			]
+			description: [
+				"By air, by sea and through portals: you have seen it all. Time to tell stories by the fire."
+			]
+			icon: "minecraft:globe_banner_pattern"
+			id: "3E63CC74AB2F73D1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1F29A01985D0092E"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "350FEA1116860380"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Been there, done that"
+			tasks: [
+				{
+					id: "33199FCE543BE679"
+					title: "I have seen the world"
+					type: "checkmark"
+				}
+			]
+			title: "World Traveller"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14FF22FF48BD20B6"
+			]
+			description: [
+				"Right-click a &eNature's Compass&r to pick any biome, and it will point you to the nearest one."
+			]
+			icon: "naturescompass:naturescompass"
+			id: "1269CF870A2EDDF3"
+			rewards: [
+				{
+					id: "7418CB429C4711ED"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Nature's Compass"
+			tasks: [
+				{
+					id: "3573B24305340F1D"
+					item: "naturescompass:naturescompass"
+					type: "item"
+				}
+			]
+			title: "Which Way to the Cherry Grove?"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1269CF870A2EDDF3"
+			]
+			description: [
+				"The &eExplorer's Compass&r does the same for structures: villages, dungeons, temples and more."
+			]
+			icon: "explorerscompass:explorerscompass"
+			id: "2761C170FB54C134"
+			rewards: [
+				{
+					id: "1616D9DC2D1F4332"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Explorer's Compass"
+			tasks: [
+				{
+					id: "53BB35A1060374F5"
+					item: "explorerscompass:explorerscompass"
+					type: "item"
+				}
+			]
+			title: "X Marks the Spot"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1269CF870A2EDDF3"
+			]
+			description: [
+				"Visit a few of the prettiest spots in the world."
+			]
+			icon: "minecraft:cherry_sapling"
+			id: "54778DF41EB7E2C1"
+			optional: true
+			rewards: [
+				{
+					id: "2557E5A1252AA3F8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Pretty places"
+			tasks: [
+				{
+					biome: "minecraft:cherry_grove"
+					id: "25F46F7B3AD7185F"
+					title: "Cherry Grove"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:mushroom_fields"
+					id: "664DA433D4F031F4"
+					title: "Mushroom Fields"
+					type: "biome"
+				}
+			]
+			title: "Sightseeing"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2761C170FB54C134"
+			]
+			description: [
+				"&eYUNG's&r mods rebuild classic structures: dungeons, mineshafts, strongholds, temples, witch huts and fortresses. Explore one of the new mineshafts."
+			]
+			icon: "minecraft:mossy_cobblestone"
+			id: "18E8820F8B53A7A5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "573981A5B12D3BB5"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "YUNG's structures"
+			tasks: [
+				{
+					icon: "minecraft:rail"
+					id: "4D0BE1D0EABD1C2C"
+					structure: "#minecraft:mineshaft"
+					title: "Any mineshaft"
+					type: "structure"
+				}
+			]
+			title: "Into the Depths"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"18E8820F8B53A7A5"
+			]
+			description: [
+				"&eWhen Dungeons Arise&r adds huge structures full of loot and danger: towers, temples, pirate ships, sky fortresses. Start small: find a &eFishing Hut&r by the water."
+			]
+			icon: "minecraft:stone_bricks"
+			id: "400B94198C281801"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7EAD2EAAAD9813DE"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Big buildings"
+			tasks: [
+				{
+					id: "0EF9140A41469A0D"
+					structure: "dungeons_arise:fishing_hut"
+					title: "Fishing Hut"
+					type: "structure"
+				}
+			]
+			title: "When Dungeons Arise"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"400B94198C281801"
+			]
+			description: [
+				"Brave a big one: the &eIllager Fort&r or the &eBandit Towers&r. Bring friends and lots of food."
+			]
+			icon: "minecraft:iron_sword"
+			id: "63F1E5C1CD974C9F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "698A5BFEF6E4A5D6"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "A proper dungeon"
+			tasks: [
+				{
+					id: "52B0D7E24534644B"
+					structure: "dungeons_arise:illager_fort"
+					title: "Illager Fort"
+					type: "structure"
+				}
+			]
+			title: "Danger Zone"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"63F1E5C1CD974C9F"
+			]
+			description: [
+				"Some structures float in the sky. Can you reach the &eHeavenly Challenger&r?"
+			]
+			icon: "minecraft:elytra"
+			id: "1E5265C0098852B2"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "41A8C8894C8DE677"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Heavenly structures"
+			tasks: [
+				{
+					id: "74C4F10A9E8939B6"
+					structure: "dungeons_arise:heavenly_challenger"
+					title: "Heavenly Challenger"
+					type: "structure"
+				}
+			]
+			title: "Sky High"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"14FF22FF48BD20B6"
+			]
+			description: [
+				"A &eHang Glider&r lets you soar off cliffs and towers. Jump from somewhere high and glide down gently."
+				""
+				"Your reward is a &eParaglider&r, which uses stamina but can catch updrafts. Try both!"
+			]
+			icon: "hangglider:hang_glider"
+			id: "49B406E791B0169C"
+			rewards: [
+				{
+					id: "2684F129796729F1"
+					item: "paraglider:paraglider"
+					type: "item"
+				}
+			]
+			subtitle: "Hang Glider"
+			tasks: [
+				{
+					id: "60AE6D895266BE66"
+					item: "hangglider:hang_glider"
+					type: "item"
+				}
+			]
+			title: "Hang Time"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"49B406E791B0169C"
+			]
+			description: [
+				"&eSpirit Orbs&r are hidden around the world. Offer them at a &eGoddess Statue&r to get &eHeart Containers&r or &eStamina Vessels&r."
+			]
+			icon: "paraglider:spirit_orb"
+			id: "0827E0951FF1048D"
+			optional: true
+			rewards: [
+				{
+					id: "662EF2CEC35F9879"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Goddess statues"
+			tasks: [
+				{
+					id: "76F7CB0B0862FE11"
+					item: "paraglider:spirit_orb"
+					type: "item"
+				}
+			]
+			title: "Spirit Orbs"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"49B406E791B0169C"
+			]
+			description: [
+				"The &eReinforced Hang Glider&r is sturdier and better in every way."
+			]
+			id: "5737BC3E51CB8E8A"
+			optional: true
+			rewards: [
+				{
+					id: "4CF03B93D4372F0C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Reinforced Hang Glider"
+			tasks: [
+				{
+					id: "7C10EC0F76C224C0"
+					item: "hangglider:reinforced_hang_glider"
+					type: "item"
+				}
+			]
+			title: "Built to Last"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"14FF22FF48BD20B6"
+			]
+			description: [
+				"&eImmersive Aircraft&r lets you build flying machines. The &eGyrodyne&r needs no fuel: it is muscle-powered. Give it a good push and off it goes!"
+				""
+				"Other aircraft burn fuel (coal, charcoal...) in their engine."
+			]
+			icon: "immersive_aircraft:gyrodyne"
+			id: "69ADEAD1BA90F84F"
+			rewards: [
+				{
+					count: 16
+					id: "0374BF5E8FDF7FC7"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "Immersive Aircraft"
+			tasks: [
+				{
+					id: "78CB5B1280779F45"
+					item: "immersive_aircraft:gyrodyne"
+					type: "item"
+				}
+			]
+			title: "Pedal Power"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"69ADEAD1BA90F84F"
+			]
+			description: [
+				"The &eBiplane&r is fast and rather reliable. Make sure your runway is long enough!"
+			]
+			icon: "immersive_aircraft:biplane"
+			id: "723E19E0B8C5D981"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "177497589F534CDA"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Biplane"
+			tasks: [
+				{
+					id: "3FDDAC3E89C8D202"
+					item: "immersive_aircraft:biplane"
+					type: "item"
+				}
+			]
+			title: "Wings"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"723E19E0B8C5D981"
+			]
+			description: [
+				"The &eAirship&r is slow but easy to steer, perfect for sightseeing. The &eCargo Airship&r carries a whole chest of storage."
+			]
+			icon: "immersive_aircraft:airship"
+			id: "099BC5A075538599"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7D188CD9FF308938"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Airship"
+			tasks: [
+				{
+					id: "6619497969F5D322"
+					item: "immersive_aircraft:airship"
+					type: "item"
+				}
+			]
+			title: "Up, Up and Away"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"723E19E0B8C5D981"
+			]
+			description: [
+				"The &eQuadrocopter&r is perfect for building, and that's about it."
+			]
+			icon: "immersive_aircraft:quadrocopter"
+			id: "6093FA1BE67F097B"
+			optional: true
+			rewards: [
+				{
+					id: "66943E6DDFC0162F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Quadrocopter"
+			tasks: [
+				{
+					id: "7E3BDBD7AC464FE2"
+					item: "immersive_aircraft:quadrocopter"
+					type: "item"
+				}
+			]
+			title: "Builder's Drone"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"099BC5A075538599"
+			]
+			description: [
+				"Upgrades like the &eEnhanced Propeller&r and &eEco Engine&r make your aircraft faster or thriftier. Put them in the aircraft's upgrade slots."
+			]
+			icon: "immersive_aircraft:enhanced_propeller"
+			id: "0FC9E74C31D3718D"
+			optional: true
+			rewards: [
+				{
+					id: "7F71A2A90C46A859"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Aircraft upgrades"
+			tasks: [
+				{
+					id: "53D568164BAC3BAF"
+					item: "immersive_aircraft:enhanced_propeller"
+					type: "item"
+				}
+			]
+			title: "Souped Up"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"14FF22FF48BD20B6"
+			]
+			description: [
+				"&eSmall Ships&r adds sailing ships. A &eCog&r is a fine first boat: place it on water, climb aboard and raise the sails."
+			]
+			icon: "smallships:oak_cog"
+			id: "58572EE0B9223D49"
+			rewards: [
+				{
+					count: 32
+					id: "4719D48E963E1074"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+			]
+			subtitle: "Small Ships"
+			tasks: [
+				{
+					id: "4C5E0C9A8DF91AAC"
+					item: "smallships:oak_cog"
+					type: "item"
+				}
+			]
+			title: "Set Sail"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"58572EE0B9223D49"
+			]
+			description: [
+				"A &eGalleon&r is a big ship with room for a crew. Add &eCannons&r if you are expecting pirates."
+			]
+			icon: "smallships:oak_galleon"
+			id: "21A7022FFA07301D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7477F480D9854FFA"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Galleon"
+			tasks: [
+				{
+					id: "76DC65379529B11E"
+					item: "smallships:oak_galleon"
+					type: "item"
+				}
+			]
+			title: "Ahoy!"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"14FF22FF48BD20B6"
+			]
+			description: [
+				"Build an obsidian frame and light it to enter the &cNether&r. Bring fire resistance!"
+			]
+			icon: "minecraft:netherrack"
+			id: "78923A313184EEE2"
+			rewards: [
+				{
+					count: 4
+					id: "4C4F6BCD77D31695"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "The Nether"
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "4888F440632ED5D1"
+					type: "dimension"
+				}
+			]
+			title: "Hot Stuff"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"78923A313184EEE2"
+			]
+			description: [
+				"Track down a stronghold with &eEyes of Ender&r and step through the End portal."
+			]
+			icon: "minecraft:end_stone"
+			id: "4243FA2638487396"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6CEF4565D11562FC"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "The End"
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "557FD1344F6D640B"
+					type: "dimension"
+				}
+			]
+			title: "The End?"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"14FF22FF48BD20B6"
+			]
+			description: [
+				"Build a frame of &eGlowstone&r and pour a bucket of water into it to open a portal to the &bAether&r, a land of floating islands."
+			]
+			icon: "aether:aether_grass_block"
+			id: "0A7C0AD5D810B522"
+			rewards: [
+				{
+					count: 8
+					id: "763A6C2224B320FF"
+					item: "minecraft:glowstone"
+					type: "item"
+				}
+			]
+			subtitle: "The Aether"
+			tasks: [
+				{
+					dimension: "aether:the_aether"
+					id: "2810A492076C5AD7"
+					type: "dimension"
+				}
+			]
+			title: "Head in the Clouds"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"78923A313184EEE2"
+			]
+			description: [
+				"The &eMining Portal&r takes you to a dimension made for mining, so your home world stays pretty. Check JEI for the recipe."
+			]
+			icon: "jamd:portal_block"
+			id: "0C78AE22B3159B7F"
+			rewards: [
+				{
+					count: 32
+					id: "3D7A5A96FEE4EAFF"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			subtitle: "Mining dimension"
+			tasks: [
+				{
+					dimension: "jamd:mining"
+					id: "38086E72B1F400A1"
+					type: "dimension"
+				}
+			]
+			title: "Mine, All Mine"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"0C78AE22B3159B7F"
+			]
+			description: [
+				"The &eNether Mining Portal&r leads to a Nether made for mining."
+			]
+			icon: "jamd:nether_portal"
+			id: "0817EF220D4F81CE"
+			rewards: [
+				{
+					id: "59AB8A2C4FBEF609"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Nether mining dimension"
+			tasks: [
+				{
+					dimension: "jamd:nether"
+					id: "354FFB6C24E4CE16"
+					type: "dimension"
+				}
+			]
+			title: "Nether Quarry"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"0817EF220D4F81CE"
+				"4243FA2638487396"
+			]
+			description: [
+				"And the &eEnd Mining Portal&r leads to an End made for mining."
+			]
+			icon: "jamd:end_portal"
+			id: "407371515A813DD3"
+			rewards: [
+				{
+					id: "5DFC80B84F509DAC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "End mining dimension"
+			tasks: [
+				{
+					dimension: "jamd:end"
+					id: "21368716D7DDD653"
+					type: "dimension"
+				}
+			]
+			title: "End Quarry"
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"0817EF220D4F81CE"
+			]
+			description: [
+				"The &eVoid Portal&r takes you to an empty void. A blank canvas for a sky base or a big farm."
+			]
+			icon: "javd:portal_block"
+			id: "25C398834A500FEC"
+			rewards: [
+				{
+					id: "69FCB75F39F7F0EA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Void dimension"
+			tasks: [
+				{
+					dimension: "javd:void"
+					id: "37E17DE9C3874B75"
+					type: "dimension"
+				}
+			]
+			title: "Into the Void"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"78923A313184EEE2"
+			]
+			description: [
+				"&eDimensional Paintings&r are magic paintings linked to a dimension. Hang one and use it to travel."
+			]
+			icon: "dimpaintings:overworld_painting"
+			id: "0710C57EC227A19B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D7E6A3AC8EF0F96"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Dimensional Paintings"
+			tasks: [
+				{
+					id: "346AE3A76516BB33"
+					item: "dimpaintings:overworld_painting"
+					type: "item"
+				}
+				{
+					id: "4DDB6C24E45B7A65"
+					item: "dimpaintings:nether_painting"
+					type: "item"
+				}
+				{
+					id: "411E406FCF468523"
+					item: "dimpaintings:end_painting"
+					type: "item"
+				}
+			]
+			title: "Window to Another World"
+			x: 6.0d
+			y: -6.0d
+		}
+	]
+	subtitle: [
+		"Vehicles, compasses and other worlds"
+	]
+	title: "Over the Hills and Far Away"
+}

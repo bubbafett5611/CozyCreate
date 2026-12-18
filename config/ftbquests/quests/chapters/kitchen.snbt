@@ -1,0 +1,1043 @@
+{
+	autofocus_id: "14FF6B94FEED2A59"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kitchen"
+	group: "2F7C0B1D5E3A8964"
+	icon: "farmersdelight:cooking_pot"
+	id: "2A42D404A1DC4559"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"&6Farmer's Delight&r turns cooking into a proper hobby: knives, cutting boards, cooking pots, skillets and a huge menu. Its add-ons bring Nether, End and ocean dishes, and &eCooking for Blockheads&r gives you a real kitchen."
+				""
+				"Start with a &eKnife&r. A flint one is fine."
+			]
+			icon: "farmersdelight:flint_knife"
+			id: "14FF6B94FEED2A59"
+			rewards: [
+				{
+					count: 4
+					id: "437B54DC83B239F8"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "3C5B1A8A1D1D725E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Every cozy home needs one"
+			tasks: [
+				{
+					icon: "farmersdelight:flint_knife"
+					id: "7D2479380483BB85"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/knives"
+						}
+					}
+					title: "Any knife"
+					type: "item"
+				}
+			]
+			title: "The Kitchen"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14FF6B94FEED2A59"
+			]
+			description: [
+				"Place an item on a &eCutting Board&r and hit it with a knife to slice it: meat into cuts, cabbage into leaves, logs into bark. Axes and pickaxes work on some things too."
+			]
+			id: "47DC713E9973D31C"
+			rewards: [
+				{
+					id: "4661C3FE33AB102E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Cutting Board"
+			tasks: [
+				{
+					id: "5E236B1E72ACFED3"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+				{
+					advancement: "farmersdelight:main/use_cutting_board"
+					criterion: ""
+					id: "00624F5C9F5054A5"
+					title: "Use the cutting board"
+					type: "advancement"
+				}
+			]
+			title: "Chop Chop"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"47DC713E9973D31C"
+			]
+			description: [
+				"A &eStove&r is a campfire you can cook on and put pots and skillets on top of. Light it with flint and steel. A campfire works too."
+			]
+			id: "6E74F460832C232C"
+			rewards: [
+				{
+					count: 8
+					id: "1E15E564B316A55C"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "Stove"
+			tasks: [
+				{
+					id: "426A89ADD4236732"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+			]
+			title: "Fired Up"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"47DC713E9973D31C"
+			]
+			description: [
+				"The &eCooking Pot&r makes soups, stews and meals. Put it over heat (a stove, campfire or fire), open it, add ingredients and wait. Meals that need a bowl will take one from the container slot."
+			]
+			id: "3C5EA3FA5B4EC2EA"
+			rewards: [
+				{
+					count: 8
+					id: "491EDDD10D6FE258"
+					item: "minecraft:bowl"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Cooking Pot"
+			tasks: [
+				{
+					id: "1B5C50274D147C1A"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					advancement: "farmersdelight:main/place_cooking_pot"
+					criterion: ""
+					id: "53B9B4A5D84980F2"
+					title: "Place a cooking pot"
+					type: "advancement"
+				}
+			]
+			title: "What's Cooking?"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6E74F460832C232C"
+			]
+			description: [
+				"A &eSkillet&r on a stove cooks food placed into it, one item at a time. You can also hold it and right-click to cook in your hand, or swing it at monsters. Bonk!"
+			]
+			id: "73548C18965DB948"
+			rewards: [
+				{
+					count: 4
+					id: "57C9E7AF945F8694"
+					item: "farmersdelight:fried_egg"
+					type: "item"
+				}
+			]
+			subtitle: "Skillet"
+			tasks: [
+				{
+					id: "1B4815396D523D91"
+					item: "farmersdelight:skillet"
+					type: "item"
+				}
+			]
+			title: "Sizzle"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3C5EA3FA5B4EC2EA"
+			]
+			description: [
+				"Meals give &eNourishment&r (no hunger loss while you eat well) or &eComfort&r (regeneration while you rest). Cook five different meals."
+			]
+			icon: "farmersdelight:beef_stew"
+			id: "5813898656660BE2"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5F15DE72033DB661"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Comfort food"
+			tasks: [
+				{
+					count: 5L
+					icon: "farmersdelight:beef_stew"
+					id: "01CBE054AD898B43"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "farmersdelight:meals"
+						}
+					}
+					title: "Any 5 meals"
+					type: "item"
+				}
+				{
+					advancement: "farmersdelight:main/eat_nourishing_food"
+					criterion: ""
+					id: "00B40879520E8AF8"
+					title: "Eat a nourishing meal"
+					type: "advancement"
+				}
+			]
+			title: "Hearty Meals"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5813898656660BE2"
+			]
+			description: [
+				"&eFeasts&r are placed as blocks. Each guest takes a serving with a bowl. Perfect for multiplayer dinners!"
+			]
+			icon: "farmersdelight:roast_chicken_block"
+			id: "0146919A1ADCC38C"
+			rewards: [
+				{
+					id: "403634D35E2807A0"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Dinner for everyone"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/place_feast"
+					criterion: ""
+					icon: "farmersdelight:roast_chicken_block"
+					id: "7971281844DFC694"
+					title: "Place a feast"
+					type: "advancement"
+				}
+			]
+			title: "Feast!"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0146919A1ADCC38C"
+				"3694E42F37AA94E0"
+				"66D43C684A686738"
+			]
+			description: [
+				"Cook every meal Farmer's Delight has to offer. A true master chef!"
+			]
+			icon: "farmersdelight:honey_glazed_ham_block"
+			id: "577C5B39103B8F96"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "650624D5330B97DA"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "451CF80E419150E0"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "The whole menu"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/master_chef"
+					criterion: ""
+					icon: "farmersdelight:honey_glazed_ham_block"
+					id: "491331E652DCA438"
+					title: "Master Chef"
+					type: "advancement"
+				}
+			]
+			title: "Master Chef"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"47DC713E9973D31C"
+			]
+			description: [
+				"Mince beef into a patty, cook it, and stack it with bread, cabbage, tomato and onion."
+			]
+			id: "1041F14B6BFE1522"
+			rewards: [
+				{
+					id: "65F9254F49CD59D6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "With all the fixings"
+			tasks: [
+				{
+					id: "1FBD905B3638BB27"
+					item: "farmersdelight:hamburger"
+					type: "item"
+				}
+			]
+			title: "Burger Time"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3C5EA3FA5B4EC2EA"
+			]
+			description: [
+				"Make &eRaw Pasta&r from wheat dough, then cook it with meatballs and tomato sauce."
+			]
+			id: "578CC1AE9E5B1764"
+			rewards: [
+				{
+					id: "358EDF219B923401"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Pasta night"
+			tasks: [
+				{
+					id: "77E391F8FC82949D"
+					item: "farmersdelight:pasta_with_meatballs"
+					type: "item"
+				}
+			]
+			title: "Mamma Mia"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5813898656660BE2"
+			]
+			description: [
+				"Bake a pie, any pie! Place it to cut slices. Sweet berry cheesecake is a crowd favourite."
+			]
+			icon: "farmersdelight:apple_pie"
+			id: "6B1641E6241BF4F8"
+			rewards: [
+				{
+					count: 16
+					id: "47375A0C570AA2A8"
+					item: "minecraft:sugar"
+					type: "item"
+				}
+			]
+			subtitle: "Pies and cakes"
+			tasks: [
+				{
+					icon: "farmersdelight:apple_pie"
+					id: "75F82A576354183A"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "farmersdelight:pies"
+						}
+					}
+					title: "Any pie"
+					type: "item"
+				}
+			]
+			title: "Sweet Tooth"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5813898656660BE2"
+			]
+			description: [
+				"&eDog Food&r heals and buffs tamed wolves; &eHorse Feed&r does the same for horses."
+			]
+			id: "69F56D5A61E4D025"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "6887FCEB822E4434"
+					item: "minecraft:bone"
+					type: "item"
+				}
+			]
+			subtitle: "For the good boys and girls"
+			tasks: [
+				{
+					id: "5B33F3F8608B9D96"
+					item: "farmersdelight:dog_food"
+					type: "item"
+				}
+				{
+					id: "672A97C61BDF3DE0"
+					item: "farmersdelight:horse_feed"
+					type: "item"
+				}
+			]
+			title: "Pet Treats"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0146919A1ADCC38C"
+			]
+			description: [
+				"Hunt a hog for &eHam&r and turn it into the legendary &eHoney Glazed Ham&r feast."
+			]
+			id: "750088E958FDA226"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "080D40FFF740AFF7"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Honey glazed"
+			tasks: [
+				{
+					id: "2614EF91833464DC"
+					item: "farmersdelight:honey_glazed_ham_block"
+					type: "item"
+				}
+			]
+			title: "The Big Ham"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"14FF6B94FEED2A59"
+			]
+			description: [
+				"Wild cabbages, tomatoes, onions, rice and more grow out in the world. Break them for seeds and crops you can farm."
+			]
+			icon: "farmersdelight:wild_cabbages"
+			id: "17F82699028F6CEA"
+			rewards: [
+				{
+					count: 16
+					id: "66BDED970FBA4082"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Foraging"
+			tasks: [
+				{
+					advancement: "farmersdelight:main/get_fd_seed"
+					criterion: ""
+					icon: "farmersdelight:cabbage_seeds"
+					id: "379A989E84C4B1E5"
+					title: "Find a Farmer's Delight crop"
+					type: "advancement"
+				}
+			]
+			title: "Wild Crops"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"17F82699028F6CEA"
+			]
+			description: [
+				"Grow &eCabbage&r, &eTomatoes&r, &eOnions&r and &eRice&r. Rice grows in shallow water; tomatoes climb ropes for a bigger harvest."
+			]
+			icon: "farmersdelight:tomato"
+			id: "10F5F203D92A1E10"
+			rewards: [
+				{
+					count: 16
+					id: "73069967D9262FD2"
+					item: "farmersdelight:rope"
+					type: "item"
+				}
+			]
+			subtitle: "Grow them all"
+			tasks: [
+				{
+					count: 4L
+					id: "1791B97E3F54C392"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "12EA760DDB9E9A87"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "48638825CC3A176C"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6B0526721A5DC783"
+					item: "farmersdelight:rice"
+					type: "item"
+				}
+			]
+			title: "Veggie Patch"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"10F5F203D92A1E10"
+			]
+			description: [
+				"&eOrganic Compost&r slowly turns into &eRich Soil&r. Crops on rich soil farmland grow faster, and mushrooms on it become colonies."
+			]
+			id: "42F0AB37F35216A7"
+			rewards: [
+				{
+					id: "0169551EBC9856D9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "The good dirt"
+			tasks: [
+				{
+					id: "354FA678C592F426"
+					item: "farmersdelight:organic_compost"
+					type: "item"
+				}
+				{
+					advancement: "farmersdelight:main/get_rich_soil"
+					criterion: ""
+					icon: "farmersdelight:rich_soil"
+					id: "378C024822CC78D3"
+					title: "Get rich soil"
+					type: "advancement"
+				}
+			]
+			title: "Rich Soil"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"10F5F203D92A1E10"
+			]
+			description: [
+				"Cut grass and wheat with a knife for &eStraw&r. Straw makes canvas, rugs, tatami mats and bales."
+			]
+			id: "1C48FDB16B61B1D5"
+			optional: true
+			rewards: [
+				{
+					id: "0C8718B6567AE0CC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Farm crafts"
+			tasks: [
+				{
+					count: 8L
+					id: "5571EB8C4F291ED6"
+					item: "farmersdelight:straw"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "33D5BF42094B4EED"
+					item: "farmersdelight:canvas"
+					type: "item"
+				}
+			]
+			title: "Straw and Canvas"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"14FF6B94FEED2A59"
+			]
+			description: [
+				"&eCabinets&r are kitchen storage that match every wood. Crop &ecrates&r and bags pack nine of a crop into one block."
+			]
+			icon: "farmersdelight:oak_cabinet"
+			id: "53A128826C74C263"
+			rewards: [
+				{
+					id: "0A556AA514CDFD41"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Cabinets and crates"
+			tasks: [
+				{
+					icon: "farmersdelight:oak_cabinet"
+					id: "2D29AF70ABCA0308"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "farmersdelight:cabinets"
+						}
+					}
+					title: "Any cabinet"
+					type: "item"
+				}
+				{
+					id: "43BE6415CF24EBC5"
+					item: "farmersdelight:cabbage_crate"
+					type: "item"
+				}
+			]
+			title: "Pantry Space"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"28490B0C8AE09E09"
+				"28AC65C4070C1114"
+				"133E0055EB95F9FA"
+			]
+			description: [
+				"You have cooked across the Nether, the End and the oceans. Impressive range, chef!"
+			]
+			icon: "delightful:matcha_latte"
+			id: "66D43C684A686738"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "080C883BBC855DAE"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Every Delight"
+			tasks: [
+				{
+					id: "14FC36C7C5DEC2C8"
+					title: "Bon appétit!"
+					type: "checkmark"
+				}
+			]
+			title: "World Cuisine"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3C5EA3FA5B4EC2EA"
+			]
+			description: [
+				"&eNether's Delight&r adds Nether cooking: a blackstone stove, hoglin and strider dishes, and the &eMachete&r."
+			]
+			icon: "nethersdelight:blackstone_stove"
+			id: "28490B0C8AE09E09"
+			rewards: [
+				{
+					id: "7674202E2F91F033"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Spicy"
+			tasks: [
+				{
+					id: "2CDF7BA4BB75DFD0"
+					item: "nethersdelight:blackstone_stove"
+					type: "item"
+				}
+				{
+					id: "377B2B983494E50C"
+					item: "nethersdelight:hoglin_loin"
+					type: "item"
+				}
+			]
+			title: "Nether's Delight"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"28490B0C8AE09E09"
+			]
+			description: [
+				"&eEnd's Delight&r adds chorus, shulker and even dragon dishes, plus the End Stove. Start with some chorus fruit grain."
+			]
+			icon: "ends_delight:end_stove"
+			id: "28AC65C4070C1114"
+			rewards: [
+				{
+					id: "3C8C4F6C03E756DB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Out of this world"
+			tasks: [
+				{
+					id: "4676748C25AD50D2"
+					item: "ends_delight:end_stove"
+					type: "item"
+				}
+				{
+					id: "14C85EDA32E4D613"
+					item: "ends_delight:chorus_fruit_grain"
+					type: "item"
+				}
+			]
+			title: "End's Delight"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"3C5EA3FA5B4EC2EA"
+			]
+			description: [
+				"&eOcean's Delight&r cooks up squid, guardians and even pufferfish. Try a &eTentacle on a Stick&r."
+			]
+			icon: "oceansdelight:guardian_soup"
+			id: "133E0055EB95F9FA"
+			rewards: [
+				{
+					count: 8
+					id: "3F331A9363D4178F"
+					item: "minecraft:cooked_cod"
+					type: "item"
+				}
+			]
+			subtitle: "Fresh from the sea"
+			tasks: [
+				{
+					id: "716809E54FC4384B"
+					item: "oceansdelight:tentacle_on_a_stick"
+					type: "item"
+				}
+			]
+			title: "Ocean's Delight"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"14FF6B94FEED2A59"
+			]
+			description: [
+				"&eDelightful&r adds more snacks and drinks: jams, matcha, ice cream and more. Make a jar of jam."
+			]
+			icon: "delightful:jam_jar"
+			id: "695F9068918D07B7"
+			rewards: [
+				{
+					count: 16
+					id: "41A5B60B64FF5FF6"
+					item: "minecraft:sweet_berries"
+					type: "item"
+				}
+			]
+			subtitle: "Jams, teas and treats"
+			tasks: [
+				{
+					id: "796101877C0C184C"
+					item: "delightful:jam_jar"
+					type: "item"
+				}
+			]
+			title: "Delightful"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"14FF6B94FEED2A59"
+			]
+			description: [
+				"&eCooking for Blockheads&r builds a real kitchen. The &eRecipe Book&r shows every food you can make from what you are carrying."
+			]
+			icon: "cookingforblockheads:recipe_book"
+			id: "1B1EFE6F82A94C0F"
+			rewards: [
+				{
+					id: "0377029B2803B710"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Cooking for Blockheads"
+			tasks: [
+				{
+					id: "5ADF70DEE9EE2E39"
+					item: "cookingforblockheads:recipe_book"
+					type: "item"
+				}
+			]
+			title: "Cookbook"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"1B1EFE6F82A94C0F"
+			]
+			description: [
+				"The &eCooking Table&r is the heart of the kitchen: it can see into every connected fridge, counter, cabinet and sink, and craft any food from their contents."
+			]
+			id: "3694E42F37AA94E0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2C0028CAF8FF33BC"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Kitchen multiblock"
+			tasks: [
+				{
+					id: "45B55F1E282B9B6D"
+					item: "cookingforblockheads:cooking_table"
+					type: "item"
+				}
+			]
+			title: "The Cooking Table"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3694E42F37AA94E0"
+			]
+			description: [
+				"&eFridges&r, &eCounters&r and &eCabinets&r connected to the Cooking Table become part of your kitchen storage."
+			]
+			id: "74127756F95F9A10"
+			rewards: [
+				{
+					id: "1B711835D9452199"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Fridge and counters"
+			tasks: [
+				{
+					id: "58BD1A73196AD1F5"
+					item: "cookingforblockheads:fridge"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "09D1001688FE6970"
+					item: "cookingforblockheads:counter"
+					type: "item"
+				}
+			]
+			title: "Cool It"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"74127756F95F9A10"
+			]
+			description: [
+				"The &eOven&r cooks nine things at once. Put a &eHeating Unit&r under it and the Cooking Table can bake with it too."
+			]
+			id: "1CDDED2CF7B7D9B2"
+			rewards: [
+				{
+					count: 16
+					id: "1E4BDFD9444EA1D5"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "Oven"
+			tasks: [
+				{
+					id: "166DC0BD8B5FDBD1"
+					item: "cookingforblockheads:oven"
+					type: "item"
+				}
+			]
+			title: "Bake Off"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"1CDDED2CF7B7D9B2"
+			]
+			description: [
+				"A &eSink&r gives infinite water to the kitchen. A &eCow in a Jar&r (yes, really) gives infinite milk: drop an anvil on a cow over a milk jar. Moo."
+			]
+			id: "619E4021644C9333"
+			rewards: [
+				{
+					id: "6D084B290486ED63"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Sink and cow in a jar"
+			tasks: [
+				{
+					id: "2569B630893A7B96"
+					item: "cookingforblockheads:sink"
+					type: "item"
+				}
+			]
+			title: "Endless Water"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"619E4021644C9333"
+			]
+			description: [
+				"A &eToaster&r toasts bread, the &eSpice Rack&r holds your spices on the wall, and the &eTool Rack&r shows off your knives."
+			]
+			icon: "cookingforblockheads:toaster"
+			id: "2EF5A57D96727241"
+			optional: true
+			rewards: [
+				{
+					id: "608B79F99144E18D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Toaster and spice rack"
+			tasks: [
+				{
+					id: "6B1C741F46120060"
+					item: "cookingforblockheads:toaster"
+					type: "item"
+				}
+				{
+					id: "1C7A22C5AC73BE1F"
+					item: "cookingforblockheads:spice_rack"
+					type: "item"
+				}
+			]
+			title: "Gadgets"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"14FF6B94FEED2A59"
+			]
+			description: [
+				"Every &enew&r food you eat counts towards your next milestone, and each milestone gives you &cextra hearts&r. Craft the &eFood Book&r to see what you have tried."
+			]
+			icon: "solcarrot:food_book"
+			id: "6BE434D720A50EFB"
+			rewards: [
+				{
+					count: 4
+					id: "494E880F7FA6E5CC"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+			]
+			subtitle: "Spice of Life: Carrot Edition"
+			tasks: [
+				{
+					id: "15E60176FAED6CD8"
+					item: "solcarrot:food_book"
+					type: "item"
+				}
+			]
+			title: "Variety Is the Spice"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6BE434D720A50EFB"
+			]
+			description: [
+				"Reach your first diet milestone and gain a heart. Keep trying new foods for more!"
+			]
+			icon: "minecraft:golden_apple"
+			id: "55D7BC5B7D723A1A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "564BCB33142B9CF7"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Earn a heart"
+			tasks: [
+				{
+					id: "34B94F4B57F0224B"
+					title: "I gained a heart from new foods"
+					type: "checkmark"
+				}
+			]
+			title: "Foodie"
+			x: 0.0d
+			y: 4.5d
+		}
+	]
+	subtitle: [
+		"Good food, warm hearth"
+	]
+	title: "The Kitchen"
+}

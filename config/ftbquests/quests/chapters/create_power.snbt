@@ -1,0 +1,1264 @@
+{
+	autofocus_id: "27B81622F040AFE9"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_power"
+	group: "5C1A3D2E9B7F4A10"
+	icon: "createaddition:electric_motor"
+	id: "1B9F9B8771C3D2FC"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6005AEB23BF21E2A"
+			]
+			description: [
+				"Several Create addons live here:"
+				"&e- Crafts \\& Additions&r and &eNew Age&r turn rotation into electricity (FE) and back."
+				"&e- Enchantment Industry&r automates experience and enchanting."
+				"&e- Stuff 'N Additions&r adds jetpacks, exoskeletons and drones."
+				""
+				"Pick any branch you like."
+			]
+			icon: "createaddition:alternator"
+			id: "27B81622F040AFE9"
+			rewards: [
+				{
+					id: "3FF64ABF3C395D1B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Beyond the cog"
+			tasks: [
+				{
+					id: "64ACB41F4498B161"
+					title: "Power me up"
+					type: "checkmark"
+				}
+			]
+			title: "Power \\& Industry"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7446F2F474513E62"
+				"20C605FAB6071963"
+				"130FAB8FC47BBC96"
+				"29FB4E283158350D"
+			]
+			description: [
+				"Electricity, enchanting machines and flying gadgets. Your factory is a proper industrial powerhouse now."
+			]
+			icon: "create_new_age:reinforced_motor"
+			id: "172494E92F5CEA37"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "08610C8E72988AF7"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "020BFA9A41311170"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Power in every form"
+			tasks: [
+				{
+					id: "7D944D58CABA09CB"
+					title: "Look upon my works!"
+					type: "checkmark"
+				}
+			]
+			title: "Industrialist"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"27B81622F040AFE9"
+			]
+			description: [
+				"The &eRolling Mill&r from &eCreate Crafts \\& Additions&r squeezes ingots into rods and sheets into &ewires&r. You will need wire for everything electric."
+			]
+			icon: "createaddition:rolling_mill"
+			id: "72F91EF129A2C216"
+			rewards: [
+				{
+					count: 16
+					id: "57B6DFCBDB54E144"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Rods and wires"
+			tasks: [
+				{
+					id: "3CD1E53DDDD32820"
+					item: "createaddition:rolling_mill"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "08AE5E97D80C57D3"
+					item: "createaddition:copper_wire"
+					type: "item"
+				}
+			]
+			title: "Rolling, Rolling, Rolling"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"72F91EF129A2C216"
+			]
+			description: [
+				"An &eAlternator&r turns rotation into &eForge Energy&r (FE), the power most tech mods use. It needs at least &e32 RPM&r, and spins out more power the faster it goes."
+			]
+			id: "0DCBF6810A46471C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0DA9ACBF1F3E57CD"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Rotation becomes power"
+			tasks: [
+				{
+					id: "6E9149E3A07B1A66"
+					item: "createaddition:alternator"
+					type: "item"
+				}
+			]
+			title: "Spin to Win"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"0DCBF6810A46471C"
+			]
+			description: [
+				"Put &eConnectors&r on blocks that hold or use power, then click one with a &eSpool&r of wire and then the other to string a cable. Large connectors carry more."
+			]
+			id: "5CEF9F1F9EDB2954"
+			rewards: [
+				{
+					id: "20C50D141A3F25A4"
+					item: "createaddition:copper_spool"
+					type: "item"
+				}
+			]
+			subtitle: "Power lines"
+			tasks: [
+				{
+					count: 4L
+					id: "643AFF36A90D46B4"
+					item: "createaddition:connector"
+					type: "item"
+				}
+				{
+					id: "2388D00F6DB05235"
+					item: "createaddition:copper_spool"
+					type: "item"
+				}
+			]
+			title: "Wired Up"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5CEF9F1F9EDB2954"
+			]
+			description: [
+				"&eModular Accumulators&r store energy and join together into bigger batteries. Keep one between your generators and machines."
+			]
+			id: "2957D30C5EDB155A"
+			rewards: [
+				{
+					id: "70844D876B8B048A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Store it for later"
+			tasks: [
+				{
+					count: 2L
+					id: "3D3CC0111F6B49C4"
+					item: "createaddition:modular_accumulator"
+					type: "item"
+				}
+			]
+			title: "Battery Pack"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2957D30C5EDB155A"
+			]
+			description: [
+				"The &eElectric Motor&r runs on FE and makes rotation. Scroll on its back panel to set the RPM: faster uses more power. Now power can travel by wire to a far-off machine and spin it there."
+			]
+			id: "7446F2F474513E62"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "70E84ED3037812FD"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Power becomes rotation"
+			tasks: [
+				{
+					id: "61A55C66F4FDA4F2"
+					item: "createaddition:electric_motor"
+					type: "item"
+				}
+			]
+			title: "Electric Motor"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"7446F2F474513E62"
+			]
+			description: [
+				"A &eTesla Coil&r charges items below it. Give it a redstone signal and it also zaps nearby mobs (and players!)."
+			]
+			id: "0A3CC7BAB61C4FE3"
+			rewards: [
+				{
+					id: "0F1B2FAF080A1325"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Tesla coil"
+			tasks: [
+				{
+					id: "4A3010F8A6A32D84"
+					item: "createaddition:tesla_coil"
+					type: "item"
+				}
+			]
+			title: "It's Electric!"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"72F91EF129A2C216"
+			]
+			description: [
+				"&eElectrum&r is a gold alloy used for better wires and parts. Check JEI for how to mix it."
+			]
+			id: "69A1487FDC492951"
+			rewards: [
+				{
+					count: 4
+					id: "2C215376376DCE60"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Shiny conductor"
+			tasks: [
+				{
+					count: 4L
+					id: "63C28E376D84F3E4"
+					item: "createaddition:electrum_ingot"
+					type: "item"
+				}
+			]
+			title: "Electrum"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"72F91EF129A2C216"
+			]
+			description: [
+				"Turn crops into &eSeed Oil&r, &eBioethanol&r and &eBiomass Pellets&r (JEI shows how). Give a Blaze Burner a &eStraw&r and it can drink liquid fuel by the bucket or from a pipe."
+			]
+			id: "14EBFFDC8E20C0FD"
+			rewards: [
+				{
+					count: 16
+					id: "7D8AC2007F7EB6D1"
+					item: "createaddition:biomass_pellet"
+					type: "item"
+				}
+			]
+			subtitle: "Farm your fuel"
+			tasks: [
+				{
+					id: "6F0B4054B4CC23B3"
+					item: "createaddition:straw"
+					type: "item"
+				}
+				{
+					id: "032E80E5ADE01217"
+					item: "createaddition:bioethanol_bucket"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4B6051CCFDDF1484"
+					item: "createaddition:biomass_pellet"
+					type: "item"
+				}
+			]
+			title: "Green Fuel"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"69A1487FDC492951"
+			]
+			description: [
+				"&eDiamond Grit Sandpaper&r refines materials the regular kind cannot. Put it in a Deployer to automate it."
+			]
+			id: "1CAA9BFCC71DF399"
+			optional: true
+			rewards: [
+				{
+					id: "32454E6BC6685023"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Better sandpaper"
+			tasks: [
+				{
+					id: "233CBE567079EFAF"
+					item: "createaddition:diamond_grit_sandpaper"
+					type: "item"
+				}
+			]
+			title: "Diamond Grit"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"27B81622F040AFE9"
+			]
+			description: [
+				"&eCreate: New Age&r makes power with &eGenerator Coils&r: spin them while surrounded by &emagnets&r and collect the power with &eCarbon Brushes&r."
+				""
+				"Stronger magnets turn more of the rotation into power, but the coil also gets heavier to spin. Coils make power, not rotation."
+			]
+			icon: "create_new_age:generator_coil"
+			id: "3847E5E5711DC3F4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1FBF22699E92A21C"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Generators, New Age style"
+			tasks: [
+				{
+					id: "1D7D53F54512B795"
+					item: "create_new_age:generator_coil"
+					type: "item"
+				}
+				{
+					id: "25225716E49DC5E3"
+					item: "create_new_age:carbon_brushes"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "26C199116B7BA54B"
+					item: "create_new_age:redstone_magnet"
+					type: "item"
+				}
+			]
+			title: "Magnetic Personality"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3847E5E5711DC3F4"
+			]
+			description: [
+				"&eLayered Magnets&r (and later &eFluxuated Magnetite&r and &eNetherite Magnets&r) push your generator's efficiency higher."
+			]
+			id: "32289FAA18C97A07"
+			rewards: [
+				{
+					id: "5663B468D8B675C2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "More efficiency"
+			tasks: [
+				{
+					count: 4L
+					id: "3A325ACAA35B6366"
+					item: "create_new_age:layered_magnet"
+					type: "item"
+				}
+			]
+			title: "Stronger Magnets"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3847E5E5711DC3F4"
+			]
+			description: [
+				"&eElectrical Connectors&r and &eCopper Wire&r move New Age power. Connectors can be set to &epull&r with a wrench, for mods that do not push power on their own."
+			]
+			id: "468AA5D0D2E01324"
+			rewards: [
+				{
+					id: "7678589767682EB5"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Connect it all"
+			tasks: [
+				{
+					count: 4L
+					id: "46D4636534F54646"
+					item: "create_new_age:electrical_connector"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "360AF9255E4238F9"
+					item: "create_new_age:copper_wire"
+					type: "item"
+				}
+			]
+			title: "New Age Wiring"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"468AA5D0D2E01324"
+			]
+			description: [
+				"The &eBasic Motor&r turns electricity back into rotation. Change its speed with a wrench; its stress capacity stays the same. Redstone turns it off (or on, if you flip its mode)."
+			]
+			id: "64D13C3C4BE0A839"
+			rewards: [
+				{
+					id: "1CDC32B1D5FECF25"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Electric spin"
+			tasks: [
+				{
+					id: "37FF7C190D5F7089"
+					item: "create_new_age:basic_motor"
+					type: "item"
+				}
+			]
+			title: "Basic Motor"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"64D13C3C4BE0A839"
+			]
+			description: [
+				"A &eMotor Extension&r behind a motor multiplies its stress capacity. It also uses more power, so make sure your generators keep up."
+			]
+			id: "484594FC0819F55B"
+			rewards: [
+				{
+					id: "103EE0750B076DD7"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Overstressed no more"
+			tasks: [
+				{
+					id: "1A1731E57153F0DC"
+					item: "create_new_age:basic_motor_extension"
+					type: "item"
+				}
+			]
+			title: "Motor Extensions"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"484594FC0819F55B"
+				"64F851C4C8FB9C59"
+			]
+			description: [
+				"The &eAdvanced Motor&r and its extension do the same job with far more capacity. Overcharged parts go into it."
+			]
+			id: "20C605FAB6071963"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3CDE3ECB5CCD044B"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "More torque"
+			tasks: [
+				{
+					id: "216BF423CC3ECE07"
+					item: "create_new_age:advanced_motor"
+					type: "item"
+				}
+			]
+			title: "Advanced Motor"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"20C605FAB6071963"
+			]
+			description: [
+				"The &eReinforced Motor&r is the top tier. Enough said."
+			]
+			id: "0124C33C3D0B66CD"
+			optional: true
+			rewards: [
+				{
+					id: "32F022E4F8983E75"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			subtitle: "The big one"
+			tasks: [
+				{
+					id: "7E083D307FD7CA32"
+					item: "create_new_age:reinforced_motor"
+					type: "item"
+				}
+			]
+			title: "Reinforced Motor"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"468AA5D0D2E01324"
+			]
+			description: [
+				"An &eEnergiser&r with power and rotation charges items on a depot or belt beneath it. That is how you make &eovercharged&r metals."
+			]
+			id: "7E18770196B1B859"
+			rewards: [
+				{
+					id: "442B5463171818D8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Charging up materials"
+			tasks: [
+				{
+					id: "516CB7DCB89A708C"
+					item: "create_new_age:basic_energiser"
+					type: "item"
+				}
+			]
+			title: "Energize!"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7E18770196B1B859"
+			]
+			description: [
+				"Charge iron and gold into &eOvercharged Iron&r and &eOvercharged Gold&r. They go into advanced motors and better wire."
+			]
+			id: "64F851C4C8FB9C59"
+			rewards: [
+				{
+					id: "63CD26B22699F205"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Zap"
+			tasks: [
+				{
+					count: 4L
+					id: "6B42678A3AC85847"
+					item: "create_new_age:overcharged_iron"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1DE1FC061F740024"
+					item: "create_new_age:overcharged_gold"
+					type: "item"
+				}
+			]
+			title: "Overcharged"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"64F851C4C8FB9C59"
+			]
+			description: [
+				"A diamond can take a charge too. &eOvercharged Diamond&r is used in the best New Age gear."
+			]
+			id: "0D605EEFA08FECF6"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5810790C31CE2A45"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			subtitle: "Overcharged diamond"
+			tasks: [
+				{
+					id: "6631A7222CB1CCC2"
+					item: "create_new_age:overcharged_diamond"
+					type: "item"
+				}
+			]
+			title: "Lightning in a Gem"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3847E5E5711DC3F4"
+			]
+			description: [
+				"New Age also has a &eheat&r system. &eSolar Heating Plates&r collect heat in daylight, and &eHeat Pipes&r spread it around. Careful: a block that overheats turns into lava!"
+			]
+			icon: "create_new_age:basic_solar_heating_plate"
+			id: "410289EEC605D000"
+			rewards: [
+				{
+					id: "4D54BFD4B7A8936E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Solar heating"
+			tasks: [
+				{
+					id: "7DBDF1551CE00934"
+					item: "create_new_age:basic_solar_heating_plate"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2C793DAE9D9BBE5C"
+					item: "create_new_age:heat_pipe"
+					type: "item"
+				}
+			]
+			title: "Feel the Heat"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"410289EEC605D000"
+			]
+			description: [
+				"A &eStirling Engine&r on top of a heat source starts turning slowly. More heat makes it spin faster."
+			]
+			id: "1E52A3FFB91C53EB"
+			rewards: [
+				{
+					id: "50759165B6A0480D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Heat becomes rotation"
+			tasks: [
+				{
+					id: "3B6026900B2CF550"
+					item: "create_new_age:stirling_engine"
+					type: "item"
+				}
+			]
+			title: "Stirling Engine"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1E52A3FFB91C53EB"
+			]
+			description: [
+				"The &eBoiler Heater&r works like a blaze burner under a boiler but runs on heat instead of fuel. A &eHeat Pump&r pushes heat along a pipe."
+			]
+			id: "2D35E7F2E09E221A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4B2040884CF8A0D9"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Steam without coal"
+			tasks: [
+				{
+					id: "515C904B272EAD6C"
+					item: "create_new_age:heater"
+					type: "item"
+				}
+				{
+					id: "3335C0E947870F3B"
+					item: "create_new_age:heat_pump"
+					type: "item"
+				}
+			]
+			title: "Boiler Heater"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"64F851C4C8FB9C59"
+			]
+			description: [
+				"&eThorium&r ore hides underground. It is the fuel for a nuclear reactor. Handle with care."
+			]
+			id: "7F2EB7085CB92260"
+			optional: true
+			rewards: [
+				{
+					id: "65753AE281F5DF87"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Thorium"
+			tasks: [
+				{
+					count: 8L
+					id: "6D54CF4EFFD6E7F7"
+					item: "create_new_age:thorium"
+					type: "item"
+				}
+			]
+			title: "Glowing Rocks"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7F2EB7085CB92260"
+				"2D35E7F2E09E221A"
+			]
+			description: [
+				"A reactor needs &eReactor Rods&r, a &eFuel Acceptor&r and a &eHeat Vent&r to collect the heat. It gives off radiation: wear leather armor or fully enclose it in Reactor Casing and Glass."
+				""
+				"Something must use the heat, or it will melt down. Read the Ponder scene first!"
+			]
+			id: "2EA53EEA17757AEA"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5970D0880A692EDC"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Lots and lots of heat"
+			tasks: [
+				{
+					id: "35236E6264B2A6C5"
+					item: "create_new_age:reactor_rod"
+					type: "item"
+				}
+				{
+					id: "0CF066055B4036EE"
+					item: "create_new_age:reactor_fuel_acceptor"
+					type: "item"
+				}
+				{
+					id: "34360FA967E8A885"
+					item: "create_new_age:reactor_heat_vent"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "509F8B949CAE04F0"
+					item: "create_new_age:reactor_casing"
+					type: "item"
+				}
+			]
+			title: "Going Nuclear"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"27B81622F040AFE9"
+			]
+			description: [
+				"&eCreate: Enchantment Industry&r turns experience into a fluid. A &eMechanical Grindstone&r strips enchantments off items as liquid XP, and a &eGrindstone Drain&r collects it."
+			]
+			icon: "create_enchantment_industry:mechanical_grindstone"
+			id: "721A8224E4AEFC09"
+			rewards: [
+				{
+					count: 8
+					id: "5622D069213AF026"
+					item: "minecraft:experience_bottle"
+					type: "item"
+				}
+			]
+			subtitle: "XP you can pipe"
+			tasks: [
+				{
+					id: "4B191F54426935BC"
+					item: "create_enchantment_industry:mechanical_grindstone"
+					type: "item"
+				}
+				{
+					id: "1F814D7219F68BB8"
+					item: "create_enchantment_industry:grindstone_drain"
+					type: "item"
+				}
+			]
+			title: "Liquid Experience"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"721A8224E4AEFC09"
+			]
+			description: [
+				"The &eExperience Hatch&r lets you store your own levels as liquid XP and take them back out later."
+			]
+			id: "6C204B5A59EF882F"
+			rewards: [
+				{
+					id: "5D02D8A8C00A0C58"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Deposit and withdraw"
+			tasks: [
+				{
+					id: "4315B2E25F58FE48"
+					item: "create_enchantment_industry:experience_hatch"
+					type: "item"
+				}
+			]
+			title: "XP Bank"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"6C204B5A59EF882F"
+			]
+			description: [
+				"The &eBlaze Enchanter&r uses liquid XP to enchant items passing beneath it. Use it directly, or give it an &eEnchanting Template&r to get exactly the enchantments you want."
+			]
+			id: "130FAB8FC47BBC96"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E4B2FCBF9F843B1"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Blazes can do more than boil water"
+			tasks: [
+				{
+					id: "09DF1F018D809F39"
+					item: "create_enchantment_industry:blaze_enchanter"
+					type: "item"
+				}
+			]
+			title: "Blaze Enchantry"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"130FAB8FC47BBC96"
+			]
+			description: [
+				"The &eBlaze Forger&r merges two of the same item, strips enchantments off, or applies an Enchanting Template."
+			]
+			id: "0563F43CEA5368E5"
+			rewards: [
+				{
+					id: "04DF8CEAAFC8CE49"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Merge, extract, apply"
+			tasks: [
+				{
+					id: "086A2DEF0B9D9AED"
+					item: "create_enchantment_industry:blaze_forger"
+					type: "item"
+				}
+			]
+			title: "Blaze Forger"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"130FAB8FC47BBC96"
+			]
+			description: [
+				"The &ePrinter&r copies enchanted and written books, renames items, and even changes a package's address or pattern."
+			]
+			id: "51C2425B72291EDB"
+			rewards: [
+				{
+					count: 8
+					id: "28A06DF32A990CAF"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			subtitle: "Copies, names and labels"
+			tasks: [
+				{
+					id: "06E3480DB33D4135"
+					item: "create_enchantment_industry:printer"
+					type: "item"
+				}
+			]
+			title: "Hot Off the Press"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"51C2425B72291EDB"
+			]
+			description: [
+				"The &eExperience Lantern&r is a pretty light that runs on experience."
+			]
+			id: "7B2175A42B688A0B"
+			optional: true
+			rewards: [
+				{
+					id: "6F6A841607B18E89"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "A glowing reward"
+			tasks: [
+				{
+					id: "37E361690AF671F3"
+					item: "create_enchantment_industry:experience_lantern"
+					type: "item"
+				}
+			]
+			title: "Lumen Nexus"
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"27B81622F040AFE9"
+			]
+			description: [
+				"&eCreate Stuff 'N Additions&r adds tools and armor in Create metals, plus some wild gadgets. Start with a shiny brass pickaxe."
+			]
+			icon: "create_sa:brass_pickaxe"
+			id: "2457E30DCC005928"
+			rewards: [
+				{
+					id: "3174CA80A247B2E0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Stuff 'N Additions"
+			tasks: [
+				{
+					id: "147783012643FEEF"
+					item: "create_sa:brass_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Brass Tools"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2457E30DCC005928"
+			]
+			description: [
+				"The &eCopper Jetpack&r flies on high-pressure water. Refill it with a &eFilling Tank&r, or hold it in your offhand and drop water buckets."
+				""
+				"Press &eSpace&r in the air to fly; it also helps you swim."
+			]
+			id: "70C4E51F7EBAF280"
+			rewards: [
+				{
+					id: "097613B3D5659297"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+			]
+			subtitle: "Water-powered flight"
+			tasks: [
+				{
+					id: "0DB1A6166A72FAE6"
+					item: "create_sa:copper_jetpack_chestplate"
+					type: "item"
+				}
+				{
+					id: "1D28CDFBA0034FB1"
+					item: "create_sa:small_filling_tank"
+					type: "item"
+				}
+			]
+			title: "Rocket Man"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"70C4E51F7EBAF280"
+			]
+			description: [
+				"The &eBrass Jetpack&r uses water and fuel together to make steam. Recharge it with a &eFueling Tank&r. A lighter Curios version leaves your chest slot free."
+			]
+			id: "29FB4E283158350D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6DC413FAF8D0BC62"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Faster and higher"
+			tasks: [
+				{
+					id: "12FABCC2C07C4170"
+					item: "create_sa:brass_jetpack_chestplate"
+					type: "item"
+				}
+				{
+					id: "6C6775D877AACF1E"
+					item: "create_sa:small_fueling_tank"
+					type: "item"
+				}
+			]
+			title: "Steam Powered"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2457E30DCC005928"
+			]
+			description: [
+				"&eExoskeletons&r give you Haste (and Strength on the brass one) while slowly burning fuel. Great for long mining trips."
+			]
+			id: "1BDE16175CCB9D23"
+			rewards: [
+				{
+					count: 16
+					id: "485220E2C944DCFE"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "Super strength"
+			tasks: [
+				{
+					id: "5948D274E67B5A90"
+					item: "create_sa:andesite_exoskeleton_chestplate"
+					type: "item"
+				}
+			]
+			title: "Exoskeleton"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"1BDE16175CCB9D23"
+			]
+			description: [
+				"The &eFlamethrower&r sets things on fire and smelts items you drop in its flames, a portable furnace with attitude."
+			]
+			id: "781181CBFBFD16DC"
+			optional: true
+			rewards: [
+				{
+					id: "2C7DDEE1A343E7A4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "A flamethrower, really"
+			tasks: [
+				{
+					id: "1571ED09150F12B6"
+					item: "create_sa:flamethrower"
+					type: "item"
+				}
+			]
+			title: "Too Hot to Handle"
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2457E30DCC005928"
+			]
+			description: [
+				"The &ePortable Drill&r digs fast, and the &eBlock Picker&r grabs and moves blocks (and, with the right enchantment, creatures)."
+			]
+			id: "7519F2D6AD6FE7E9"
+			rewards: [
+				{
+					id: "634BFA792A0DC171"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Drill and picker"
+			tasks: [
+				{
+					id: "13B9BC6EDD4AB303"
+					item: "create_sa:portable_drill"
+					type: "item"
+				}
+				{
+					id: "56C19EE1D7135195"
+					item: "create_sa:block_picker"
+					type: "item"
+				}
+			]
+			title: "Gadgeteer"
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"7519F2D6AD6FE7E9"
+			]
+			description: [
+				"The &eGrapplin' Whisk&r pulls you towards where it lands. Swing across ravines in style."
+			]
+			id: "6AD54881FE65A923"
+			optional: true
+			rewards: [
+				{
+					id: "3925B62BA331575B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Whee!"
+			tasks: [
+				{
+					id: "06371596C7AE059C"
+					item: "create_sa:grapplin_whisk"
+					type: "item"
+				}
+			]
+			title: "Grappling Whisk"
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"7519F2D6AD6FE7E9"
+			]
+			description: [
+				"A &eBrass Drone&r follows you around when you hold a &eDrone Controller&r. Upgrade it with modules to carry items, mine, or move creatures."
+			]
+			id: "4F1EE8473551DB8C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "46B869CC204B5EB8"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Your own flying helper"
+			tasks: [
+				{
+					id: "1B414272FFFBB69A"
+					item: "create_sa:brass_drone_item"
+					type: "item"
+				}
+				{
+					id: "433472918C5F6306"
+					item: "create_sa:drone_controller"
+					type: "item"
+				}
+			]
+			title: "Drone Buddy"
+			x: 8.0d
+			y: 7.5d
+		}
+	]
+	subtitle: [
+		"Electricity, experience and gadgets"
+	]
+	title: "Create: Power \\& Industry"
+}

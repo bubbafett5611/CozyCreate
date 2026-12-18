@@ -1,0 +1,949 @@
+{
+	autofocus_id: "6005AEB23BF21E2A"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_trains"
+	group: "5C1A3D2E9B7F4A10"
+	icon: "create:track_station"
+	id: "781B1E4F3D70C1DB"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"3E0C450C9C49629F"
+			]
+			description: [
+				"Create &etrains&r run on special track. Place it by clicking one spot, then another: it curves and slopes smoothly between them. Hold &eCtrl&r while placing to see options."
+				""
+				"Hold &eW&r over the track for its Ponder scene."
+			]
+			icon: "create:track"
+			id: "6005AEB23BF21E2A"
+			rewards: [
+				{
+					count: 32
+					id: "6AAC78645BCAD5DD"
+					item: "create:track"
+					type: "item"
+				}
+				{
+					id: "0E28053C54B4080E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Lay some track"
+			tasks: [
+				{
+					count: 32L
+					id: "0CEACC929E9FB23C"
+					item: "create:track"
+					type: "item"
+				}
+			]
+			title: "All Aboard!"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6005AEB23BF21E2A"
+			]
+			description: [
+				"Right-click a piece of track with &eTrain Casing&r to place a &ebogey&r (a set of wheels). Right-click again to change its size. Every train needs at least one."
+			]
+			id: "757209B77C207240"
+			rewards: [
+				{
+					count: 4
+					id: "60BC941443C30742"
+					item: "create:railway_casing"
+					type: "item"
+				}
+			]
+			subtitle: "Wheels for your train"
+			tasks: [
+				{
+					count: 4L
+					id: "7AEBE89C758C6736"
+					item: "create:railway_casing"
+					type: "item"
+				}
+			]
+			title: "Bogeys"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6005AEB23BF21E2A"
+			]
+			description: [
+				"A &eTrain Station&r placed beside the track is where trains are built and where they stop. Give it a name: schedules use station names."
+			]
+			id: "54C9F4E85DD6CD4B"
+			rewards: [
+				{
+					id: "4F10122043AE5912"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Every train needs a home"
+			tasks: [
+				{
+					id: "4C34CB8E8900C0B5"
+					item: "create:track_station"
+					type: "item"
+				}
+			]
+			title: "Station Master"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"54C9F4E85DD6CD4B"
+				"757209B77C207240"
+			]
+			description: [
+				"&eTrain Controls&r let you drive. Build your train on the track at the station: bogeys, some blocks glued on top, controls facing forward and a seat. Then press &eAssemble&r in the station screen."
+			]
+			id: "20B3825C718E8D03"
+			rewards: [
+				{
+					id: "4588EBBB2A125599"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Train controls"
+			tasks: [
+				{
+					id: "75286786A1B7251D"
+					item: "create:controls"
+					type: "item"
+				}
+			]
+			title: "In the Driver's Seat"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"20B3825C718E8D03"
+			]
+			description: [
+				"Assemble a train and drive it somewhere! Sit in the seat and use your movement keys. Press &eDisassemble&r back at a station to turn it into blocks again for changes."
+			]
+			icon: "create:controls"
+			id: "6313D08B3D677E39"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "45659373AD474A8B"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+				{
+					id: "0425CD776E3FD023"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Your very first train"
+			tasks: [
+				{
+					id: "77185FCF934A28C7"
+					title: "I built a train!"
+					type: "checkmark"
+				}
+			]
+			title: "Choo Choo!"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6313D08B3D677E39"
+			]
+			description: [
+				"Write a &eSchedule&r with a list of stations and wait conditions, then right-click a train's seated driver (any mob in the seat works) with it. The train now runs the route by itself, forever."
+			]
+			id: "7187ADCF71FF1054"
+			rewards: [
+				{
+					id: "5A77721FC0700A04"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Trains that drive themselves"
+			tasks: [
+				{
+					id: "21888E68090A1ED1"
+					item: "create:schedule"
+					type: "item"
+				}
+			]
+			title: "Right On Time"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"54C9F4E85DD6CD4B"
+			]
+			description: [
+				"&eTrain Signals&r split track into sections. Trains wait at a red signal if the next section is busy. Essential once two trains share a line."
+			]
+			id: "1357789866ED0D90"
+			rewards: [
+				{
+					id: "0543E0CD42A8B777"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Avoid crashes"
+			tasks: [
+				{
+					count: 4L
+					id: "6DC232A6868C6E15"
+					item: "create:track_signal"
+					type: "item"
+				}
+			]
+			title: "Signal Box"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1357789866ED0D90"
+			]
+			description: [
+				"A &eTrain Observer&r gives off a redstone signal when a train passes over the marked track. Use it to open doors, ring bells or start machines."
+			]
+			id: "188BA3B49544D01B"
+			rewards: [
+				{
+					id: "4C97EB1A4930205D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Redstone from trains"
+			tasks: [
+				{
+					id: "0219C5A2518F1503"
+					item: "create:track_observer"
+					type: "item"
+				}
+			]
+			title: "Trainspotting"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6313D08B3D677E39"
+				"7E1FD4577BC290EA"
+			]
+			description: [
+				"Put chests, vaults or tanks on a train, and use &ePortable Storage Interfaces&r (and the fluid version) on the train and at the station to load and unload while it waits."
+			]
+			id: "4777509B4E9A76C3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0745220E0724B331"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Move things, not just people"
+			tasks: [
+				{
+					count: 2L
+					id: "6F81D45EC7B20578"
+					item: "create:portable_storage_interface"
+					type: "item"
+				}
+			]
+			title: "Freight Train"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7187ADCF71FF1054"
+				"4777509B4E9A76C3"
+				"7B887C9DB243F079"
+			]
+			description: [
+				"Automated trains with cargo, signals and schedules. You run a real railway now!"
+				""
+				"That is the end of the line for this chapter. &eCreate: Power \\& Industry&r opened as soon as you laid your first track."
+			]
+			icon: "create:track_station"
+			id: "4F10B78D1C631177"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1E31F551F6E0AE12"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "298CE5337D835DB4"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Rails mastered"
+			tasks: [
+				{
+					id: "5D425B7141C9A9A9"
+					title: "Tickets, please!"
+					type: "checkmark"
+				}
+			]
+			title: "Railway Tycoon"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6313D08B3D677E39"
+			]
+			description: [
+				"&eSteam 'n' Rails&r adds tracks in every wood type plus &enarrow&r and &ewide&r gauge versions, and monorail. Each gauge needs matching bogeys."
+			]
+			icon: "railways:track_oak_wide"
+			id: "7B887C9DB243F079"
+			rewards: [
+				{
+					count: 16
+					id: "748A26BABDE3150C"
+					item: "railways:track_monorail"
+					type: "item"
+				}
+			]
+			subtitle: "Wide, narrow and mono"
+			tasks: [
+				{
+					count: 8L
+					id: "7A9C37CC03AD52CF"
+					item: "railways:track_oak_wide"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4FE848823FFD1D21"
+					item: "railways:track_oak_narrow"
+					type: "item"
+				}
+			]
+			title: "Mind the Gap"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7B887C9DB243F079"
+			]
+			description: [
+				"&eTrack Switches&r go where tracks split. Trains with a schedule flip them automatically, or you can control them with redstone."
+			]
+			id: "1DE5E993F0A9C2F7"
+			rewards: [
+				{
+					id: "4105B82A63A4B73D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Junctions with style"
+			tasks: [
+				{
+					id: "3EB481EBE17D9EA1"
+					item: "railways:track_switch_andesite"
+					type: "item"
+				}
+			]
+			title: "Switch It Up"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7B887C9DB243F079"
+			]
+			description: [
+				"The &eTrack Coupler&r joins and splits trains automatically as they pass. Build a yard that sorts wagons!"
+			]
+			id: "6D794248DC57B445"
+			rewards: [
+				{
+					id: "0A8076BDE1AF86FC"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Join trains on the fly"
+			tasks: [
+				{
+					id: "14FBD51DF5DF7B1E"
+					item: "railways:track_coupler"
+					type: "item"
+				}
+			]
+			title: "Coupling Up"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1DE5E993F0A9C2F7"
+			]
+			description: [
+				"&eSemaphores&r sit on a pole above a train signal and wave their arms to show red or green. Very charming."
+			]
+			id: "6CF72492DAA86928"
+			optional: true
+			rewards: [
+				{
+					id: "4CCA7B7ABD357863"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Semaphore signals"
+			tasks: [
+				{
+					id: "094ED496CD061DBE"
+					item: "railways:semaphore"
+					type: "item"
+				}
+			]
+			title: "Old School"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7B887C9DB243F079"
+			]
+			description: [
+				"&eLocometal&r blocks, boilers and &esmokestacks&r make your train look the part. Smokestacks puff smoke while the train runs."
+			]
+			id: "15051453745A40A9"
+			rewards: [
+				{
+					count: 16
+					id: "6B9B7FC5859BA4BE"
+					item: "railways:riveted_locometal"
+					type: "item"
+				}
+			]
+			subtitle: "Steam train chic"
+			tasks: [
+				{
+					count: 16L
+					id: "4A35C04D34B19321"
+					item: "railways:riveted_locometal"
+					type: "item"
+				}
+				{
+					id: "1E7C3829482E8404"
+					item: "railways:smokestack_woodburner"
+					type: "item"
+				}
+			]
+			title: "Dress the Locomotive"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15051453745A40A9"
+			]
+			description: [
+				"The &ePaint Brush&r recolours locometal. Dip it in a paint pitcher (or dye) and get painting."
+			]
+			id: "205AB82D3C072992"
+			optional: true
+			rewards: [
+				{
+					id: "7123551F00AECB89"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Any colour you like"
+			tasks: [
+				{
+					id: "68F027A285FAB8A6"
+					item: "railways:paint_brush"
+					type: "item"
+				}
+			]
+			title: "A Lick of Paint"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6D794248DC57B445"
+			]
+			description: [
+				"The &eHandcar&r is a tiny one-person train you power yourself. Great for exploring a rail line before your first real train."
+			]
+			id: "3A01DEC621A39400"
+			rewards: [
+				{
+					id: "3D6AE8D0E42DAF04"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "The handcar"
+			tasks: [
+				{
+					id: "360F8F82ABE9DC3C"
+					item: "railways:handcar"
+					type: "item"
+				}
+			]
+			title: "Pump Pump Pump"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3A01DEC621A39400"
+			]
+			description: [
+				"&eBuffers&r mark the end of a track. Headstocks and couplers make the ends of your wagons look properly built."
+			]
+			id: "00A36889DF5041B1"
+			optional: true
+			rewards: [
+				{
+					id: "2A0939690E567B28"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Buffers and couplers"
+			tasks: [
+				{
+					id: "23B56853DD67DB1E"
+					item: "railways:buffer"
+					type: "item"
+				}
+				{
+					id: "47364DB75057F884"
+					item: "railways:wooden_headstock_buffer"
+					type: "item"
+				}
+			]
+			title: "End of the Line"
+			x: 14.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6313D08B3D677E39"
+			]
+			description: [
+				"&eBells \\& Whistles&r adds train details. A &ePilot&r (cowcatcher) on the front of your locomotive is a classic."
+			]
+			icon: "bellsandwhistles:brass_pilot"
+			id: "787292DDE3BD89F2"
+			rewards: [
+				{
+					id: "1BBFFAF12D0A6405"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Train details"
+			tasks: [
+				{
+					id: "168F0E1BD42DCA72"
+					item: "bellsandwhistles:brass_pilot"
+					type: "item"
+				}
+			]
+			title: "Bells \\& Whistles"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"787292DDE3BD89F2"
+			]
+			description: [
+				"Put &eHeadlights&r on the front of your train for those night-time runs."
+			]
+			id: "43A8975812D49B47"
+			rewards: [
+				{
+					id: "023DBD1D5700FE48"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "See where you're going"
+			tasks: [
+				{
+					count: 2L
+					id: "55C79FAE3312DE9F"
+					item: "bellsandwhistles:headlight"
+					type: "item"
+				}
+			]
+			title: "Lights Ahead"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"43A8975812D49B47"
+			]
+			description: [
+				"&eStation Platforms&r, &eDoor Steps&r and &eGrab Rails&r turn a bare stop into a real station."
+			]
+			id: "3B45F3636B36F487"
+			rewards: [
+				{
+					count: 8
+					id: "552BFA24D381C95D"
+					item: "bellsandwhistles:station_platform"
+					type: "item"
+				}
+			]
+			subtitle: "Proper stations"
+			tasks: [
+				{
+					count: 8L
+					id: "0D33C324273A7847"
+					item: "bellsandwhistles:station_platform"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5DB3D094565C9B43"
+					item: "bellsandwhistles:brass_door_step"
+					type: "item"
+				}
+			]
+			title: "Mind the Step"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3B45F3636B36F487"
+			]
+			description: [
+				"&eMetro Casing&r, panels and windows give you a modern subway look."
+			]
+			id: "0CB3B736B58721A9"
+			optional: true
+			rewards: [
+				{
+					id: "4AE7D42C535D7A4B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Sleek city trains"
+			tasks: [
+				{
+					count: 8L
+					id: "2F8DA627D14843A2"
+					item: "bellsandwhistles:metro_casing"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7BFC7BCCE8A64D7B"
+					item: "bellsandwhistles:metro_window"
+					type: "item"
+				}
+			]
+			title: "Metro Style"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6005AEB23BF21E2A"
+			]
+			description: [
+				"&eLittle Logistics&r adds tugboats that pull barges along rivers and seas, and small locomotives that pull cars on vanilla rails. Both run on routes and stop at docks to load and unload."
+			]
+			icon: "littlelogistics:tug"
+			id: "708B4E8961AF6B32"
+			rewards: [
+				{
+					id: "522A4926E2CED6D2"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Boats and little trains"
+			tasks: [
+				{
+					id: "4225401C0C34A44C"
+					title: "Show me!"
+					type: "checkmark"
+				}
+			]
+			title: "Little Logistics"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"708B4E8961AF6B32"
+			]
+			description: [
+				"The &eSteam Tug&r burns fuel and pulls a line of barges. Hook barges on with the &eConductor's Wrench&r."
+			]
+			id: "48B4B888305A64B3"
+			rewards: [
+				{
+					count: 16
+					id: "7D59E803BDDE0A6C"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "Toot toot"
+			tasks: [
+				{
+					id: "03ED9CFE94DC350F"
+					item: "littlelogistics:tug"
+					type: "item"
+				}
+				{
+					id: "2EEC72281B530D70"
+					item: "littlelogistics:conductors_wrench"
+					type: "item"
+				}
+			]
+			title: "Tugboat"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"48B4B888305A64B3"
+			]
+			description: [
+				"&eBarges&r carry items, fluids or passengers. Chain a few behind your tug."
+			]
+			id: "5ADB9B0ACC0DEE70"
+			rewards: [
+				{
+					id: "54C1373095484DAF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Floating cargo"
+			tasks: [
+				{
+					count: 2L
+					id: "15943BC586E105A9"
+					item: "littlelogistics:barge"
+					type: "item"
+				}
+			]
+			title: "Barge In"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5ADB9B0ACC0DEE70"
+			]
+			description: [
+				"Use a &eTug Route&r to mark waypoints, then give it to the tug. Place &eTug Docks&r and &eBarge Docks&r where it should stop to load and unload with hoppers."
+			]
+			id: "2DC45466AE3EE3B6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2DF4F398446A3915"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Automatic shipping"
+			tasks: [
+				{
+					id: "4CBCDE81EB2B0512"
+					item: "littlelogistics:tug_route"
+					type: "item"
+				}
+				{
+					id: "17E397D34D24AD3E"
+					item: "littlelogistics:tug_dock"
+					type: "item"
+				}
+				{
+					id: "3107A8A0C947140F"
+					item: "littlelogistics:barge_dock"
+					type: "item"
+				}
+			]
+			title: "Chart a Course"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2DC45466AE3EE3B6"
+			]
+			description: [
+				"A &eFishing Barge&r catches fish while it is pulled along. Send it out on a long route and come back to a full hold."
+			]
+			id: "6621F5019646CA7A"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "3FA968120476C1BA"
+					item: "minecraft:cooked_cod"
+					type: "item"
+				}
+			]
+			subtitle: "Automatic catch"
+			tasks: [
+				{
+					id: "6F473BE7D95A37C0"
+					item: "littlelogistics:fishing_barge"
+					type: "item"
+				}
+			]
+			title: "Gone Fishing"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"708B4E8961AF6B32"
+			]
+			description: [
+				"The &eSteam Locomotive&r pulls cars like &eChest Cars&r along vanilla rails. Link cars with the Conductor's Wrench."
+			]
+			id: "5394736B0B16A38B"
+			rewards: [
+				{
+					count: 32
+					id: "099D730456DB090E"
+					item: "minecraft:rail"
+					type: "item"
+				}
+			]
+			subtitle: "Tiny trains"
+			tasks: [
+				{
+					id: "48DC24BDC1FCC115"
+					item: "littlelogistics:steam_locomotive"
+					type: "item"
+				}
+				{
+					id: "650DFE25AE2150D9"
+					item: "littlelogistics:chest_car"
+					type: "item"
+				}
+			]
+			title: "Little Engine That Could"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"5394736B0B16A38B"
+			]
+			description: [
+				"&eLocomotive Dock Rails&r and &eCar Dock Rails&r make your little train stop and load or unload. Set its path with &eLocomotive Routes&r and switch rails."
+			]
+			id: "058838D3D44D6500"
+			rewards: [
+				{
+					id: "21AF35808E1E5AE3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Stop here, then there"
+			tasks: [
+				{
+					id: "1D1491D1947840EE"
+					item: "littlelogistics:locomotive_dock_rail"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "413383A6D817E076"
+					item: "littlelogistics:car_dock_rail"
+					type: "item"
+				}
+			]
+			title: "Rail Routes"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"058838D3D44D6500"
+			]
+			description: [
+				"The &eEnergy Locomotive&r and &eEnergy Tug&r run on power instead of fuel. Charge them at a &eVessel Charger&r."
+			]
+			id: "60B1DD51B8AEBFB5"
+			optional: true
+			rewards: [
+				{
+					id: "53ABA7E287F9035F"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "No more coal"
+			tasks: [
+				{
+					id: "6A3254FCA419F3EE"
+					item: "littlelogistics:energy_locomotive"
+					type: "item"
+				}
+				{
+					id: "4C1B5D32AA0156FD"
+					item: "littlelogistics:vessel_charger"
+					type: "item"
+				}
+			]
+			title: "Going Electric"
+			x: 6.0d
+			y: -4.5d
+		}
+	]
+	subtitle: [
+		"Trains, rails, boats and barges"
+	]
+	title: "Create: All Aboard!"
+}

@@ -1,11 +1,1345 @@
 {
+	autofocus_id: "64BEDC730CDE1105"
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "create"
-	group: "428A1E1F897E02E8"
+	group: "5C1A3D2E9B7F4A10"
+	icon: "create:cogwheel"
 	id: "389AF0FFEBEC11B5"
-	order_index: 1
+	order_index: 0
 	quest_links: [ ]
-	quests: [ ]
-	title: "Create!"
+	quests: [
+		{
+			dependencies: [
+				"39BDB2CB12A5D523"
+			]
+			description: [
+				"&6Create&r is all about &erotation&r. Things like water wheels make rotation, shafts and cogs carry it, and machines use it to press, mix, crush and move things."
+				""
+				"&eAndesite Alloy&r is the first thing you need: mix andesite with iron nuggets (or zinc nuggets) in a crafting table. You will use it in almost every early machine."
+				""
+				"Stuck on anything? Hover over a Create item and hold &eW&r to open its &bPonder&r scene."
+			]
+			icon: "create:andesite_alloy"
+			id: "64BEDC730CDE1105"
+			rewards: [
+				{
+					count: 8
+					id: "721E79C762B69CB5"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "1EB93F7BE921FE87"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Everything starts with alloy"
+			tasks: [
+				{
+					count: 8L
+					id: "6F0D6C36C6B90B3E"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			title: "Create!"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"64BEDC730CDE1105"
+			]
+			description: [
+				"A &eToolbox&r holds stacks of tools and parts. Place it in your workshop, then use the toolbox keybind (see Controls) to grab items from it while you are nearby. Dye it to match your build!"
+			]
+			icon: "create:brown_toolbox"
+			id: "7D362291EE2C1683"
+			rewards: [
+				{
+					id: "0AB315C2AA638DD0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Tools within reach"
+			tasks: [
+				{
+					icon: "create:brown_toolbox"
+					id: "6FF8F41AE330B4B7"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "create:toolboxes"
+						}
+					}
+					title: "Any Toolbox"
+					type: "item"
+				}
+			]
+			title: "Organised Chaos"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"64BEDC730CDE1105"
+			]
+			description: [
+				"Hold right-click with &eSand Paper&r and something to polish in your offhand. Polished Rose Quartz is used in electron tubes later on, so start a little stockpile."
+			]
+			id: "58A54653F237F519"
+			rewards: [
+				{
+					count: 4
+					id: "1AEC38DE78248D18"
+					item: "create:rose_quartz"
+					type: "item"
+				}
+			]
+			subtitle: "Polish it up"
+			tasks: [
+				{
+					id: "106C7D91455A23AC"
+					item: "create:sand_paper"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "23700C4535E36C36"
+					item: "create:polished_rose_quartz"
+					type: "item"
+				}
+			]
+			title: "Smooth Operator"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"64BEDC730CDE1105"
+			]
+			description: [
+				"The &eWrench&r rotates Create blocks with right-click and picks them up instantly with shift-right-click. It is the fastest way to fix a cog facing the wrong way."
+			]
+			id: "2F4AD41F15B91301"
+			rewards: [
+				{
+					id: "11DAFDA126302D90"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Every engineer needs one"
+			tasks: [
+				{
+					id: "2E896A6B32BE67E3"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "The Right Tool"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2A1C61D159BC58CA"
+			]
+			description: [
+				"The &eHand Crank&r makes rotation while you hold right-click on it. It is weak and tiring, but great for testing a machine before you build a real power source."
+			]
+			id: "09F8526BD48983AA"
+			rewards: [
+				{
+					count: 4
+					id: "191D04E507A9D9A2"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			subtitle: "Human-powered rotation"
+			tasks: [
+				{
+					id: "18904DCFBCE7BA78"
+					item: "create:hand_crank"
+					type: "item"
+				}
+			]
+			title: "Elbow Grease"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2EC147FF30E81214"
+			]
+			description: [
+				"Wear these and look at any kinetic block to see its speed (&eRPM&r) and &eStress&r."
+				""
+				"Every power source has a &aStress Capacity&r; every machine has a &cStress Impact&r. If machines ask for more than your sources give, the whole network stops (it is &coverstressed&r). Add more sources or slow things down."
+			]
+			id: "767DB44622EE8C48"
+			rewards: [
+				{
+					id: "2F10125C29053B90"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "See the stress"
+			tasks: [
+				{
+					id: "2D6580174C0F01A8"
+					item: "create:goggles"
+					type: "item"
+				}
+			]
+			title: "Engineer's Goggles"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"767DB44622EE8C48"
+			]
+			description: [
+				"The &eSpeedometer&r shows RPM and the &eStressometer&r shows how much of your network's capacity is in use. Pop them inline on a shaft somewhere you will see them."
+			]
+			id: "6D2962C02CC49F9B"
+			rewards: [
+				{
+					id: "1BAEF9DE6F988511"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Gauges for your network"
+			tasks: [
+				{
+					id: "52C950F1936A9B1D"
+					item: "create:speedometer"
+					type: "item"
+				}
+				{
+					id: "7EA98C33D2D82D98"
+					item: "create:stressometer"
+					type: "item"
+				}
+			]
+			title: "Measure Twice"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"64BEDC730CDE1105"
+			]
+			description: [
+				"&eShafts&r carry rotation in a straight line. &eCogwheels&r pass it sideways to other cogs next to them, and each neighbour spins the opposite way."
+				""
+				"Hold &eW&r while hovering over it to watch the Ponder scene."
+			]
+			icon: "create:cogwheel"
+			id: "2A1C61D159BC58CA"
+			rewards: [
+				{
+					count: 8
+					id: "5C00E5C7A7F29E35"
+					item: "create:shaft"
+					type: "item"
+				}
+			]
+			subtitle: "Carrying the spin"
+			tasks: [
+				{
+					count: 8L
+					id: "50DD0338DCACD570"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "53BDD936F3DE73A4"
+					item: "create:cogwheel"
+					type: "item"
+				}
+			]
+			title: "Cogs \\& Shafts"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2A1C61D159BC58CA"
+			]
+			description: [
+				"A &eWater Wheel&r spins when water flows past its paddles. Place it on a shaft and run a stream over or beside it. More flowing water means a steadier wheel."
+				""
+				"Chain several wheels on one shaft for more stress capacity."
+			]
+			id: "2EC147FF30E81214"
+			rewards: [
+				{
+					id: "72EB1A771EED819D"
+					item: "create:water_wheel"
+					type: "item"
+				}
+				{
+					id: "1A1908F24409AA4B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Your first real generator"
+			tasks: [
+				{
+					id: "6C3A0B2346AE22E6"
+					item: "create:water_wheel"
+					type: "item"
+				}
+			]
+			title: "Water Power"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2EC147FF30E81214"
+			]
+			description: [
+				"A &eWindmill Bearing&r with sails attached becomes a windmill. Glue sails (or wool) to the front of the bearing, then right-click the bearing to start it. More sails means more stress capacity."
+				""
+				"Hold &eW&r while hovering over it to watch the Ponder scene."
+			]
+			id: "5C17C9281C2BE470"
+			rewards: [
+				{
+					count: 8
+					id: "2443AF36602DAE43"
+					item: "create:white_sail"
+					type: "item"
+				}
+			]
+			subtitle: "Sails up!"
+			tasks: [
+				{
+					id: "164DC480DDFBEF0B"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "655586CD09FEBD3A"
+					item: "create:white_sail"
+					type: "item"
+				}
+			]
+			title: "Catching the Breeze"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5C17C9281C2BE470"
+			]
+			description: [
+				"The &eLarge Water Wheel&r turns slower than the small one but carries much more stress. Great for heavy machinery once you have a river to spare."
+			]
+			id: "40C66100CBCEDB7B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E0B5651AC1D011D"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Slow but mighty"
+			tasks: [
+				{
+					id: "7DDB75536DFBBA94"
+					item: "create:large_water_wheel"
+					type: "item"
+				}
+			]
+			title: "Big Wheel Keeps On Turning"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"64BEDC730CDE1105"
+			]
+			description: [
+				"Right-click a stripped log or stripped wood with Andesite Alloy to make &eAndesite Casing&r. Casing is the body of many machines. You can also right-click shafts and cogs with casing to encase them."
+			]
+			id: "253A1443D6CD70F4"
+			rewards: [
+				{
+					count: 4
+					id: "3B5A2B925D062E4C"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			subtitle: "Tidy and safe"
+			tasks: [
+				{
+					count: 4L
+					id: "5B3CE4A1B89C06F6"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			title: "Encased"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2A1C61D159BC58CA"
+			]
+			description: [
+				"Put a &eLarge Cogwheel&r diagonally next to a small one. Going small to large halves the speed; large to small doubles it. Faster machines work quicker but use more stress."
+			]
+			id: "4BF10FD5D3F485E1"
+			rewards: [
+				{
+					count: 4
+					id: "1A0424C70DAEB807"
+					item: "create:cogwheel"
+					type: "item"
+				}
+			]
+			subtitle: "Faster! Or slower!"
+			tasks: [
+				{
+					count: 2L
+					id: "305596E1DFA1ABB2"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			title: "Gear Ratios"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2EC147FF30E81214"
+			]
+			description: [
+				"The &eMillstone&r grinds whatever you drop in the top: wheat into flour, flowers into dyes, ores into crushed ore. Power it from below or the side and pull the results out with a funnel or by hand."
+			]
+			id: "124B6DBBB9D78009"
+			rewards: [
+				{
+					id: "640060CB2E55E4E8"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "The humble millstone"
+			tasks: [
+				{
+					id: "2241C422EDEB8497"
+					item: "create:millstone"
+					type: "item"
+				}
+			]
+			title: "Grind It Up"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"124B6DBBB9D78009"
+				"4BF10FD5D3F485E1"
+			]
+			description: [
+				"Two &eCrushing Wheels&r side by side, spinning &etowards each other&r, crush anything dropped between them. They are much faster than a millstone and give extra outputs."
+				""
+				"Hold &eW&r while hovering over it to watch the Ponder scene."
+			]
+			id: "4C665E18B1CA3D27"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7D77FFA544FFBBD6"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Two wheels, one purpose"
+			tasks: [
+				{
+					count: 2L
+					id: "3795CB59C0BC71B6"
+					item: "create:crushing_wheel"
+					type: "item"
+				}
+			]
+			title: "Crushing It"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4C665E18B1CA3D27"
+			]
+			description: [
+				"Crushing raw ore gives &eCrushed Ore&r plus a chance of extras. Smelt it for an ingot, or wash it with a fan for a pile of nuggets. Either way you get more metal per ore."
+			]
+			id: "29B7FE0DC56ACADD"
+			rewards: [
+				{
+					count: 8
+					id: "3A87D76B64465EFF"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+			]
+			subtitle: "Crushed, then smelted"
+			tasks: [
+				{
+					count: 16L
+					id: "775C15F6D6A39E8A"
+					item: "create:crushed_raw_iron"
+					type: "item"
+				}
+			]
+			title: "Ore Doubling"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"29B7FE0DC56ACADD"
+				"3F3B7B2B76470919"
+				"7610324256486770"
+				"7FC50E447D269694"
+				"2B9492914F98015A"
+			]
+			description: [
+				"You have rotation, processing, belts and fluids. Time for the next step: &6brass&r."
+				""
+				"Finishing this unlocks &eCreate: Brass \\& Automation&r."
+			]
+			icon: "create:brass_ingot"
+			id: "3041BF360AB1823A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53707EA7C79EB76C"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+				{
+					id: "076E05207E3415AC"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Ready for brass"
+			tasks: [
+				{
+					id: "3C06FA95073FA088"
+					title: "I'm ready for brass!"
+					type: "checkmark"
+				}
+			]
+			title: "Kinetic Graduate"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4BF10FD5D3F485E1"
+			]
+			description: [
+				"A &eGearbox&r passes rotation out of all four sides, reversing some of them. The &eVertical Gearbox&r does the same up and down."
+			]
+			id: "101CCE8D9D04A704"
+			rewards: [
+				{
+					id: "594248E8B19E2475"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Change direction"
+			tasks: [
+				{
+					id: "2AF4B583FE267D09"
+					item: "create:gearbox"
+					type: "item"
+				}
+			]
+			title: "Round the Corner"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2EC147FF30E81214"
+				"253A1443D6CD70F4"
+			]
+			description: [
+				"The &eMechanical Press&r stamps items on a depot or belt below it. Its first job: turning ingots into &eSheets&r."
+				""
+				"Above a basin it &ecompacts&r things instead, like 9 nuggets into an ingot."
+			]
+			id: "226CCE7FDDE65642"
+			rewards: [
+				{
+					count: 8
+					id: "29501394B415573C"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Flatten it!"
+			tasks: [
+				{
+					id: "39C47737817B6CD9"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2BA6FFC07E2398EB"
+					item: "create:iron_sheet"
+					type: "item"
+				}
+			]
+			title: "Under Pressure"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"226CCE7FDDE65642"
+			]
+			description: [
+				"The &eMechanical Mixer&r stirs the contents of a &eBasin&r below it. It can make alloys in bulk, turn flour and water into dough, and later, make brass with heat."
+			]
+			id: "3F3B7B2B76470919"
+			rewards: [
+				{
+					id: "6B8CB876DD4CE1CE"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			subtitle: "Whisk, whisk, whisk"
+			tasks: [
+				{
+					id: "739DDD732735E4D8"
+					item: "create:basin"
+					type: "item"
+				}
+				{
+					id: "5474D5D0466C9617"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+			]
+			title: "Mix It Up"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3F3B7B2B76470919"
+				"124B6DBBB9D78009"
+			]
+			description: [
+				"Grind wheat into &eWheat Flour&r, then mix it with water in a basin to make &eDough&r. Bake it for bread, or use it in Farmer's Delight recipes."
+			]
+			id: "1C2F882E61ED1578"
+			rewards: [
+				{
+					count: 16
+					id: "05ECD6A8080827B6"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			subtitle: "Grind, mix, bake"
+			tasks: [
+				{
+					count: 8L
+					id: "42F44AE1AB87F539"
+					item: "create:wheat_flour"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5475B6AA4420DB86"
+					item: "create:dough"
+					type: "item"
+				}
+			]
+			title: "Bread From Scratch"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"124B6DBBB9D78009"
+			]
+			description: [
+				"&eCreate Sifting&r adds the &eSifter&r: put a mesh in it, feed it gravel, sand or dust, and it filters out bonus goodies. Better meshes find better loot."
+			]
+			icon: "createsifter:sifter"
+			id: "43075ECCCFB5DC29"
+			optional: true
+			rewards: [
+				{
+					id: "6CEB17282D521650"
+					item: "createsifter:andesite_mesh"
+					type: "item"
+				}
+			]
+			subtitle: "Treasure in the gravel"
+			tasks: [
+				{
+					id: "4B610E796C385EA2"
+					item: "createsifter:sifter"
+					type: "item"
+				}
+				{
+					id: "263283D2E74A33E5"
+					item: "createsifter:string_mesh"
+					type: "item"
+				}
+			]
+			title: "Sift Through It"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"101CCE8D9D04A704"
+			]
+			description: [
+				"A &eClutch&r disconnects the shaft when powered by redstone. A &eGearshift&r reverses it. Use them to turn machines on and off with a lever."
+			]
+			id: "4F801C5BFA178438"
+			rewards: [
+				{
+					count: 8
+					id: "20532D3DAC6728E4"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			subtitle: "Redstone control"
+			tasks: [
+				{
+					id: "3470324202CB2AD0"
+					item: "create:clutch"
+					type: "item"
+				}
+				{
+					id: "0C0352B6CE9A5199"
+					item: "create:gearshift"
+					type: "item"
+				}
+			]
+			title: "Shifty Business"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"226CCE7FDDE65642"
+			]
+			description: [
+				"An &eEncased Fan&r pushes (or pulls) air and items. Put a block in front of it and the air passing through processes items: this is &ebulk processing&r."
+				""
+				"Water = washing, fire or lava = smelting, campfire = smoking, soul fire = haunting."
+			]
+			id: "7D0C35F70A79D91F"
+			rewards: [
+				{
+					id: "32D2325708FE184C"
+					item: "create:propeller"
+					type: "item"
+				}
+			]
+			subtitle: "Blow it away"
+			tasks: [
+				{
+					id: "28FED1DA21ABFB45"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "Big Fan"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"7D0C35F70A79D91F"
+			]
+			description: [
+				"Put flowing or still water in front of a fan and drop items into the stream. Washing crushed ore gives nuggets, gravel gives flint and iron, and sand gives clay."
+			]
+			icon: "minecraft:water_bucket"
+			id: "7610324256486770"
+			rewards: [
+				{
+					count: 18
+					id: "403CB5766CD4AAD3"
+					item: "minecraft:iron_nugget"
+					type: "item"
+				}
+			]
+			subtitle: "Splish splash"
+			tasks: [
+				{
+					id: "6AC00614942F6B43"
+					title: "Washed something"
+					type: "checkmark"
+				}
+			]
+			title: "Bulk Washing"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"7D0C35F70A79D91F"
+			]
+			description: [
+				"A campfire in front of a fan smokes food; lava or fire smelts things like a furnace. Toss a stack of raw meat through and watch it come out cooked."
+			]
+			icon: "minecraft:campfire"
+			id: "099738D83E0FFB51"
+			rewards: [
+				{
+					count: 8
+					id: "675F7E17CA8AACDD"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			subtitle: "Mass cooking"
+			tasks: [
+				{
+					id: "399FF0E03EF540C9"
+					title: "Cooked in bulk"
+					type: "checkmark"
+				}
+			]
+			title: "Bulk Smoking \\& Blasting"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"099738D83E0FFB51"
+			]
+			description: [
+				"Soul fire (or a soul campfire) in front of a fan &ehaunts&r items: torches become soul torches, and some items change into rare variants. Check JEI under \"Bulk Haunting\"."
+			]
+			icon: "minecraft:soul_campfire"
+			id: "2E285BC976065298"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "720EEEEA78621E42"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+			]
+			subtitle: "Haunted processing"
+			tasks: [
+				{
+					id: "246BB85DF4AFD626"
+					title: "Haunted something"
+					type: "checkmark"
+				}
+			]
+			title: "Spooky Air"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"253A1443D6CD70F4"
+			]
+			description: [
+				"Just like andesite casing, but right-click stripped wood with a &ecopper ingot&r. Copper parts move fluids."
+			]
+			id: "6187FDCA43F9E901"
+			rewards: [
+				{
+					count: 8
+					id: "643CDBB971575743"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "For fluids"
+			tasks: [
+				{
+					count: 4L
+					id: "58677CEFFD1D6ABE"
+					item: "create:copper_casing"
+					type: "item"
+				}
+			]
+			title: "Copper Casing"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6187FDCA43F9E901"
+			]
+			description: [
+				"&eFluid Pipes&r carry liquids, and a &eMechanical Pump&r pushes them along in the direction it faces. Pipes can pull straight from a source block or a tank."
+			]
+			id: "09AC8CE99FFF5790"
+			rewards: [
+				{
+					count: 8
+					id: "6E2F6A6E5444369B"
+					item: "create:fluid_pipe"
+					type: "item"
+				}
+			]
+			subtitle: "Fluid in motion"
+			tasks: [
+				{
+					count: 8L
+					id: "1260AC0CD2F2A96F"
+					item: "create:fluid_pipe"
+					type: "item"
+				}
+				{
+					id: "2FFE0F894D0C9F31"
+					item: "create:mechanical_pump"
+					type: "item"
+				}
+			]
+			title: "Pump It"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"09AC8CE99FFF5790"
+			]
+			description: [
+				"&eFluid Tanks&r combine into bigger tanks when placed together (up to 3 wide). Stick a pipe on and fill them with water, lava or anything else."
+			]
+			id: "2B9492914F98015A"
+			rewards: [
+				{
+					id: "355564C2C166C3B1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Store your liquids"
+			tasks: [
+				{
+					count: 2L
+					id: "16DCF643F1C8C940"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+			]
+			title: "Tanked"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2B9492914F98015A"
+			]
+			description: [
+				"A &eSpout&r pours fluid into items on a depot or belt below it: fill bottles, buckets and more. An &eItem Drain&r does the opposite, emptying items you drop on it."
+			]
+			id: "5EC81908F9C1E086"
+			rewards: [
+				{
+					count: 8
+					id: "42A52EBF3813E63F"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+			]
+			subtitle: "Spouts and drains"
+			tasks: [
+				{
+					id: "1CD527D768BAD100"
+					item: "create:spout"
+					type: "item"
+				}
+				{
+					id: "773E8F9BDE2CE22D"
+					item: "create:item_drain"
+					type: "item"
+				}
+			]
+			title: "Fill 'Er Up"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2B9492914F98015A"
+			]
+			description: [
+				"The &eHose Pulley&r lowers a hose into a body of fluid and pumps it out (or fills it up). Large enough bodies of water count as infinite."
+			]
+			id: "62A92895F06B0E2A"
+			optional: true
+			rewards: [
+				{
+					id: "6BB35AD5B09674BB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Drain a lake"
+			tasks: [
+				{
+					id: "72CCBBCB9AA77BA0"
+					item: "create:hose_pulley"
+					type: "item"
+				}
+			]
+			title: "Hose It Down"
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2A1C61D159BC58CA"
+			]
+			description: [
+				"Use a &eBelt Connector&r on two shafts to link them with a belt (up to 20 blocks). Belts carry items and entities and can run up or down slopes."
+				""
+				"Hold &eW&r while hovering over it to watch the Ponder scene."
+			]
+			id: "7375D9A70BB16BAB"
+			rewards: [
+				{
+					count: 16
+					id: "2341B7524D468C38"
+					item: "minecraft:dried_kelp"
+					type: "item"
+				}
+			]
+			subtitle: "Items on the move"
+			tasks: [
+				{
+					count: 4L
+					id: "7E91DC2F2865F34B"
+					item: "create:belt_connector"
+					type: "item"
+				}
+			]
+			title: "Conveyor Belts"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7375D9A70BB16BAB"
+			]
+			description: [
+				"A &eDepot&r holds one stack for machines to work on. Put a press or a spout above it and drop items on top."
+			]
+			id: "6265C768B3C60DF2"
+			rewards: [
+				{
+					id: "6476AEBA87FB4A37"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "A place for things"
+			tasks: [
+				{
+					count: 2L
+					id: "47EBC185BEEFA8E5"
+					item: "create:depot"
+					type: "item"
+				}
+			]
+			title: "Put It There"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6265C768B3C60DF2"
+			]
+			description: [
+				"&eAndesite Funnels&r pull items out of inventories and belts, or push them in. &eAndesite Tunnels&r on a belt split items evenly between belts side by side."
+			]
+			id: "7FC50E447D269694"
+			rewards: [
+				{
+					count: 8
+					id: "20149A06AA4C17FB"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+			]
+			subtitle: "In and out"
+			tasks: [
+				{
+					count: 4L
+					id: "5B7AF1F606F1025A"
+					item: "create:andesite_funnel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2F45F9E860FF402C"
+					item: "create:andesite_tunnel"
+					type: "item"
+				}
+			]
+			title: "Funnels \\& Tunnels"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7FC50E447D269694"
+			]
+			description: [
+				"A &eChute&r moves items straight down by gravity. Add a fan below to push items up instead."
+			]
+			id: "708CC24E5D955849"
+			rewards: [
+				{
+					id: "39BFEB771FD7A6A5"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Vertical item transport"
+			tasks: [
+				{
+					count: 4L
+					id: "53D883AA292BCB5E"
+					item: "create:chute"
+					type: "item"
+				}
+			]
+			title: "Going Down"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"708CC24E5D955849"
+			]
+			description: [
+				"The &eWeighted Ejector&r launches items (and you!) to a target. Hold it and right-click the spot to aim before placing it."
+			]
+			id: "2A4E37FD7A00799B"
+			optional: true
+			rewards: [
+				{
+					id: "5059FE03455EE1DD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Flinging items"
+			tasks: [
+				{
+					id: "3FB426595B52CBC3"
+					item: "create:weighted_ejector"
+					type: "item"
+				}
+			]
+			title: "Yeet!"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7375D9A70BB16BAB"
+			]
+			description: [
+				"The &eMechanical Drill&r breaks blocks in front of it. The &eMechanical Saw&r cuts trees, and on a belt it saws wood into planks and more. Both get much more interesting on a moving contraption."
+			]
+			id: "7D4F7C91387FD9D0"
+			rewards: [
+				{
+					id: "12EC275B21470A9C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Automatic block breaking"
+			tasks: [
+				{
+					id: "47AD87E154EA2B01"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+				{
+					id: "2C991B4BB08DCFCD"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+			]
+			title: "Drill \\& Saw"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"7D4F7C91387FD9D0"
+			]
+			description: [
+				"A &eMechanical Piston&r pushes blocks attached to it. Use &eSuper Glue&r to stick blocks together into a single moving &econtraption&r. Drills, saws and harvesters still work while they move."
+				""
+				"Hold &eW&r while hovering over it to watch the Ponder scene."
+			]
+			id: "08F9CE00B48206DE"
+			rewards: [
+				{
+					count: 8
+					id: "4EF1CFD33B8DCE4C"
+					item: "create:piston_extension_pole"
+					type: "item"
+				}
+			]
+			subtitle: "Your first contraption"
+			tasks: [
+				{
+					id: "192342B761FD5102"
+					item: "create:mechanical_piston"
+					type: "item"
+				}
+				{
+					id: "3E4C0C741A8D935A"
+					item: "create:super_glue"
+					type: "item"
+				}
+			]
+			title: "It's Alive!"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"08F9CE00B48206DE"
+			]
+			description: [
+				"A &eMechanical Bearing&r spins whatever is glued to its face. Build a rotating door, a carousel, or a giant drill head."
+			]
+			id: "0A327E4256AF67EB"
+			rewards: [
+				{
+					id: "22DA623FD4E79EEB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Rotating contraptions"
+			tasks: [
+				{
+					id: "429240E8E8E2A6CE"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+			]
+			title: "Spin Me Round"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"0A327E4256AF67EB"
+			]
+			description: [
+				"A &eCart Assembler&r on a powered rail picks up blocks glued above it and carries them on a minecart. A great way to make a tree farm or tunnel bore."
+			]
+			id: "12339550E0BB2E3E"
+			rewards: [
+				{
+					count: 16
+					id: "4025CD214011FD40"
+					item: "minecraft:rail"
+					type: "item"
+				}
+			]
+			subtitle: "Minecarts, but cooler"
+			tasks: [
+				{
+					id: "448E71D88F028A2C"
+					item: "create:cart_assembler"
+					type: "item"
+				}
+			]
+			title: "Rolling Contraptions"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"12339550E0BB2E3E"
+			]
+			description: [
+				"&eMechanical Harvesters&r on a moving contraption gather fully grown crops and leave the plant. &eMechanical Ploughs&r till dirt and break small blocks. Build a sweeping farm machine!"
+			]
+			id: "19387641798C02C4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "059E0C2EAEBE37C1"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Harvest, plough, repeat"
+			tasks: [
+				{
+					id: "7743A492FE918DF9"
+					item: "create:mechanical_harvester"
+					type: "item"
+				}
+				{
+					id: "1257DFD4AA613043"
+					item: "create:mechanical_plough"
+					type: "item"
+				}
+			]
+			title: "Farming on the Move"
+			x: 10.0d
+			y: -4.5d
+		}
+	]
+	subtitle: [
+		"Shafts, cogs and your first machines"
+	]
+	title: "Create: Kinetics 101"
 }

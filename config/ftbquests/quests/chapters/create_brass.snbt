@@ -1,0 +1,1171 @@
+{
+	autofocus_id: "4F9F029153322A75"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_brass"
+	group: "5C1A3D2E9B7F4A10"
+	icon: "create:brass_ingot"
+	id: "348C996FBFCCB172"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"3041BF360AB1823A"
+			]
+			description: [
+				"Some recipes need &eheat&r. Craft an &eEmpty Blaze Burner&r, find a Blaze in a Nether fortress (or its spawner) and right-click it to scoop it up."
+				""
+				"Put the Blaze Burner under a basin and feed it any furnace fuel to heat it."
+			]
+			icon: "create:blaze_burner"
+			id: "4F9F029153322A75"
+			rewards: [
+				{
+					count: 4
+					id: "7AA027EEF28523F5"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "5FB57099B3CBF837"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "A very warm friend"
+			tasks: [
+				{
+					id: "15A008091B9422F1"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "Blaze in a Can"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F9F029153322A75"
+			]
+			description: [
+				"Put copper and zinc in a basin over a lit Blaze Burner and mix them with a Mechanical Mixer. Out comes &6Brass&r, the metal behind every smart machine."
+			]
+			id: "2AD52C75F9081D29"
+			rewards: [
+				{
+					count: 8
+					id: "0663A939D3DE15DD"
+					item: "create:zinc_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "419680C8E9E04F22"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Copper + zinc + heat"
+			tasks: [
+				{
+					count: 16L
+					id: "02CFB58757382BAA"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+			]
+			title: "Brass Tacks"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2AD52C75F9081D29"
+			]
+			description: [
+				"Right-click stripped wood with a brass ingot to make &eBrass Casing&r, the shell of most advanced machines."
+			]
+			id: "485985181EC79428"
+			rewards: [
+				{
+					count: 4
+					id: "12936456A07D9067"
+					item: "create:brass_casing"
+					type: "item"
+				}
+			]
+			subtitle: "The good stuff"
+			tasks: [
+				{
+					count: 8L
+					id: "2AF7C65875EEF8EE"
+					item: "create:brass_casing"
+					type: "item"
+				}
+			]
+			title: "Brass Casing"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2AD52C75F9081D29"
+				"58A54653F237F519"
+			]
+			description: [
+				"&eElectron Tubes&r are made from polished rose quartz and an iron sheet. They go into almost every brass machine, so make plenty."
+			]
+			id: "0B4534B0BFFCC3DF"
+			rewards: [
+				{
+					count: 4
+					id: "03DB43CB360AFEE9"
+					item: "create:polished_rose_quartz"
+					type: "item"
+				}
+			]
+			subtitle: "A little bit of brains"
+			tasks: [
+				{
+					count: 8L
+					id: "54CB47D71A6A6F63"
+					item: "create:electron_tube"
+					type: "item"
+				}
+			]
+			title: "Electron Tubes"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4694CF7E4931E357"
+			]
+			description: [
+				"Some items are built in &esteps&r: the part travels along a belt past deployers, presses, spouts or saws, often looping several times. The &ePrecision Mechanism&r is the classic one."
+				""
+				"Open its recipe in JEI to see every step, then build a little loop of belts to make it."
+			]
+			id: "45B598C8A2506F3D"
+			rewards: [
+				{
+					count: 8
+					id: "25F3A5E2FC64CA86"
+					item: "create:golden_sheet"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0294D5752ECD085A"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Step by step"
+			tasks: [
+				{
+					count: 4L
+					id: "203D457A2BA6BA55"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+			]
+			title: "Sequenced Assembly"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"45B598C8A2506F3D"
+				"4706D5C33D4F946C"
+				"2AB8F42AF65ACAEC"
+				"7E1FD4577BC290EA"
+			]
+			description: [
+				"You can heat, mix, assemble and sort. Next up: &etrains&r and &eelectricity&r!"
+				""
+				"Finishing this unlocks &eCreate: All Aboard&r."
+			]
+			icon: "create:precision_mechanism"
+			id: "3E0C450C9C49629F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4711086D587E3BDE"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "578CE7E90F60DA21"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Brass mastered"
+			tasks: [
+				{
+					id: "28875C49D557CBE7"
+					title: "On to trains!"
+					type: "checkmark"
+				}
+			]
+			title: "Master Engineer"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F9F029153322A75"
+			]
+			description: [
+				"A &eBlaze Cake&r fed to a Blaze Burner &esuperheats&r it for a while. A few recipes only work with superheat. Fill a blaze cake base with lava using a spout."
+			]
+			id: "6AA70F63989B5A2C"
+			rewards: [
+				{
+					count: 4
+					id: "14B80F7A30839129"
+					item: "minecraft:magma_cream"
+					type: "item"
+				}
+			]
+			subtitle: "Cake for your blaze"
+			tasks: [
+				{
+					id: "0CC5B9A1715FFFB2"
+					item: "create:blaze_cake"
+					type: "item"
+				}
+			]
+			title: "Superheated"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4F9F029153322A75"
+				"2B9492914F98015A"
+			]
+			description: [
+				"Build a &eboiler&r: a fluid tank with Blaze Burners underneath, pumped full of water. Attach &eSteam Engines&r to its sides and a shaft to each engine."
+				""
+				"Goggles on the tank show the boiler level. More heat, more water and a bigger tank means more engines. This is the power source for big factories."
+			]
+			id: "2AB8F42AF65ACAEC"
+			rewards: [
+				{
+					id: "3299171A5BCBAEC7"
+					item: "create:steam_engine"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "169E8DC5D95272D5"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Big power, finally"
+			tasks: [
+				{
+					id: "6776A4C78E02CC44"
+					item: "create:steam_engine"
+					type: "item"
+				}
+			]
+			title: "Full Steam Ahead"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2AB8F42AF65ACAEC"
+			]
+			description: [
+				"&eSteam Whistles&r on a boiler toot when powered with redstone. Stack them for deeper notes. Purely for joy."
+			]
+			id: "77AA2C246B994865"
+			optional: true
+			rewards: [
+				{
+					id: "216B5AD407D07EE0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Make some noise"
+			tasks: [
+				{
+					id: "6D3A61BDFDD388E1"
+					item: "create:steam_whistle"
+					type: "item"
+				}
+			]
+			title: "Toot Toot"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"0B4534B0BFFCC3DF"
+				"485985181EC79428"
+			]
+			description: [
+				"A &eDeployer&r uses whatever item it holds on the block in front of it: placing, clicking, attacking, applying. On a belt it can put things onto items, which is how sequenced assembly works."
+			]
+			id: "4694CF7E4931E357"
+			rewards: [
+				{
+					id: "71F7B00A9E902071"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Like a player, but tireless"
+			tasks: [
+				{
+					id: "5A8B4899F8B30219"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
+			title: "A Helping Hand"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4694CF7E4931E357"
+			]
+			description: [
+				"Place &eMechanical Crafters&r in a grid, connect them with a wrench, and insert ingredients. Some big Create recipes can only be made this way. Check JEI for the layout."
+			]
+			id: "24E204F2E1AE8C17"
+			rewards: [
+				{
+					count: 2
+					id: "4B70371ED75AB5FB"
+					item: "create:crafting_blueprint"
+					type: "item"
+				}
+			]
+			subtitle: "Crafting, automated"
+			tasks: [
+				{
+					count: 9L
+					id: "66D2C59AD93B665A"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			title: "Mechanical Crafting"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"24E204F2E1AE8C17"
+			]
+			description: [
+				"The &eMechanical Arm&r moves items between blocks. Before placing it, hold it and right-click its inputs (blue) and outputs (orange) to set them. Brilliant for feeding machines."
+			]
+			id: "4706D5C33D4F946C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3EF6F2A85C68C2F0"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Pick up, put down"
+			tasks: [
+				{
+					id: "1995318014BC7A27"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+			]
+			title: "Armed and Ready"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0B4534B0BFFCC3DF"
+			]
+			description: [
+				"&eBrass Funnels&r and &eBrass Tunnels&r can be given a &efilter&r: hold an item and right-click the filter slot. Tunnels have modes like round-robin and split."
+			]
+			id: "43D379EE11135E10"
+			rewards: [
+				{
+					id: "0A646FA108626FFE"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Filters everywhere"
+			tasks: [
+				{
+					count: 2L
+					id: "37886F3F35B28BAA"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "6C1DAD36C930987F"
+					item: "create:brass_tunnel"
+					type: "item"
+				}
+				{
+					id: "20A520F6573F7845"
+					item: "create:filter"
+					type: "item"
+				}
+			]
+			title: "Smart Sorting"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"43D379EE11135E10"
+			]
+			description: [
+				"A &eSmart Chute&r is a chute with a filter: only matching items drop through. Pair it with a &eSmart Fluid Pipe&r for fluids."
+			]
+			id: "234879A1A1594085"
+			rewards: [
+				{
+					id: "5134E51F31B80831"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Only what you want"
+			tasks: [
+				{
+					id: "0E4F14E759500BFF"
+					item: "create:smart_chute"
+					type: "item"
+				}
+			]
+			title: "Smart Chute"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"234879A1A1594085"
+			]
+			description: [
+				"&eItem Vaults&r join into huge storage blocks. Funnels can push and pull from them like a chest. A neat way to buffer a factory."
+			]
+			id: "7E1FD4577BC290EA"
+			rewards: [
+				{
+					count: 2
+					id: "68E8B30370B1E49A"
+					item: "create:item_vault"
+					type: "item"
+				}
+			]
+			subtitle: "So much space"
+			tasks: [
+				{
+					count: 4L
+					id: "7662574314CF6E3A"
+					item: "create:item_vault"
+					type: "item"
+				}
+			]
+			title: "The Vault"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"43D379EE11135E10"
+			]
+			description: [
+				"Create 6 adds &epackages&r. A &ePackager&r boxes up items from the inventory next to it into a package. Packages can carry an address, so they end up exactly where they should. Its Ponder scene explains the details."
+			]
+			id: "1FD55DB591BE1F08"
+			rewards: [
+				{
+					count: 8
+					id: "4CC6A8F5E26B71CC"
+					item: "create:cardboard"
+					type: "item"
+				}
+			]
+			subtitle: "Boxed up"
+			tasks: [
+				{
+					id: "09F8B521207BC68F"
+					item: "create:packager"
+					type: "item"
+				}
+			]
+			title: "Special Delivery"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1FD55DB591BE1F08"
+			]
+			description: [
+				"A &ePackage Frogport&r sends and catches packages along a &eChain Conveyor&r. Hook it up to a packager and watch the frog work."
+			]
+			id: "08301DC5216BE663"
+			rewards: [
+				{
+					id: "0BADBF893948CBA4"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "The frog will take it"
+			tasks: [
+				{
+					id: "47CF901959A3A493"
+					item: "create:package_frogport"
+					type: "item"
+				}
+			]
+			title: "Ribbit Express"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"08301DC5216BE663"
+			]
+			description: [
+				"&eChain Conveyors&r link up with chains to carry packages across your base, even across big gaps."
+			]
+			id: "27EB04EC9E5C416D"
+			rewards: [
+				{
+					count: 16
+					id: "1D4B8A497D3368E4"
+					item: "minecraft:chain"
+					type: "item"
+				}
+			]
+			subtitle: "Highways for packages"
+			tasks: [
+				{
+					count: 2L
+					id: "517126BF42017B27"
+					item: "create:chain_conveyor"
+					type: "item"
+				}
+			]
+			title: "Chain Reaction"
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"27EB04EC9E5C416D"
+			]
+			description: [
+				"&eStock Links&r connect packagers into one network. A &eStock Ticker&r shows everything in it and lets you order items: they get packaged and delivered to you."
+			]
+			id: "4764EA323505E4E8"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3D970A37E5C4721A"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Your whole base at a glance"
+			tasks: [
+				{
+					id: "5F055E0B84BDD84B"
+					item: "create:stock_link"
+					type: "item"
+				}
+				{
+					id: "727F7284565B6581"
+					item: "create:stock_ticker"
+					type: "item"
+				}
+			]
+			title: "Stock Check"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4764EA323505E4E8"
+			]
+			description: [
+				"A &eRedstone Requester&r orders a set list of items when powered. The &eFactory Gauge&r goes further: tell it what to make and it requests ingredients for you."
+			]
+			id: "14454328E338246F"
+			optional: true
+			rewards: [
+				{
+					id: "2D8791AE518574F9"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Factories that ask for things"
+			tasks: [
+				{
+					id: "7CD82A86005E939D"
+					item: "create:redstone_requester"
+					type: "item"
+				}
+				{
+					id: "62BAC7D8A67CCF68"
+					item: "create:factory_gauge"
+					type: "item"
+				}
+			]
+			title: "Automatic Orders"
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"485985181EC79428"
+			]
+			description: [
+				"&eRedstone Links&r send signals without wires. Put the same two items in the frequency slots of a sender and a receiver to pair them."
+			]
+			id: "193DCD8E0B31402F"
+			rewards: [
+				{
+					count: 16
+					id: "2E9237C7C94DC911"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			subtitle: "No wires needed"
+			tasks: [
+				{
+					count: 2L
+					id: "3844D16A6FCFC6A2"
+					item: "create:redstone_link"
+					type: "item"
+				}
+			]
+			title: "Wireless Redstone"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"193DCD8E0B31402F"
+			]
+			description: [
+				"The &eRotational Speed Controller&r sets the exact speed of the cog on top of it. Scroll on it to change the number."
+			]
+			id: "5182F883AF853339"
+			rewards: [
+				{
+					id: "1762ED21DCCF8F32"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Exact RPM"
+			tasks: [
+				{
+					id: "08BB49AAF205DE3F"
+					item: "create:rotation_speed_controller"
+					type: "item"
+				}
+			]
+			title: "Fine Tuning"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5182F883AF853339"
+			]
+			description: [
+				"The &eSequenced Gearshift&r runs a list of steps (turn by an angle, wait, move a piston a set distance) each time it gets a redstone pulse."
+			]
+			id: "1CEAB1683A8F2B7E"
+			rewards: [
+				{
+					id: "59317A2C7456F801"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Turn 90 degrees, wait, turn back"
+			tasks: [
+				{
+					id: "2CFF486C9BAB711D"
+					item: "create:sequenced_gearshift"
+					type: "item"
+				}
+			]
+			title: "Programmed Motion"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1CEAB1683A8F2B7E"
+			]
+			description: [
+				"A &eDisplay Link&r reads info from one block (tank levels, item counts, train times) and shows it on a &eDisplay Board&r, nixie tubes or a sign."
+			]
+			id: "215654FB1867C3FF"
+			rewards: [
+				{
+					count: 4
+					id: "2450A71C98901D8B"
+					item: "create:nixie_tube"
+					type: "item"
+				}
+			]
+			subtitle: "Show me the numbers"
+			tasks: [
+				{
+					id: "38B92D1799F0519F"
+					item: "create:display_link"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "31CAB2F9A2BA3D69"
+					item: "create:display_board"
+					type: "item"
+				}
+			]
+			title: "Information Age"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"485985181EC79428"
+			]
+			description: [
+				"An &eElevator Pulley&r with &eElevator Contacts&r on each floor makes a real elevator. Call it from any floor and ride in style."
+			]
+			id: "3CAAB02804A04095"
+			rewards: [
+				{
+					id: "3E6D909EA7A92BD0"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Elevators!"
+			tasks: [
+				{
+					id: "43557DDDFBB4C4F6"
+					item: "create:elevator_pulley"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3E0D4FE9AB2A4A40"
+					item: "create:elevator_contact"
+					type: "item"
+				}
+			]
+			title: "Going Up"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3CAAB02804A04095"
+			]
+			description: [
+				"The &eClockwork Bearing&r turns attached blocks like the hands of a clock, matching the in-game time."
+			]
+			id: "1D305EA4A63FF209"
+			optional: true
+			rewards: [
+				{
+					id: "5536010E0ABBA892"
+					item: "create:cuckoo_clock"
+					type: "item"
+				}
+			]
+			subtitle: "Build a giant clock"
+			tasks: [
+				{
+					id: "47779FD11D07600C"
+					item: "create:clockwork_bearing"
+					type: "item"
+				}
+			]
+			title: "Tick Tock"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"3CAAB02804A04095"
+			]
+			description: [
+				"&eContraption Controls&r turn the tools on a moving contraption on and off. A &eLinked Controller&r is a handheld remote that sends redstone link signals from your buttons."
+			]
+			id: "2E9AD78CFF913F53"
+			rewards: [
+				{
+					id: "6B77597978B67B58"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Drive it yourself"
+			tasks: [
+				{
+					id: "28BAA63B082F4754"
+					item: "create:contraption_controls"
+					type: "item"
+				}
+				{
+					id: "64254BD6982D34B7"
+					item: "create:linked_controller"
+					type: "item"
+				}
+			]
+			title: "Remote Control"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2E9AD78CFF913F53"
+			]
+			description: [
+				"A &eMechanical Roller&r on a moving contraption flattens and paves the ground beneath it. Put one on a train to lay a road as you go."
+			]
+			id: "41818902C5032F2C"
+			rewards: [
+				{
+					count: 32
+					id: "18D80857FD592153"
+					item: "minecraft:stone_bricks"
+					type: "item"
+				}
+			]
+			subtitle: "Roads, automatically"
+			tasks: [
+				{
+					id: "57F964DE59048494"
+					item: "create:mechanical_roller"
+					type: "item"
+				}
+			]
+			title: "Paving the Way"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2AD52C75F9081D29"
+			]
+			description: [
+				"The &eSlicer&r from Slice \\& Dice holds a knife and cuts items on a depot or belt below it: the Farmer's Delight cutting board, automated."
+			]
+			icon: "sliceanddice:slicer"
+			id: "2DBF9B737DC8A8FF"
+			rewards: [
+				{
+					id: "51CD1C95F6B388E4"
+					item: "farmersdelight:iron_knife"
+					type: "item"
+				}
+			]
+			subtitle: "Automatic chopping"
+			tasks: [
+				{
+					id: "794D32D239089BB6"
+					item: "sliceanddice:slicer"
+					type: "item"
+				}
+			]
+			title: "Slice \\& Dice"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2DBF9B737DC8A8FF"
+			]
+			description: [
+				"The &eSprinkler&r sprays the fluid piped into it over the area below. Water hydrates farmland, and other fluids have their own effects. Check JEI."
+			]
+			id: "1D46007ACEFBCE88"
+			rewards: [
+				{
+					count: 16
+					id: "42AF58F86045DE3E"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Grow, grow, grow"
+			tasks: [
+				{
+					id: "4AFB8075CC5D74EE"
+					item: "sliceanddice:sprinkler"
+					type: "item"
+				}
+			]
+			title: "Garden Hose"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2AD52C75F9081D29"
+				"43075ECCCFB5DC29"
+			]
+			description: [
+				"The &eBrass Sifter&r takes the stronger meshes and processes much faster than the basic sifter. Feed it with a funnel and let it run."
+			]
+			icon: "createsifter:brass_sifter"
+			id: "6D1F2B2DDA659871"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0ACDF4401400EB6E"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Sift faster, find more"
+			tasks: [
+				{
+					id: "11427BCA393BCC2A"
+					item: "createsifter:brass_sifter"
+					type: "item"
+				}
+				{
+					id: "729AEB1EE4108D37"
+					item: "createsifter:brass_mesh"
+					type: "item"
+				}
+			]
+			title: "Brass Sifter"
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2AD52C75F9081D29"
+			]
+			description: [
+				"A &eCopper Backtank&r fills with air when placed on a spinning shaft. Wear it with a &eDiving Helmet&r to breathe underwater, and add &eDiving Boots&r to walk on the sea floor."
+			]
+			id: "25E8EE95ECF72B61"
+			rewards: [
+				{
+					id: "48D751E803091B93"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Diving gear"
+			tasks: [
+				{
+					id: "5AB7B5A78350BF61"
+					item: "create:copper_backtank"
+					type: "item"
+				}
+				{
+					id: "21DBB428F0FAF089"
+					item: "create:copper_diving_helmet"
+					type: "item"
+				}
+				{
+					id: "0594CC43DD1B08EC"
+					item: "create:copper_diving_boots"
+					type: "item"
+				}
+			]
+			title: "Deep Breath"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"25E8EE95ECF72B61"
+				"45B598C8A2506F3D"
+			]
+			description: [
+				"The &eExtendo Grip&r lets you reach blocks much farther away. With a backtank on, it uses air instead of durability."
+			]
+			id: "03242B39B60B988A"
+			rewards: [
+				{
+					id: "073F00B4B3579FEE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Reach for it"
+			tasks: [
+				{
+					id: "0B9104129A062D91"
+					item: "create:extendo_grip"
+					type: "item"
+				}
+			]
+			title: "Long Arm of the Law"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"25E8EE95ECF72B61"
+				"45B598C8A2506F3D"
+			]
+			description: [
+				"The &ePotato Cannon&r fires almost anything in your inventory, powered by air from your backtank. Different ammo does different things. Watermelon is a classic."
+			]
+			id: "5879884BE1175E0E"
+			rewards: [
+				{
+					count: 32
+					id: "405D218747163996"
+					item: "minecraft:potato"
+					type: "item"
+				}
+			]
+			subtitle: "Potatoes at high velocity"
+			tasks: [
+				{
+					id: "6C0E960ADAD4F6E9"
+					item: "create:potato_cannon"
+					type: "item"
+				}
+			]
+			title: "Spud Gun"
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"45B598C8A2506F3D"
+			]
+			description: [
+				"The &eWand of Symmetry&r mirrors every block you place across a plane you set. Great for castles and statues."
+			]
+			id: "0359D853588F3C80"
+			optional: true
+			rewards: [
+				{
+					id: "7DAC4CC06C496165"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Mirror, mirror"
+			tasks: [
+				{
+					id: "2F522DD7366D07D8"
+					item: "create:wand_of_symmetry"
+					type: "item"
+				}
+			]
+			title: "Perfectly Balanced"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"2AD52C75F9081D29"
+			]
+			description: [
+				"Use a &eSchematic and Quill&r to select an area and save it. At a &eSchematic Table&r you can load saved schematics, including ones from the internet placed in your schematics folder."
+			]
+			id: "2101ADBD9C06E4A0"
+			rewards: [
+				{
+					count: 4
+					id: "457AE905A0A70F07"
+					item: "create:empty_schematic"
+					type: "item"
+				}
+			]
+			subtitle: "Save a build"
+			tasks: [
+				{
+					id: "7FBED1D50800F656"
+					item: "create:schematic_and_quill"
+					type: "item"
+				}
+				{
+					id: "19E75CF6762069AE"
+					item: "create:schematic_table"
+					type: "item"
+				}
+			]
+			title: "Blueprints"
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"2101ADBD9C06E4A0"
+			]
+			description: [
+				"The &eSchematicannon&r reads a schematic and builds it block by block, using gunpowder and blocks from a chest beside it."
+			]
+			id: "1CB1953009C9DD3F"
+			rewards: [
+				{
+					count: 32
+					id: "3B82289B483D86DF"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06FCA165A7F1CA3F"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Build it for me"
+			tasks: [
+				{
+					id: "70FB990604508D0D"
+					item: "create:schematicannon"
+					type: "item"
+				}
+			]
+			title: "Printing Press"
+			x: 4.0d
+			y: 7.5d
+		}
+	]
+	subtitle: [
+		"Heat, brass, and machines that think"
+	]
+	title: "Create: Brass \\& Automation"
+}

@@ -2,13 +2,106 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "quality_of_life"
-	group: "3B5C83FCB565F8F8"
+	group: "428A1E1F897E02E8"
 	icon: "buildinggadgets2:gadget_building"
 	id: "65ED6DF985A57900"
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"This chapter is a grab bag of handy gadgets. None of them are required, but all of them save you time. Pick whatever looks fun!"
+			]
+			icon: "toolbelt:belt"
+			id: "3BBB37366DC6AFE7"
+			rewards: [
+				{
+					id: "443418D070D646C6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Work smarter, not harder"
+			tasks: [
+				{
+					id: "6C0273E5029D1EB3"
+					title: "Show me the goodies"
+					type: "checkmark"
+				}
+			]
+			title: "Little Luxuries"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"A &eConstruction Wand&r extends the surface you click on, placing blocks from your inventory. Perfect for walls and floors. Shift-scroll or press the wand key to change its mode."
+			]
+			id: "00C574B0467DD22A"
+			rewards: [
+				{
+					count: 64
+					id: "586112DB884D0051"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+			]
+			subtitle: "Place a whole row at once"
+			tasks: [
+				{
+					id: "25701832543C6C29"
+					item: "constructionwand:stone_wand"
+					type: "item"
+				}
+			]
+			title: "Wand of Building"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"00C574B0467DD22A"
+			]
+			description: [
+				"Higher-tier wands place more blocks at once and last longer. The diamond wand never breaks. Add an &eAngel Core&r to place blocks in mid-air."
+			]
+			id: "623ED421D9629437"
+			rewards: [
+				{
+					id: "1C1F3B4E599E1EA4"
+					item: "constructionwand:core_angel"
+					type: "item"
+				}
+			]
+			subtitle: "More blocks per click"
+			tasks: [
+				{
+					id: "2E7F596EDF8C24CB"
+					item: "constructionwand:diamond_wand"
+					type: "item"
+				}
+			]
+			title: "Bigger, Better Wand"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"The &eBuilding Gadgets&r place, swap, copy, cut and remove whole areas at a time. They run on power (FE), so you will want a way to charge them."
+				""
+				"Scroll with the gadget key held to change size and mode. The Copy-Paste gadget plus a Template Manager lets you save builds as templates."
+			]
 			icon: "buildinggadgets2:gadget_building"
 			id: "29752A4C30A082F4"
 			rewards: [
@@ -22,6 +115,12 @@
 					id: "029B47FF2111561D"
 					item: "minecraft:paper"
 					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "76175776CDA221C9"
+					table_id: 5557977682739783447L
+					type: "loot"
 				}
 			]
 			subtitle: "Build a full set of Direwolf20's Building Gadgets!"
@@ -38,22 +137,12 @@
 				}
 				{
 					id: "338808D478509D09"
-					item: {
-						Count: 1b
-						id: "buildinggadgets2:gadget_copy_paste"
-						tag: { }
-					}
+					item: "buildinggadgets2:gadget_copy_paste"
 					type: "item"
 				}
 				{
 					id: "1DEC8E6458D22F1F"
-					item: {
-						Count: 1b
-						id: "buildinggadgets2:gadget_cut_paste"
-						tag: {
-							pastereplace: 1b
-						}
-					}
+					item: "buildinggadgets2:gadget_cut_paste"
 					type: "item"
 				}
 				{
@@ -63,85 +152,53 @@
 				}
 			]
 			title: "Building Gadgets!"
-			x: 0.0d
+			x: -1.5d
 			y: 0.0d
 		}
 		{
-			description: ["A Temporal Pouch is like a \"Time in a Bottle\" bottle, it stores time in it equal to the time it spends in your inventory. You can then use it on a block to speed it up!"]
-			id: "2DAE4307D7C05489"
-			rewards: [{
-				command: "/gag give_time @p 12000"
-				elevate_perms: true
-				id: "4468692CF4FCF324"
-				silent: true
-				type: "command"
-			}]
-			subtitle: "Make a Temporal Pouch!"
-			tasks: [{
-				id: "5EA8E53724D5B8AF"
-				item: {
-					Count: 1b
-					id: "gag:time_sand_pouch"
-					tag: { }
+			dependencies: [
+				"29752A4C30A082F4"
+			]
+			description: [
+				"The &eCharging Station&r burns coal (or any furnace fuel) to make power and charges whatever you put in its slot. A simple way to top up your gadgets and scanner before Create electricity comes along."
+			]
+			id: "55BF95058A194526"
+			rewards: [
+				{
+					count: 4
+					id: "03F1CEA15F050D94"
+					item: "minecraft:coal_block"
+					type: "item"
 				}
-				type: "item"
-			}]
-			title: "Time in a...bag?"
-			x: -1.0d
-			y: 0.0d
-		}
-		{
-			description: ["Tool Belts can store tools in a radial menu that you can access via a configurable keybind!"]
-			id: "7ED3B65CB9BDD50F"
-			rewards: [{
-				count: 2
-				id: "77A1AD5627E200F1"
-				item: "toolbelt:pouch"
-				type: "item"
-			}]
-			subtitle: "Make a Tool Belt!"
-			tasks: [{
-				id: "4D57AC38587BCAB6"
-				item: "toolbelt:belt"
-				type: "item"
-			}]
-			title: "Fashion Statement!"
-			x: 1.0d
-			y: 0.0d
-		}
-		{
-			description: ["Certain blocks like dirt paths increase your speed while you walk on them!"]
-			icon: "minecraft:dirt_path"
-			id: "068AD143115E880E"
-			rewards: [{
-				id: "2578B819CE61CB1D"
-				item: {
-					Count: 1b
-					id: "minecraft:splash_potion"
-					tag: {
-						Potion: "minecraft:long_swiftness"
-					}
+			]
+			subtitle: "Recharge your gadgets"
+			tasks: [
+				{
+					id: "231862065860E0F4"
+					item: "charginggadgets:charging_station"
+					type: "item"
 				}
-				type: "item"
-			}]
-			subtitle: "Gotta go fast!"
-			tasks: [{
-				id: "374C28D4BF9CD612"
-				title: "Block Runner!"
-				type: "checkmark"
-			}]
-			x: 2.0d
+			]
+			title: "Juice Box"
+			x: -3.0d
 			y: 0.0d
 		}
 		{
-			description: ["Armor Stands and Straw Statues can be posed by crouching and right clicking them! Bring your builds to life!"]
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"Armor Stands and Straw Statues can be posed by crouching and right-clicking them. Bring your builds to life!"
+			]
 			icon: "strawstatues:straw_statue"
 			id: "5D879FC95E6042F0"
-			rewards: [{
-				id: "2B1139CB65764C22"
-				type: "xp_levels"
-				xp_levels: 5
-			}]
+			rewards: [
+				{
+					id: "2B1139CB65764C22"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
 			subtitle: "If I only had a brain!"
 			tasks: [
 				{
@@ -156,165 +213,367 @@
 				}
 			]
 			title: "Statues!"
-			x: -2.0d
-			y: 0.0d
+			x: -1.5d
+			y: 1.5d
 		}
 		{
-			description: ["DimStorage adds channel based chest and tanks that can be connected together and transfer items and fluids over an infinite range!"]
-			icon: "dimstorage:dimensional_chest"
-			id: "7E96329A68C1DEB0"
-			rewards: [{
-				id: "576820BFCAD80E65"
-				item: "dimstorage:dimensional_tablet"
-				type: "item"
-			}]
-			subtitle: "Electronic Ender Storage :)"
+			dependencies: [
+				"5D879FC95E6042F0"
+			]
+			description: [
+				"The &eBag of Yurting&r scoops up a small area of blocks (chests and all) and puts it back down somewhere else. Perfect for a camping tent or moving a starter hut."
+			]
+			id: "70275D1755F3933A"
+			rewards: [
+				{
+					id: "2A53490607D44F06"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Moving day made easy"
 			tasks: [
 				{
-					id: "7ACC3AADCC4AFD30"
-					item: "dimstorage:dimensional_chest"
-					type: "item"
-				}
-				{
-					id: "01691CA491CEA5A3"
-					item: "dimstorage:dimensional_tank"
+					id: "2631CDBFABE82BE0"
+					item: "bagofyurting:bag_of_yurting"
 					type: "item"
 				}
 			]
-			title: "DimStorage"
+			title: "Pack Up the House"
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"Certain blocks, like dirt paths, speed you up while you walk on them. Lay paths between your buildings and zoom!"
+			]
+			icon: "minecraft:dirt_path"
+			id: "068AD143115E880E"
+			rewards: [
+				{
+					id: "2578B819CE61CB1D"
+					item: {
+						Count: 1b
+						id: "minecraft:splash_potion"
+						tag: {
+							Potion: "minecraft:long_swiftness"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Gotta go fast!"
+			tasks: [
+				{
+					id: "374C28D4BF9CD612"
+					title: "Block Runner!"
+					type: "checkmark"
+				}
+			]
+			title: "Block Runner"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"The &eRedstone Quill&r uses redstone from your inventory and lets you draw redstone on walls and ceilings. The Pen holds its own redstone supply."
+			]
+			icon: "redstonepen:quill"
+			id: "4B8D5C9AA8D26EBF"
+			rewards: [
+				{
+					count: 2
+					id: "1D9A2BA8AEB121A5"
+					item: "minecraft:redstone_block"
+					random_bonus: 3
+					type: "item"
+				}
+			]
+			subtitle: "Draw with redstone!"
+			tasks: [
+				{
+					id: "2C8B5A9DEB10D70B"
+					item: "redstonepen:quill"
+					type: "item"
+				}
+			]
+			title: "Better Redstone!"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4B8D5C9AA8D26EBF"
+			]
+			description: [
+				"A &eMega Torch&r stops hostile mobs spawning naturally in a huge area around it. Put one in the middle of your base and enjoy peaceful nights."
+				""
+				"The &eDread Lamp&r does the same for animals, if you are tired of cows wandering into your factory."
+			]
+			id: "7086A55E6A22F1A7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "22A80AEBA8920F9B"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "A torch so big it scares monsters"
+			tasks: [
+				{
+					id: "5DB443CDBCA543EF"
+					item: "torchmaster:megatorch"
+					type: "item"
+				}
+			]
+			title: "Monster Repellent"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"&eTool Belts&r store tools in a radial menu you can open with a keybind (look for &eTool Belt&r in Controls). Add pouches for more slots."
+			]
+			icon: "toolbelt:belt"
+			id: "7ED3B65CB9BDD50F"
+			rewards: [
+				{
+					count: 2
+					id: "77A1AD5627E200F1"
+					item: "toolbelt:pouch"
+					type: "item"
+				}
+			]
+			subtitle: "Make a Tool Belt!"
+			tasks: [
+				{
+					id: "4D57AC38587BCAB6"
+					item: "toolbelt:belt"
+					type: "item"
+				}
+			]
+			title: "Fashion Statement!"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"Magnets pull nearby items to you. Right-click to toggle. The Advanced Magnet has a bigger range and a filter."
+			]
+			icon: "simplemagnets:basicmagnet"
+			id: "1C8E0D0FCE0160FD"
+			rewards: [
+				{
+					id: "5C43B7038D2FE036"
+					item: "simplemagnets:advancedmagnet"
+					type: "item"
+				}
+			]
+			subtitle: "Just remember to turn it off around your friends!"
+			tasks: [
+				{
+					id: "03BE9DF2CB61B5C5"
+					item: "simplemagnets:basicmagnet"
+					type: "item"
+				}
+			]
+			title: "Pulling Items!"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3BBB37366DC6AFE7"
+			]
+			description: [
+				"Lassos catch animals so you can carry them home. The Golden Lasso is the starter; the Diamond Lasso holds more. There are also Aqua and Hostile lassos for fish and monsters."
+			]
+			icon: "moblassos:golden_lasso"
+			id: "3F204AE5A93BEF78"
+			rewards: [
+				{
+					id: "6FE4C6E00E143C1E"
+					item: "minecraft:lead"
+					type: "item"
+				}
+			]
+			subtitle: "Be nice to your Pals!"
+			tasks: [
+				{
+					id: "44A14C69B6CE65F9"
+					item: "moblassos:diamond_lasso"
+					type: "item"
+				}
+			]
+			title: "Catching Animals!"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1C8E0D0FCE0160FD"
+			]
+			description: [
+				"The &eScanner&r shows ores, chests, mobs and more through walls once you fit it with modules. Charge it in a Charging Station, put modules in it, and right-click to scan."
+			]
+			id: "4787DFEEED3088B4"
+			rewards: [
+				{
+					id: "78EEA5B2C72C04E1"
+					item: "scannable:rare_ores_module"
+					type: "item"
+				}
+			]
+			subtitle: "Ping!"
+			tasks: [
+				{
+					id: "171FAEADA017AB10"
+					item: "scannable:scanner"
+					type: "item"
+				}
+				{
+					id: "754CDA713046569A"
+					item: "scannable:common_ores_module"
+					type: "item"
+				}
+			]
+			title: "Ore Radar"
 			x: 3.0d
 			y: 0.0d
 		}
 		{
-			description: ["This item allows you to prevent the spawning of wondering traders around your base!"]
-			id: "15B2FD2E00DF9CBD"
-			rewards: [{
-				id: "28687C74E98E67ED"
-				item: "gag:sacred_salt"
-				random_bonus: 3
-				type: "item"
-			}]
-			subtitle: "For when you have enough leads."
-			tasks: [{
-				id: "7014615078411383"
-				item: "gag:no_solicitors"
-				type: "item"
-			}]
-			title: "Wonderer No More!"
-			x: -3.0d
-			y: 0.0d
-		}
-		{
-			description: ["Travel to other dimensions through paintings!"]
-			icon: "dimpaintings:nether_painting"
-			id: "0710C57EC227A19B"
-			subtitle: "It must be magic!"
+			dependencies: [
+				"7ED3B65CB9BDD50F"
+			]
+			description: [
+				"A Temporal Pouch is like a time-in-a-bottle: it fills with time while it sits in your inventory. Use it on a block to speed it up. Crops, furnaces, machines... it all goes faster."
+			]
+			icon: "gag:time_sand_pouch"
+			id: "2DAE4307D7C05489"
+			rewards: [
+				{
+					command: "/gag give_time @p 12000"
+					elevate_perms: true
+					id: "4468692CF4FCF324"
+					silent: true
+					type: "command"
+				}
+			]
+			subtitle: "Make a Temporal Pouch!"
 			tasks: [
 				{
-					id: "346AE3A76516BB33"
-					item: "dimpaintings:overworld_painting"
-					type: "item"
-				}
-				{
-					id: "4DDB6C24E45B7A65"
-					item: "dimpaintings:nether_painting"
-					type: "item"
-				}
-				{
-					id: "411E406FCF468523"
-					item: "dimpaintings:end_painting"
+					id: "5EA8E53724D5B8AF"
+					item: "gag:time_sand_pouch"
 					type: "item"
 				}
 			]
-			title: "Travel by Paintings"
-			x: 0.0d
-			y: 1.0d
+			title: "Time in a... Bag?"
+			x: 3.0d
+			y: -1.5d
 		}
 		{
-			description: ["This items uses redstone from your inventory and allows you to draw redstone on walls!"]
-			id: "4B8D5C9AA8D26EBF"
-			rewards: [{
-				count: 2
-				id: "1D9A2BA8AEB121A5"
-				item: "minecraft:redstone_block"
-				random_bonus: 3
-				type: "item"
-			}]
-			subtitle: "Draw with redstone!"
-			tasks: [{
-				id: "2C8B5A9DEB10D70B"
-				item: "redstonepen:quill"
-				type: "item"
-			}]
-			title: "Better Redstone!"
-			x: 1.0d
-			y: 1.0d
-		}
-		{
-			description: ["This item allows you capture animals! Farming just got easier!"]
-			id: "3F204AE5A93BEF78"
-			rewards: [{
-				id: "6FE4C6E00E143C1E"
-				item: "minecraft:lead"
-				type: "item"
-			}]
-			subtitle: "Be nice to your Pals!"
-			tasks: [{
-				id: "44A14C69B6CE65F9"
-				item: "moblassos:diamond_lasso"
-				type: "item"
-			}]
-			title: "Catching Animals!"
-			x: -1.0d
-			y: 1.0d
-		}
-		{
-			id: "49B406E791B0169C"
-			rewards: [{
-				id: "2684F129796729F1"
-				item: "paraglider:paraglider"
-				type: "item"
-			}]
-			subtitle: "Float like a butterstick"
-			tasks: [{
-				id: "60AE6D895266BE66"
-				item: {
-					Count: 1b
-					id: "hangglider:hang_glider"
-					tag: {
-						Damage: 0
-					}
+			dependencies: [
+				"2DAE4307D7C05489"
+			]
+			description: [
+				"The &eHearthstone&r takes you back to your bed or respawn point after a short channel. The &eEscape Rope&r pulls you up out of a deep cave to the surface."
+			]
+			id: "5A188B2727677FAA"
+			rewards: [
+				{
+					count: 2
+					id: "58B7C12B5D862825"
+					item: "gag:escape_rope"
+					type: "item"
 				}
-				type: "item"
-			}]
-			x: -2.0d
-			y: 1.0d
+			]
+			subtitle: "Home in an instant"
+			tasks: [
+				{
+					id: "539989FADBEB7AD2"
+					item: "gag:hearthstone"
+					type: "item"
+				}
+			]
+			title: "There and Back Again"
+			x: 4.5d
+			y: -1.5d
 		}
 		{
-			id: "1C8E0D0FCE0160FD"
-			rewards: [{
-				id: "5C43B7038D2FE036"
-				item: {
-					Count: 1b
-					id: "simplemagnets:advancedmagnet"
-					tag: { }
+			dependencies: [
+				"3F204AE5A93BEF78"
+			]
+			description: [
+				"This sign stops Wandering Traders from spawning around your base. Sacred Salt does something similar for monsters: sprinkle it to keep a spot spawn-free."
+			]
+			icon: "gag:no_solicitors"
+			id: "15B2FD2E00DF9CBD"
+			rewards: [
+				{
+					id: "28687C74E98E67ED"
+					item: "gag:sacred_salt"
+					random_bonus: 3
+					type: "item"
 				}
-				type: "item"
-			}]
-			subtitle: "Just remember to turn it off around your friends!"
-			tasks: [{
-				id: "03BE9DF2CB61B5C5"
-				item: {
-					Count: 1b
-					id: "simplemagnets:basicmagnet"
-					tag: { }
+			]
+			subtitle: "For when you have enough leads."
+			tasks: [
+				{
+					id: "7014615078411383"
+					item: "gag:no_solicitors"
+					type: "item"
 				}
-				type: "item"
-			}]
-			title: "Pulling Items!"
-			x: 2.0d
-			y: 1.0d
+			]
+			title: "Wanderer No More!"
+			x: 3.0d
+			y: 1.5d
 		}
+		{
+			dependencies: [
+				"15B2FD2E00DF9CBD"
+			]
+			description: [
+				"&eMining Dynamite&r blows up stone but leaves ores behind. &eFishing Dynamite&r... well, you can guess. Throw responsibly."
+			]
+			id: "7138285F8AC74473"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "1903EA95569E5184"
+					item: "gag:fishing_dynamite"
+					type: "item"
+				}
+			]
+			subtitle: "For the impatient miner"
+			tasks: [
+				{
+					count: 4L
+					id: "1E8288BA1013CF13"
+					item: "gag:mining_dynamite"
+					type: "item"
+				}
+			]
+			title: "Boom, Baby"
+			x: 4.5d
+			y: 1.5d
+		}
+	]
+	subtitle: [
+		"Little luxuries that make life easier"
 	]
 	title: "Quality of Life"
 }

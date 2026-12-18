@@ -1,0 +1,1003 @@
+{
+	autofocus_id: "62AAC9A1E68E7C4F"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "botania"
+	group: "1E6B9A0C4D2F7853"
+	icon: "botania:lexicon"
+	id: "4C1B85A1C289EF0D"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"&dBotania&r is tech magic built on flowers. Special flowers make &emana&r, and other flowers and machines spend it."
+				""
+				"Craft the &eLexica Botania&r (a book plus any sapling). It explains everything and updates as you go."
+			]
+			icon: "botania:lexicon"
+			id: "62AAC9A1E68E7C4F"
+			rewards: [
+				{
+					id: "1FE297E23D4B823F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Magic from flowers"
+			tasks: [
+				{
+					id: "212D85AFD7703F46"
+					item: "botania:lexicon"
+					type: "item"
+				}
+			]
+			title: "Botania"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"62AAC9A1E68E7C4F"
+			]
+			description: [
+				"&eMystical Flowers&r grow wild in all sorts of colours. Break them, or use bone meal on grass near them, and craft them into &epetals&r."
+			]
+			icon: "botania:white_mystical_flower"
+			id: "77674BDDA0AA6222"
+			rewards: [
+				{
+					count: 16
+					id: "1625FA4FB222B364"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Petals galore"
+			tasks: [
+				{
+					count: 16L
+					icon: "botania:white_petal"
+					id: "331FEDEB8886DD19"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "botania:petals"
+						}
+					}
+					title: "Any petals"
+					type: "item"
+				}
+			]
+			title: "Mystical Flowers"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"77674BDDA0AA6222"
+			]
+			description: [
+				"Fill a &ePetal Apothecary&r with water, throw in the petals for a recipe, then a seed. Out pops a special flower!"
+			]
+			id: "1D4B5F644AF97849"
+			rewards: [
+				{
+					count: 16
+					id: "52F083410980F860"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			subtitle: "Where flowers are made"
+			tasks: [
+				{
+					id: "28741D6898E9F23B"
+					item: "botania:apothecary_default"
+					type: "item"
+				}
+			]
+			title: "Petal Apothecary"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D4B5F644AF97849"
+			]
+			description: [
+				"The &ePure Daisy&r slowly turns logs and stone placed around it into &eLivingwood&r and &eLivingrock&r, the building blocks of Botania."
+			]
+			id: "6456FB000E58A8F2"
+			rewards: [
+				{
+					count: 16
+					id: "328312699666E911"
+					item: "botania:livingrock"
+					type: "item"
+				}
+			]
+			subtitle: "Living stone and wood"
+			tasks: [
+				{
+					id: "6137FF159ECEB186"
+					item: "botania:pure_daisy"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1C08734D05196DC4"
+					item: "botania:livingwood_log"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "64263839B59DDE23"
+					item: "botania:livingrock"
+					type: "item"
+				}
+			]
+			title: "Pure Daisy"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1D4B5F644AF97849"
+			]
+			description: [
+				"The &eWand of the Forest&r links flowers to spreaders and pools, and rotates things. Shift-right-click to change its mode."
+			]
+			id: "6B816E600A2815CD"
+			rewards: [
+				{
+					id: "3202071D981BBC17"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Bind and rotate"
+			tasks: [
+				{
+					id: "1A57620AE317894A"
+					item: "botania:twig_wand"
+					type: "item"
+				}
+			]
+			title: "Wand of the Forest"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6B816E600A2815CD"
+			]
+			description: [
+				"&eGenerating flowers&r make mana. The &eEndoflame&r burns any furnace fuel dropped near it. Simple and reliable."
+			]
+			id: "2B9DB8257966B548"
+			rewards: [
+				{
+					count: 16
+					id: "6FBD127A4CDAC3BD"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "Your first mana"
+			tasks: [
+				{
+					id: "5C4E8365925376A4"
+					item: "botania:endoflame"
+					type: "item"
+				}
+			]
+			title: "Endoflame"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6456FB000E58A8F2"
+				"2B9DB8257966B548"
+			]
+			description: [
+				"A &eMana Spreader&r collects mana from nearby generating flowers and fires it as a burst. Point it at a pool with the wand."
+			]
+			id: "1418BD9A33284D73"
+			rewards: [
+				{
+					id: "6BBC4A891700E4A7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Send it flying"
+			tasks: [
+				{
+					id: "7EF3E00E607FE2DB"
+					item: "botania:mana_spreader"
+					type: "item"
+				}
+			]
+			title: "Mana Spreader"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1418BD9A33284D73"
+			]
+			description: [
+				"A &eMana Pool&r stores mana. Many items change when you toss them into a full-ish pool: iron becomes &eManasteel&r, ender pearls become &eMana Pearls&r, diamonds become &eMana Diamonds&r."
+			]
+			id: "1643AB7C0C6159BC"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2F4C0048D844749F"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A pool of magic"
+			tasks: [
+				{
+					id: "58103F21A6309A31"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+			]
+			title: "Mana Pool"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1643AB7C0C6159BC"
+			]
+			description: [
+				"Infuse some iron, an ender pearl and a diamond. These are the core ingredients of the rest of the mod."
+			]
+			id: "07CAB569EA4DF3E1"
+			rewards: [
+				{
+					count: 4
+					id: "7399B626A618E2AA"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Manasteel, pearls and diamonds"
+			tasks: [
+				{
+					count: 8L
+					id: "76509A8866BB5F8D"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+				{
+					id: "43770EC33879FD9D"
+					item: "botania:mana_pearl"
+					type: "item"
+				}
+				{
+					id: "7DFD107185DD5696"
+					item: "botania:mana_diamond"
+					type: "item"
+				}
+			]
+			title: "Mana Infusion"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1643AB7C0C6159BC"
+			]
+			description: [
+				"A &eMana Tablet&r holds mana in your inventory. Manasteel tools draw from it to repair themselves."
+			]
+			id: "62AFED6901B8B3D1"
+			rewards: [
+				{
+					id: "3300459D0BC2C231"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Mana Tablet"
+			tasks: [
+				{
+					id: "695529F5300F4FDC"
+					item: "botania:mana_tablet"
+					type: "item"
+				}
+			]
+			title: "Mana on the Go"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"07CAB569EA4DF3E1"
+			]
+			description: [
+				"&eManasteel&r tools and armor are about as strong as iron but repair themselves with mana from your inventory."
+			]
+			icon: "botania:manasteel_pick"
+			id: "3FAAFE9FFF100418"
+			rewards: [
+				{
+					id: "061EFEB4396774F6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Self-repairing"
+			tasks: [
+				{
+					id: "7166CBA28870B297"
+					item: "botania:manasteel_pick"
+					type: "item"
+				}
+			]
+			title: "Manasteel Tools"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2B9DB8257966B548"
+			]
+			description: [
+				"The &eHydroangeas&r drinks still water around it. Slow but free."
+			]
+			id: "12A2A667B80E43D9"
+			optional: true
+			rewards: [
+				{
+					id: "77105F289573EEEB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Mana from water"
+			tasks: [
+				{
+					id: "74B28643F8C9D4BB"
+					item: "botania:hydroangeas"
+					type: "item"
+				}
+			]
+			title: "Hydroangeas"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2B9DB8257966B548"
+			]
+			description: [
+				"Stronger generating flowers: the &eThermalily&r eats lava, the &eEntropinnyum&r eats TNT explosions, the &eGourmaryllis&r eats food and the &eRosa Arcana&r drinks XP. Pick one that suits your base."
+			]
+			icon: "botania:thermalily"
+			id: "230C5841D2D8A6F4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7BBD5298D7F21262"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Serious mana"
+			tasks: [
+				{
+					id: "0AA7DF41846E04CF"
+					item: "botania:thermalily"
+					type: "item"
+				}
+			]
+			title: "Power Flowers"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"07CAB569EA4DF3E1"
+			]
+			description: [
+				"The &eRunic Altar&r turns items and mana into &erunes&r. Throw in the ingredients, add livingrock, and tap it with your wand."
+			]
+			id: "531F5974EF2586D6"
+			rewards: [
+				{
+					count: 16
+					id: "49CF2B3CE792850B"
+					item: "botania:livingrock"
+					type: "item"
+				}
+			]
+			subtitle: "Carve some runes"
+			tasks: [
+				{
+					id: "47B70B68B51FE9B0"
+					item: "botania:runic_altar"
+					type: "item"
+				}
+			]
+			title: "Runic Altar"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"531F5974EF2586D6"
+			]
+			description: [
+				"Carve all four elemental runes. They lead to the seasonal runes, then the sins."
+			]
+			icon: "botania:rune_fire"
+			id: "7F78AE582E2E1744"
+			rewards: [
+				{
+					id: "3AB7ADF1F7E26AD3"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Water, fire, earth, air"
+			tasks: [
+				{
+					id: "4231DB833A357235"
+					item: "botania:rune_water"
+					type: "item"
+				}
+				{
+					id: "31A75B7EBED296B6"
+					item: "botania:rune_fire"
+					type: "item"
+				}
+				{
+					id: "7979CB4017F9F577"
+					item: "botania:rune_earth"
+					type: "item"
+				}
+				{
+					id: "1210BD7709AAEE22"
+					item: "botania:rune_air"
+					type: "item"
+				}
+			]
+			title: "The Four Elements"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7F78AE582E2E1744"
+			]
+			description: [
+				"Seasonal runes are made from pairs of elemental runes. They go into many mid-game items."
+			]
+			icon: "botania:rune_spring"
+			id: "41990F41F38C6F69"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "548C459B47E28257"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Spring, summer, autumn, winter"
+			tasks: [
+				{
+					id: "31CE94501ABA5B6E"
+					item: "botania:rune_spring"
+					type: "item"
+				}
+				{
+					id: "505C963516D6C339"
+					item: "botania:rune_summer"
+					type: "item"
+				}
+				{
+					id: "04B706028EA64FD5"
+					item: "botania:rune_autumn"
+					type: "item"
+				}
+				{
+					id: "434B0CC610EDC713"
+					item: "botania:rune_winter"
+					type: "item"
+				}
+			]
+			title: "The Four Seasons"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"7F78AE582E2E1744"
+			]
+			description: [
+				"The &eRune of Mana&r is needed for terrasteel and many tools."
+			]
+			id: "384719EF17923DB0"
+			rewards: [
+				{
+					id: "65D15678B34514CB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Pure magic"
+			tasks: [
+				{
+					id: "1609EFC10035E9EF"
+					item: "botania:rune_mana"
+					type: "item"
+				}
+			]
+			title: "Rune of Mana"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"6456FB000E58A8F2"
+			]
+			description: [
+				"&eFunctional flowers&r use mana to do jobs. The &eAgricarnation&r grows crops, the &eHopperhock&r picks up items, and the &eRannuncarpus&r places blocks."
+			]
+			icon: "botania:agricarnation"
+			id: "251C0680F11357B0"
+			rewards: [
+				{
+					count: 16
+					id: "1E01482BD77467F8"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Functional flowers"
+			tasks: [
+				{
+					id: "477F92D3D816B2C0"
+					item: "botania:agricarnation"
+					type: "item"
+				}
+				{
+					id: "478791DB90C63494"
+					item: "botania:hopperhock"
+					type: "item"
+				}
+			]
+			title: "Helpful Flowers"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"251C0680F11357B0"
+				"1643AB7C0C6159BC"
+			]
+			description: [
+				"The &eOrechid&r turns nearby stone into random ores, at a heavy mana cost. Feed it well!"
+			]
+			id: "6CBF8A642A4A89C3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7ECC9A818DF8AE77"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Ores from stone"
+			tasks: [
+				{
+					id: "49F4EB20FE159831"
+					item: "botania:orechid"
+					type: "item"
+				}
+			]
+			title: "Orechid"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"251C0680F11357B0"
+			]
+			description: [
+				"The &eJaded Amaranthus&r plants new mystical flowers around itself, so you never run out of petals."
+			]
+			id: "18D0F5ADAF11B422"
+			optional: true
+			rewards: [
+				{
+					id: "35BBC4E04376E36B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Jaded Amaranthus"
+			tasks: [
+				{
+					id: "748F5AD548DA8C52"
+					item: "botania:jaded_amaranthus"
+					type: "item"
+				}
+			]
+			title: "Flower Garden"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"384719EF17923DB0"
+				"41990F41F38C6F69"
+			]
+			description: [
+				"Build the &eTerrestrial Agglomeration Plate&r on a pattern of livingrock and lapis. Drop on a manasteel ingot, mana pearl and mana diamond, then pump in a lot of mana."
+			]
+			id: "65F7805FCBDD3BF4"
+			rewards: [
+				{
+					id: "4219FC16853B5CAF"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "The Terra Plate"
+			tasks: [
+				{
+					id: "4D4B7B3611446838"
+					item: "botania:terra_plate"
+					type: "item"
+				}
+			]
+			title: "Terrestrial Agglomeration"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"65F7805FCBDD3BF4"
+			]
+			description: [
+				"&eTerrasteel&r is the stuff of legendary gear. It also opens the gateway to the elves."
+			]
+			id: "36DEC88E694A26C4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "73960F5772299005"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Green and glorious"
+			tasks: [
+				{
+					count: 2L
+					id: "3D7E028C1419D69F"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "Terrasteel"
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"36DEC88E694A26C4"
+			]
+			description: [
+				"The &eTerra Blade&r fires a beam when you swing at full charge. The &eTerra Shatterer&r pick grows stronger the more mana you feed it."
+			]
+			icon: "botania:terra_sword"
+			id: "6BBAAAC0B4989BFE"
+			optional: true
+			rewards: [
+				{
+					id: "0799949A39FB9F83"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Beam of light"
+			tasks: [
+				{
+					id: "13830B4A7A2C3877"
+					item: "botania:terra_sword"
+					type: "item"
+				}
+			]
+			title: "Terra Blade"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"36DEC88E694A26C4"
+			]
+			description: [
+				"Build the &eGateway Core&r in a frame of livingwood with glimmering livingwood, add pylons and mana pools, and open it with the wand. Toss items in to trade with the elves."
+			]
+			icon: "botania:alfheim_portal"
+			id: "71AF4563FF5B5375"
+			rewards: [
+				{
+					id: "64F6DEC6ED4FE207"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Trading with elves"
+			tasks: [
+				{
+					id: "4986246D43AA4C35"
+					item: "botania:alfheim_portal"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7C25D03CDF155E71"
+					item: "botania:natura_pylon"
+					type: "item"
+				}
+			]
+			title: "Gateway to Alfheim"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"71AF4563FF5B5375"
+			]
+			description: [
+				"The elves trade manasteel for &eElementium&r, mana pearls for &ePixie Dust&r and mana diamonds for &eDragonstone&r."
+			]
+			id: "371E5A181F389EC5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "07BC6DF98C318FDD"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Elementium, pixie dust and dragonstone"
+			tasks: [
+				{
+					count: 4L
+					id: "7A81445A36E40C5B"
+					item: "botania:elementium_ingot"
+					type: "item"
+				}
+				{
+					id: "5E91E455E0E9E24C"
+					item: "botania:pixie_dust"
+					type: "item"
+				}
+				{
+					id: "539C1453A13F1E6C"
+					item: "botania:dragonstone"
+					type: "item"
+				}
+			]
+			title: "Elven Goods"
+			x: 18.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"371E5A181F389EC5"
+			]
+			description: [
+				"&eGaia Pylons&r, placed around a beacon, are part of the ritual that summons the &eGuardian of Gaia&r. The &eLexica Botania&r has the full details."
+			]
+			id: "2D5769A483FA8678"
+			rewards: [
+				{
+					id: "62AD92A1DACF060D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Preparing for a fight"
+			tasks: [
+				{
+					count: 8L
+					id: "1BA6B8B57606E723"
+					item: "botania:gaia_pylon"
+					type: "item"
+				}
+			]
+			title: "Gaia Pylons"
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2D5769A483FA8678"
+			]
+			description: [
+				"Summon and defeat the &eGuardian of Gaia&r for &eGaia Spirits&r. It teleports, summons minions and hates cheese tactics. Clear the arena first!"
+			]
+			icon: "botania:life_essence"
+			id: "379C87B571265496"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3981A6DCD3824446"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "73F15839B73746F4"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Boss fight!"
+			tasks: [
+				{
+					entity: "botania:doppleganger"
+					icon: "botania:gaia_head"
+					id: "25A9C95229037C46"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 4L
+					id: "589CE16C35AA7AB9"
+					item: "botania:life_essence"
+					type: "item"
+				}
+			]
+			title: "Guardian of Gaia"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"379C87B571265496"
+			]
+			description: [
+				"Gaia Spirits make &eGaia Spirit Ingots&r, used for the finest Botania gear."
+			]
+			id: "6748F660B8D8215A"
+			optional: true
+			rewards: [
+				{
+					id: "52F3E8C77EFC5754"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "The very best"
+			tasks: [
+				{
+					id: "14B20B3CAB856BEF"
+					item: "botania:gaia_ingot"
+					type: "item"
+				}
+			]
+			title: "Gaia Spirit Ingot"
+			x: 18.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"379C87B571265496"
+			]
+			description: [
+				"The &eFlügel Tiara&r lets you fly using mana. Customise its wings with different gems."
+			]
+			id: "7CAF778F03FF6538"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "30D5F1EA99829A0F"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Wings!"
+			tasks: [
+				{
+					id: "2ABED6006FB93D65"
+					item: "botania:flight_tiara"
+					type: "item"
+				}
+			]
+			title: "Flügel Tiara"
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"07CAB569EA4DF3E1"
+			]
+			description: [
+				"&eSparks&r on pools and on the Terra Plate share mana between them without spreaders."
+			]
+			id: "1F2264ACB3A48808"
+			rewards: [
+				{
+					id: "28DCFC9743FF3E80"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Wireless mana"
+			tasks: [
+				{
+					count: 2L
+					id: "05B1223906F0A5F5"
+					item: "botania:spark"
+					type: "item"
+				}
+			]
+			title: "Sparks"
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1F2264ACB3A48808"
+				"371E5A181F389EC5"
+			]
+			description: [
+				"&eCorporea Sparks&r link chests into a network. Stand near a &eCorporea Index&r and type an item name in chat to have it delivered."
+			]
+			id: "4212014925B8C926"
+			optional: true
+			rewards: [
+				{
+					id: "38D069521412A2FA"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Ask for items out loud"
+			tasks: [
+				{
+					count: 2L
+					id: "34E86DC02A6DFA3A"
+					item: "botania:corporea_spark"
+					type: "item"
+				}
+				{
+					id: "2F6C9FF271C8F875"
+					item: "botania:corporea_index"
+					type: "item"
+				}
+			]
+			title: "Corporea"
+			x: 14.0d
+			y: -1.5d
+		}
+	]
+	subtitle: [
+		"Flower power, literally"
+	]
+	title: "Botania"
+}

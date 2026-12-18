@@ -1,0 +1,912 @@
+{
+	autofocus_id: "5634C3D1D226A5D3"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farm_fish"
+	group: "2F7C0B1D5E3A8964"
+	icon: "aquaculture:iron_fishing_rod"
+	id: "169A2E32AE1687CA"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Slow down and enjoy the countryside: grow hundreds of crops with &eCroptopia&r, run a farm with &eFarming for Blockheads&r and &eBotany Pots&r, keep villagers with &eEasy Villagers&r, and fish with &eAquaculture&r."
+			]
+			icon: "minecraft:wheat"
+			id: "5634C3D1D226A5D3"
+			rewards: [
+				{
+					count: 16
+					id: "6B094F3BE2B7F541"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "The good life"
+			tasks: [
+				{
+					id: "2F1FDE6D142F7B6D"
+					title: "Time to farm"
+					type: "checkmark"
+				}
+			]
+			title: "Farm \\& Fish"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4643F54B488D313C"
+				"79EE751F0DB96B76"
+				"35DB2399DE8861E9"
+				"198E676769AE14A5"
+			]
+			description: [
+				"Crops, critters, villagers and fish: your homestead is thriving. Put your feet up!"
+			]
+			icon: "minecraft:hay_block"
+			id: "6545166BB676FA9C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "59A2EFFAA0B58548"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "1560B457DAA958AC"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Farmer, fisher, villager whisperer"
+			tasks: [
+				{
+					id: "136F153EEA29DD21"
+					title: "Living the dream"
+					type: "checkmark"
+				}
+			]
+			title: "Country Living"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5634C3D1D226A5D3"
+			]
+			description: [
+				"&eCroptopia&r adds dozens of crops. Break grass and wild plants for seeds, or check the market. Collect a handful!"
+			]
+			icon: "croptopia:tomato_seed"
+			id: "59550334897DAD6B"
+			rewards: [
+				{
+					count: 16
+					id: "2A9875BBAA62C109"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Croptopia"
+			tasks: [
+				{
+					count: 8L
+					icon: "croptopia:tomato_seed"
+					id: "09038D11AB0FBC5F"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "croptopia:advancements_seeds"
+						}
+					}
+					title: "Any 8 Croptopia seeds"
+					type: "item"
+				}
+			]
+			title: "Seed Collector"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"59550334897DAD6B"
+			]
+			description: [
+				"Croptopia fruit trees (apple, cherry, banana, lemon and many more) grow fruit you can pick again and again. Plant a little orchard!"
+			]
+			icon: "croptopia:cherry_sapling"
+			id: "050A214B3C6C718D"
+			rewards: [
+				{
+					id: "190BAE94227D5001"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Fruit trees"
+			tasks: [
+				{
+					count: 3L
+					icon: "croptopia:cherry_sapling"
+					id: "4CB4F7510D94E5ED"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "croptopia:advancements_saplings"
+						}
+					}
+					title: "Any 3 fruit saplings"
+					type: "item"
+				}
+			]
+			title: "Orchard"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"59550334897DAD6B"
+			]
+			description: [
+				"Many Croptopia recipes need staples like &eButter&r, &eCheese&r and &eFlour&r. Make some to keep in the pantry."
+			]
+			icon: "croptopia:cheese"
+			id: "5F204B92E0191C6F"
+			rewards: [
+				{
+					id: "65A5219E4C29CAB4"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+			]
+			subtitle: "Kitchen staples"
+			tasks: [
+				{
+					count: 4L
+					id: "148A95FD02CA016A"
+					item: "croptopia:butter"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7D4B68AF1F69FAF2"
+					item: "croptopia:cheese"
+					type: "item"
+				}
+			]
+			title: "Say Cheese"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5F204B92E0191C6F"
+			]
+			description: [
+				"Bake a &eCheese Pizza&r. Pizza night is a cozy tradition."
+			]
+			id: "4643F54B488D313C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "183158F63B3A0F8D"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Extra cheese"
+			tasks: [
+				{
+					id: "2AA22C89B2F62970"
+					item: "croptopia:cheese_pizza"
+					type: "item"
+				}
+			]
+			title: "Pizza Party"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"4643F54B488D313C"
+			]
+			description: [
+				"Grow coffee beans and brew a &eCoffee&r. It gives a nice speed boost."
+			]
+			id: "42606318D189EF53"
+			optional: true
+			rewards: [
+				{
+					id: "6A83CF6B6EB932BE"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Wake up and smell it"
+			tasks: [
+				{
+					id: "0F8B0F0D49D0FD75"
+					item: "croptopia:coffee"
+					type: "item"
+				}
+			]
+			title: "Coffee Break"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5634C3D1D226A5D3"
+			]
+			description: [
+				"The &eMarket&r sells seeds, saplings and animals for emeralds. Great for finding crops you have not seen yet."
+			]
+			id: "128A12212368CB85"
+			rewards: [
+				{
+					count: 8
+					id: "77EBDED01E3D1AA3"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			subtitle: "Shopping for seeds"
+			tasks: [
+				{
+					id: "0CB31911D661DB0D"
+					item: "farmingforblockheads:market"
+					type: "item"
+				}
+			]
+			title: "Market Day"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"128A12212368CB85"
+			]
+			description: [
+				"Use fertilizer on farmland: &cRed&r gives a chance of extra crops, &aGreen&r makes crops grow faster, and &eYellow&r stops the farmland being trampled."
+			]
+			icon: "farmingforblockheads:green_fertilizer"
+			id: "272238048F20D1C9"
+			rewards: [
+				{
+					id: "70DF5B212A3BF1B7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Three fertilizers"
+			tasks: [
+				{
+					id: "1DBF78A1D85E4141"
+					item: "farmingforblockheads:red_fertilizer"
+					type: "item"
+				}
+				{
+					id: "3607497002580790"
+					item: "farmingforblockheads:green_fertilizer"
+					type: "item"
+				}
+				{
+					id: "0C314AD018AD6A37"
+					item: "farmingforblockheads:yellow_fertilizer"
+					type: "item"
+				}
+			]
+			title: "Fertile Ground"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"272238048F20D1C9"
+			]
+			description: [
+				"Fill a &eFeeding Trough&r with food and nearby animals will help themselves and breed."
+			]
+			id: "0ED080E9E49E42C8"
+			rewards: [
+				{
+					count: 16
+					id: "38890615B132E8AD"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			subtitle: "Automatic breeding"
+			tasks: [
+				{
+					id: "3B924FDC3A50422C"
+					item: "farmingforblockheads:feeding_trough"
+					type: "item"
+				}
+			]
+			title: "Feeding Time"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0ED080E9E49E42C8"
+			]
+			description: [
+				"Chickens near a &eChicken Nest&r lay their eggs straight into it. No more egg hunts!"
+			]
+			id: "1A936DCC2DBB77AD"
+			rewards: [
+				{
+					count: 8
+					id: "1C14503FB91E7A92"
+					item: "minecraft:egg"
+					type: "item"
+				}
+			]
+			subtitle: "Chicken nest"
+			tasks: [
+				{
+					id: "38AF572FBA2C159A"
+					item: "farmingforblockheads:chicken_nest"
+					type: "item"
+				}
+			]
+			title: "Egg Hunt"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5634C3D1D226A5D3"
+			]
+			description: [
+				"A &eBotany Pot&r grows a crop or sapling in a single block: add soil (dirt, farmland, sand...), then the seed. Right-click to harvest."
+			]
+			icon: "botanypots:terracotta_botany_pot"
+			id: "4F969E934E885D9D"
+			rewards: [
+				{
+					count: 16
+					id: "3F577B1BF37366CE"
+					item: "minecraft:dirt"
+					type: "item"
+				}
+			]
+			subtitle: "Botany Pots"
+			tasks: [
+				{
+					icon: "botanypots:terracotta_botany_pot"
+					id: "12CBC3EB67FF6BED"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "botanypots:basic_botany_pots"
+						}
+					}
+					title: "Any Botany Pot"
+					type: "item"
+				}
+			]
+			title: "Potted Plants"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4F969E934E885D9D"
+			]
+			description: [
+				"&eHopper Botany Pots&r harvest by themselves and push the crop into a chest or hopper below. A wall of these is a compact automatic farm."
+			]
+			icon: "botanypots:terracotta_hopper_botany_pot"
+			id: "79EE751F0DB96B76"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "72385F3C8FE7ED3A"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Hopper Botany Pots"
+			tasks: [
+				{
+					count: 4L
+					icon: "botanypots:terracotta_hopper_botany_pot"
+					id: "2308FEB52EBC7112"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "botanypots:hopper_botany_pots"
+						}
+					}
+					title: "Any 4 Hopper Botany Pots"
+					type: "item"
+				}
+			]
+			title: "Self-Watering"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5634C3D1D226A5D3"
+			]
+			description: [
+				"Crouch and right-click a villager to pick it up as an item. Yes, really. Carry them wherever you like."
+			]
+			icon: "easy_villagers:villager"
+			id: "3192B68A04593010"
+			rewards: [
+				{
+					count: 4
+					id: "6122940530A0A686"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			subtitle: "Easy Villagers"
+			tasks: [
+				{
+					id: "18B995ECF68AD86D"
+					item: "easy_villagers:villager"
+					type: "item"
+				}
+			]
+			title: "Pocket Villager"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3192B68A04593010"
+			]
+			description: [
+				"Put a villager and its workstation in a &eTrader&r block to trade in one compact space. The &eAuto Trader&r trades by itself."
+			]
+			id: "24B420F3D45E016C"
+			rewards: [
+				{
+					count: 8
+					id: "7A7D1DF3AAF9AC3E"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			subtitle: "Trader block"
+			tasks: [
+				{
+					id: "320D415D38218B7E"
+					item: "easy_villagers:trader"
+					type: "item"
+				}
+			]
+			title: "Shopkeeper"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"24B420F3D45E016C"
+			]
+			description: [
+				"The &eBreeder&r makes baby villagers from two adults and some food; the &eIncubator&r grows them up quickly."
+			]
+			id: "34292049BC5BBD5A"
+			rewards: [
+				{
+					count: 16
+					id: "0B014ADD3B79BCA7"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			subtitle: "Breeder and incubator"
+			tasks: [
+				{
+					id: "4842B89010359C1A"
+					item: "easy_villagers:breeder"
+					type: "item"
+				}
+				{
+					id: "18865ABBA7422DDA"
+					item: "easy_villagers:incubator"
+					type: "item"
+				}
+			]
+			title: "Villager Nursery"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"34292049BC5BBD5A"
+			]
+			description: [
+				"The &eIron Farm&r block makes iron like a full golem farm, using a villager inside. The &eFarmer&r block grows crops the same way."
+			]
+			id: "35DB2399DE8861E9"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "322CBCFBC25DB988"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Golem not included"
+			tasks: [
+				{
+					id: "13A3ED999E469A91"
+					item: "easy_villagers:iron_farm"
+					type: "item"
+				}
+				{
+					id: "32696E9B931C7B4B"
+					item: "easy_villagers:farmer"
+					type: "item"
+				}
+			]
+			title: "Iron Farm in a Box"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"35DB2399DE8861E9"
+			]
+			description: [
+				"&eEasy Piglins&r works the same way: pick up a piglin and put it in a &eBarterer&r to trade gold for Nether goodies."
+			]
+			icon: "easy_piglins:barterer"
+			id: "3CEB1C704F79910B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "431A1E9F88EDB27D"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Easy Piglins"
+			tasks: [
+				{
+					id: "4160791504B0E023"
+					item: "easy_piglins:barterer"
+					type: "item"
+				}
+			]
+			title: "Bartering Made Easy"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"5634C3D1D226A5D3"
+			]
+			description: [
+				"&eAquaculture&r adds loads of fish, sorted by biome. An &eIron Fishing Rod&r is a good start. Different rivers, oceans and jungles hide different fish."
+			]
+			icon: "aquaculture:iron_fishing_rod"
+			id: "7DB723DF39D6B7EB"
+			rewards: [
+				{
+					count: 8
+					id: "13AABABCB7A53830"
+					item: "aquaculture:worm"
+					type: "item"
+				}
+			]
+			subtitle: "Aquaculture"
+			tasks: [
+				{
+					id: "0BD475499B496DAB"
+					item: "aquaculture:iron_fishing_rod"
+					type: "item"
+				}
+			]
+			title: "Gone Fishing"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7DB723DF39D6B7EB"
+			]
+			description: [
+				"Open a &eTackle Box&r to fit your rod with &ehooks&r, &elines&r, &ebobbers&r and bait. Hooks change what you catch or how; worms catch fish faster."
+			]
+			id: "77A735DC297032C3"
+			rewards: [
+				{
+					id: "6CFBA4D406D84385"
+					item: "aquaculture:fishing_line"
+					type: "item"
+				}
+			]
+			subtitle: "Customise your rod"
+			tasks: [
+				{
+					id: "05B5922C49BFBD27"
+					item: "aquaculture:tackle_box"
+					type: "item"
+				}
+				{
+					id: "2ED87D6BAC4BAA63"
+					item: "aquaculture:iron_hook"
+					type: "item"
+				}
+			]
+			title: "Tackle Box"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"77A735DC297032C3"
+			]
+			description: [
+				"A &eFillet Knife&r turns fish into &eFish Fillets&r. Big fish give lots of fillets. Cook them up!"
+			]
+			id: "2379FB2B174A5BAC"
+			rewards: [
+				{
+					count: 2
+					id: "45E07021583B8F61"
+					item: "aquaculture:sushi"
+					type: "item"
+				}
+			]
+			subtitle: "Fillet knife"
+			tasks: [
+				{
+					id: "7B86CD762B2B9F30"
+					item: "aquaculture:iron_fillet_knife"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "54AB1BE8ADE715C8"
+					item: "aquaculture:fish_fillet_raw"
+					type: "item"
+				}
+			]
+			title: "Fresh Fillets"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"77A735DC297032C3"
+			]
+			description: [
+				"A &eWorm Farm&r turns compostable scraps into worms for bait."
+			]
+			id: "5CBD06E8BFD74E1D"
+			rewards: [
+				{
+					id: "14679A5BE97E5B03"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Endless bait"
+			tasks: [
+				{
+					id: "7A82B5323137DF21"
+					item: "aquaculture:worm_farm"
+					type: "item"
+				}
+			]
+			title: "Worm Farm"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2379FB2B174A5BAC"
+			]
+			description: [
+				"Every so often you will fish up a &eBox&r, a &eLockbox&r, a &eTreasure Chest&r or even &eNeptune's Bounty&r. Open them for goodies."
+			]
+			icon: "aquaculture:neptunes_bounty"
+			id: "198E676769AE14A5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3D5A1E757AE88FB5"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "What's in the box?"
+			tasks: [
+				{
+					id: "23842588B343FAFA"
+					item: "aquaculture:treasure_chest"
+					type: "item"
+				}
+			]
+			title: "Sunken Treasure"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"198E676769AE14A5"
+			]
+			description: [
+				"&eNeptunium&r, from Neptune's Bounty, makes the best fishing rod and sea-themed gear. Neptunium armor is great underwater."
+			]
+			id: "6BCA44D239E222A8"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4EF66F6CB330D561"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Treasure of the sea"
+			tasks: [
+				{
+					count: 4L
+					id: "480B10BD0F093DA7"
+					item: "aquaculture:neptunium_ingot"
+					type: "item"
+				}
+			]
+			title: "Neptunium"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"7DB723DF39D6B7EB"
+			]
+			description: [
+				"Catch a &eTuna&r (oceans), a &eCatfish&r (swamps) and a &ePiranha&r (jungles). Each biome has its own fish!"
+			]
+			icon: "aquaculture:tuna"
+			id: "06A134FB550A1FF6"
+			rewards: [
+				{
+					id: "070F44DDEF215A64"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Variety catch"
+			tasks: [
+				{
+					id: "07D599032FB88B1B"
+					item: "aquaculture:tuna"
+					type: "item"
+				}
+				{
+					id: "060EF278CB469938"
+					item: "aquaculture:catfish"
+					type: "item"
+				}
+				{
+					id: "4348C59339D79B23"
+					item: "aquaculture:piranha"
+					type: "item"
+				}
+			]
+			title: "The Big One"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"06A134FB550A1FF6"
+			]
+			description: [
+				"Put your proudest catch on a &eFish Mount&r and hang it on the wall."
+			]
+			icon: "aquaculture:oak_fish_mount"
+			id: "7D09080B0647B2B0"
+			optional: true
+			rewards: [
+				{
+					id: "1D32EC3ABC377830"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Mount your catch"
+			tasks: [
+				{
+					id: "42D9CC4B1342DDB8"
+					item: "aquaculture:oak_fish_mount"
+					type: "item"
+				}
+			]
+			title: "Trophy Wall"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"5634C3D1D226A5D3"
+			]
+			description: [
+				"&eNaturalist&r fills the world with animals: deer, bears, birds, snails, butterflies and more. Use a &eBug Net&r to catch a butterfly."
+			]
+			icon: "naturalist:bug_net"
+			id: "72E5D8ED6B47BF94"
+			rewards: [
+				{
+					id: "3E6C5FC2D43ED619"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Naturalist"
+			tasks: [
+				{
+					id: "0AF7B2D02960710D"
+					item: "naturalist:bug_net"
+					type: "item"
+				}
+				{
+					id: "3E0FD0A6F05C08D1"
+					item: "naturalist:butterfly"
+					type: "item"
+				}
+			]
+			title: "Bug Catcher"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"72E5D8ED6B47BF94"
+			]
+			description: [
+				"Find a snail and scoop it up in a bucket."
+			]
+			id: "4CC525EF403DC21A"
+			optional: true
+			rewards: [
+				{
+					id: "43F194A2FBCF8FB0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Snail in a bucket"
+			tasks: [
+				{
+					id: "43DF507C59A48EB9"
+					item: "naturalist:snail_bucket"
+					type: "item"
+				}
+			]
+			title: "Slow and Steady"
+			x: 4.0d
+			y: 4.5d
+		}
+	]
+	subtitle: [
+		"Crops, critters and a quiet day by the lake"
+	]
+	title: "Farm \\& Fish"
+}

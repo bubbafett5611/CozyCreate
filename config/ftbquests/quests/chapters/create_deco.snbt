@@ -1,0 +1,663 @@
+{
+	autofocus_id: "525C737232BBC26F"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_deco"
+	group: "5C1A3D2E9B7F4A10"
+	icon: "createdeco:brass_catwalk"
+	id: "23AEBB3A27E4F98E"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"64BEDC730CDE1105"
+			]
+			description: [
+				"A good factory works well. A great factory looks good too! This chapter covers Create's decorative blocks, &eCreate Deco&r, &eRechiseled&r and more."
+				""
+				"Most stone blocks here are made in a &eStonecutter&r. Have a browse in JEI."
+			]
+			icon: "create:cut_andesite"
+			id: "525C737232BBC26F"
+			rewards: [
+				{
+					id: "4BB2886A731BC3AE"
+					item: "minecraft:stonecutter"
+					type: "item"
+				}
+				{
+					id: "68151105CC3B3567"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Factories can be cozy too"
+			tasks: [
+				{
+					count: 16L
+					id: "2FECBF5F7E273FB4"
+					item: "create:cut_andesite"
+					type: "item"
+				}
+			]
+			title: "Industrial Chic"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"525C737232BBC26F"
+			]
+			description: [
+				"Create adds stones like &eAsurine&r, &eCrimsite&r, &eOchrum&r, &eVeridium&r, &eLimestone&r and &eScoria&r. Look for them in bands underground. Each has cut, polished, brick and layered versions."
+			]
+			icon: "create:asurine"
+			id: "3ADCC394C84FC526"
+			rewards: [
+				{
+					count: 16
+					id: "516313E1A8EA3088"
+					item: "create:ochrum"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5D1527B5A83E4A3F"
+					item: "create:veridium"
+					type: "item"
+				}
+			]
+			subtitle: "New stones underground"
+			tasks: [
+				{
+					count: 16L
+					id: "60BCAB46AF5B9853"
+					item: "create:asurine"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7AE681EAEF8B8866"
+					item: "create:limestone"
+					type: "item"
+				}
+			]
+			title: "Rock Collection"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"525C737232BBC26F"
+			]
+			description: [
+				"&eFramed Glass&r connects into clean panes, and wood or metal &ewindows&r give buildings character."
+			]
+			id: "3095AEE793A63DC1"
+			rewards: [
+				{
+					id: "0EB8E987285617DA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Framed glass and fancy windows"
+			tasks: [
+				{
+					count: 8L
+					id: "67AC3AAE6BE606FE"
+					item: "create:framed_glass"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "52AF1A618E33B6A4"
+					item: "create:ornate_iron_window"
+					type: "item"
+				}
+			]
+			title: "Window Shopping"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"525C737232BBC26F"
+			]
+			description: [
+				"&eSeats&r come in every colour. Right-click to sit. Animals and villagers sit on them too, which is handy for train drivers!"
+			]
+			icon: "create:red_seat"
+			id: "242D0D2F017A0A94"
+			rewards: [
+				{
+					id: "36A9046D28C3FF72"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Sit down, relax"
+			tasks: [
+				{
+					count: 2L
+					icon: "create:red_seat"
+					id: "12010BCBF25936F3"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "create:seats"
+						}
+					}
+					title: "Any Seat"
+					type: "item"
+				}
+			]
+			title: "Take a Seat"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3095AEE793A63DC1"
+			]
+			description: [
+				"&eCopycat Panels&r and &eSteps&r take on the look of any block you right-click them with. Perfect for thin walls and fine detail."
+			]
+			id: "7938D0E572C5AC3E"
+			rewards: [
+				{
+					count: 8
+					id: "3190B78CCAD7F685"
+					item: "create:copycat_panel"
+					type: "item"
+				}
+			]
+			subtitle: "Look like anything"
+			tasks: [
+				{
+					count: 4L
+					id: "0222056376052617"
+					item: "create:copycat_panel"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "60B87E30E028B36B"
+					item: "create:copycat_step"
+					type: "item"
+				}
+			]
+			title: "Copycat"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"242D0D2F017A0A94"
+			]
+			description: [
+				"&eTable Cloths&r dress up any table. In Create 6 they can also act as a little shop counter: its Ponder scene shows how."
+			]
+			icon: "create:red_table_cloth"
+			id: "178C7CDFCF03CB2F"
+			rewards: [
+				{
+					id: "2CE048A514ACF32C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Table cloths"
+			tasks: [
+				{
+					icon: "create:red_table_cloth"
+					id: "6818EE96E4969478"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "create:table_cloths"
+						}
+					}
+					title: "Any Table Cloth"
+					type: "item"
+				}
+			]
+			title: "Set the Table"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3ADCC394C84FC526"
+			]
+			description: [
+				"&ePostboxes&r are colourful mailboxes for Create's packages. Check the Ponder scene to see how they fit into deliveries."
+			]
+			icon: "create:red_postbox"
+			id: "24DAFCB317A44CD1"
+			rewards: [
+				{
+					count: 4
+					id: "29E6022CCD2A7E4E"
+					item: "create:cardboard"
+					type: "item"
+				}
+			]
+			subtitle: "Postboxes"
+			tasks: [
+				{
+					icon: "create:red_postbox"
+					id: "13FC54C6AAD7D744"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "create:postboxes"
+						}
+					}
+					title: "Any Postbox"
+					type: "item"
+				}
+			]
+			title: "You've Got Mail"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"24DAFCB317A44CD1"
+			]
+			description: [
+				"&eCreate Deco&r adds metal &ecatwalks&r and &erailings&r in andesite, iron, copper, brass, zinc and industrial iron. Great for walkways above machines."
+			]
+			id: "35DC29F6FE625A93"
+			rewards: [
+				{
+					count: 8
+					id: "631A58AEC46B6122"
+					item: "createdeco:andesite_catwalk"
+					type: "item"
+				}
+			]
+			subtitle: "Walk this way"
+			tasks: [
+				{
+					count: 8L
+					id: "466906650474436C"
+					item: "createdeco:andesite_catwalk"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "155B8F07D9FF7166"
+					item: "createdeco:andesite_catwalk_railing"
+					type: "item"
+				}
+			]
+			title: "Catwalk"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"7938D0E572C5AC3E"
+			]
+			description: [
+				"&eSupports&r, &esupport wedges&r and &ehull&r blocks make great beams, pillars and boat or tank shells."
+			]
+			id: "60D561B98E830380"
+			rewards: [
+				{
+					id: "64142E26EE3F5459"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Supports and hulls"
+			tasks: [
+				{
+					count: 4L
+					id: "5B5E9B79F7087A7F"
+					item: "createdeco:brass_support"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "12D6AB6D4191B89A"
+					item: "createdeco:iron_hull"
+					type: "item"
+				}
+			]
+			title: "Hold It Up"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"178C7CDFCF03CB2F"
+			]
+			description: [
+				"Metal &ebars&r and &emesh fences&r in every Create metal. Bar overlays can be placed on top of other blocks."
+			]
+			id: "14CC1FD60D84B9E3"
+			rewards: [
+				{
+					id: "0FC67A07111597B0"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Industrial fencing"
+			tasks: [
+				{
+					count: 8L
+					id: "349BD32B9D204A36"
+					item: "createdeco:copper_bars"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2942F5B4231C55C2"
+					item: "createdeco:zinc_mesh_fence"
+					type: "item"
+				}
+			]
+			title: "Bars \\& Mesh"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"35DC29F6FE625A93"
+			]
+			description: [
+				"&eDecals&r are little warning and direction signs you hang on walls: arrows, fire, radioactive, no entry and more."
+			]
+			id: "733ED1CA12C9B9AC"
+			rewards: [
+				{
+					id: "6013450A5321A4BD"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Safety first"
+			tasks: [
+				{
+					id: "595755BA77892C60"
+					item: "createdeco:decal_warning"
+					type: "item"
+				}
+				{
+					id: "2F921F742E3901FD"
+					item: "createdeco:decal_right"
+					type: "item"
+				}
+			]
+			title: "Warning Signs"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"60D561B98E830380"
+			]
+			description: [
+				"Create Deco adds bricks in new colours: &cScarlet&r, &8Dusk&r, &6Umber&r, &aVerdant&r, &fPearl&r and &eDean&r."
+			]
+			icon: "createdeco:scarlet_bricks"
+			id: "2A551F919B4EB0AB"
+			rewards: [
+				{
+					count: 16
+					id: "1D1378D7F99C83D5"
+					item: "minecraft:bricks"
+					type: "item"
+				}
+			]
+			subtitle: "Coloured bricks"
+			tasks: [
+				{
+					count: 16L
+					id: "16FE2295278E0153"
+					item: "createdeco:scarlet_bricks"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "73FEF8C5B8B7DFF1"
+					item: "createdeco:dusk_bricks"
+					type: "item"
+				}
+			]
+			title: "Brick by Brick"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2A551F919B4EB0AB"
+			]
+			description: [
+				"Create Deco has &emetal doors&r and trapdoors. &eLocked&r doors only open with redstone. Perfect for a secret vault."
+			]
+			id: "41A7B3392CE37C32"
+			rewards: [
+				{
+					id: "354699738DDF4441"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Metal doors"
+			tasks: [
+				{
+					id: "0252FB379CF1B2E5"
+					item: "createdeco:brass_door"
+					type: "item"
+				}
+				{
+					id: "4B4ECF9A79A12EF5"
+					item: "createdeco:locked_brass_door"
+					type: "item"
+				}
+			]
+			title: "Locked Out"
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14CC1FD60D84B9E3"
+			]
+			description: [
+				"Press sheets into &ecoins&r and stack them into &ecoin stacks&r. Purely decorative... or currency for your server shop!"
+			]
+			id: "58A27DDA2FAAF3F7"
+			optional: true
+			rewards: [
+				{
+					id: "291DDF2B0EB22C3F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Shiny coins"
+			tasks: [
+				{
+					count: 8L
+					id: "52CB104ED34504D6"
+					item: "createdeco:brass_coin"
+					type: "item"
+				}
+				{
+					id: "235F18140231F51C"
+					item: "createdeco:brass_coinstack"
+					type: "item"
+				}
+			]
+			title: "Pocket Change"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"525C737232BBC26F"
+			]
+			description: [
+				"The &eChisel&r from &eRechiseled&r opens a menu of decorative versions of a block. Put stone, planks or metal blocks in and pick a pattern."
+			]
+			id: "38F6C30819E0F2BA"
+			rewards: [
+				{
+					count: 32
+					id: "2B9C32886C7138B1"
+					item: "minecraft:stone_bricks"
+					type: "item"
+				}
+			]
+			subtitle: "So many variants"
+			tasks: [
+				{
+					id: "60F167ADDADD651A"
+					item: "rechiseled:chisel"
+					type: "item"
+				}
+			]
+			title: "Chisel It"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"38F6C30819E0F2BA"
+			]
+			description: [
+				"&eRechiseled: Create&r adds chisel patterns for Create blocks: casings, windows and stones. The &econnecting&r versions merge into bigger shapes."
+			]
+			icon: "rechiseledcreate:acacia_window_large"
+			id: "0337D1E9F8DCB1B7"
+			rewards: [
+				{
+					id: "3D15313FC0746197"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Rechiseled: Create"
+			tasks: [
+				{
+					count: 4L
+					id: "6903CD543552A5E8"
+					item: "rechiseledcreate:acacia_window_large"
+					type: "item"
+				}
+			]
+			title: "Create Patterns"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0337D1E9F8DCB1B7"
+			]
+			description: [
+				"&eCreate: Misc \\& Things&r adds brass bricks and tiles, casing trapdoors, wooden sails in every wood and glowing &eneon tubes&r."
+			]
+			icon: "create_things_and_misc:brass_bricks"
+			id: "7F1B7405CE14C5C6"
+			rewards: [
+				{
+					id: "03114B1F852DC973"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Brass bricks and neon"
+			tasks: [
+				{
+					count: 8L
+					id: "3BE4E25FE03FE457"
+					item: "create_things_and_misc:brass_bricks"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6BF340AEAAEBDDD8"
+					item: "create_things_and_misc:neon_tube"
+					type: "item"
+				}
+			]
+			title: "Misc \\& Things"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7F1B7405CE14C5C6"
+			]
+			description: [
+				"Windmill sails made from any wood. They work just like Create's sails but match your build."
+			]
+			id: "3C830A66EA08A55A"
+			optional: true
+			rewards: [
+				{
+					id: "779F1898070FC050"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Windmills with style"
+			tasks: [
+				{
+					count: 8L
+					id: "0CCC22D7AAFB5D25"
+					item: "create_things_and_misc:oak_sail"
+					type: "item"
+				}
+			]
+			title: "Wooden Sails"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7F1B7405CE14C5C6"
+			]
+			description: [
+				"Trapdoors made from andesite, brass and copper casing, to keep your machine housings tidy."
+			]
+			id: "754478DF93EE8B0D"
+			optional: true
+			rewards: [
+				{
+					id: "16D2F820B13593D7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Matching hatches"
+			tasks: [
+				{
+					count: 2L
+					id: "1903F0D57105E5B1"
+					item: "create_things_and_misc:brass_casing_trapdoor"
+					type: "item"
+				}
+			]
+			title: "Casing Trapdoors"
+			x: 10.0d
+			y: 3.0d
+		}
+	]
+	subtitle: [
+		"Make your factory pretty"
+	]
+	title: "Create: Deco \\& Style"
+}

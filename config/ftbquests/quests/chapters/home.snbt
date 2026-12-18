@@ -1,0 +1,1052 @@
+{
+	autofocus_id: "4767FBA3B5816624"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "home"
+	group: "2F7C0B1D5E3A8964"
+	icon: "handcrafted:oak_couch"
+	id: "297D0608B71C327F"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"A house becomes a home with furniture, lights and little touches. These quests show off the decoration mods in the pack."
+				""
+				"None of this is required. Build whatever makes you happy!"
+			]
+			icon: "minecraft:red_bed"
+			id: "4767FBA3B5816624"
+			rewards: [
+				{
+					id: "2EE5A863B6D81072"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Building blocks of cozy"
+			tasks: [
+				{
+					id: "3585862415459789"
+					title: "Let's decorate"
+					type: "checkmark"
+				}
+			]
+			title: "Home Sweet Home"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6909DE7A5BDF6522"
+				"25534D0DEE4A34DD"
+				"509EE45AAB24D1B9"
+				"4D168518CCDB30F0"
+			]
+			description: [
+				"Furniture, lighting, a garden and plenty of trinkets. Invite your friends over for a house tour!"
+			]
+			icon: "minecraft:flower_pot"
+			id: "0C7E9B4C34C69494"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4841121D3D44E59D"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "64C24B8E63071A0F"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Show it off"
+			tasks: [
+				{
+					id: "3D7B8011A0A2E1DC"
+					title: "My home is finished (for now)"
+					type: "checkmark"
+				}
+			]
+			title: "Dream Home"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4767FBA3B5816624"
+			]
+			description: [
+				"&eMacaw's Furniture&r has chairs, tables, desks, wardrobes and kitchen cabinets in every wood. Right-click a chair to sit down."
+			]
+			icon: "mcwfurnitures:oak_chair"
+			id: "02925E69DE2D7A30"
+			rewards: [
+				{
+					count: 32
+					id: "5FFC515E22091750"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+			]
+			subtitle: "Macaw's Furniture"
+			tasks: [
+				{
+					id: "5F0F7F4AEBED43FB"
+					item: "mcwfurnitures:oak_chair"
+					type: "item"
+				}
+				{
+					id: "77ADE6B156E9AE98"
+					item: "mcwfurnitures:oak_table"
+					type: "item"
+				}
+			]
+			title: "Take a Seat"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"02925E69DE2D7A30"
+			]
+			description: [
+				"&eHandcrafted&r adds couches, chairs, cushions and fancy beds. Use a &eSheet&r or &eCushion&r on furniture to change its colour."
+			]
+			icon: "handcrafted:oak_couch"
+			id: "6BD1978E8B179C86"
+			rewards: [
+				{
+					count: 16
+					id: "3EEEF5AE82263F7A"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+			]
+			subtitle: "Handcrafted"
+			tasks: [
+				{
+					icon: "handcrafted:oak_couch"
+					id: "395E3B8B604E8F77"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "handcrafted:couches"
+						}
+					}
+					title: "Any couch"
+					type: "item"
+				}
+				{
+					icon: "handcrafted:red_cushion"
+					id: "3110E85719AA57E5"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "handcrafted:cushions"
+						}
+					}
+					title: "Any cushion"
+					type: "item"
+				}
+			]
+			title: "Couch Potato"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"6BD1978E8B179C86"
+			]
+			description: [
+				"A &eFancy Bed&r is a proper bed with a frame. Dress it with a sheet in your favourite colour."
+			]
+			icon: "handcrafted:oak_fancy_bed"
+			id: "233E8D9310D0C71A"
+			rewards: [
+				{
+					id: "4DDCFAEB9A6C5E14"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Fancy bed"
+			tasks: [
+				{
+					icon: "handcrafted:oak_fancy_bed"
+					id: "0AA7949991ECB13A"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "handcrafted:fancy_beds"
+						}
+					}
+					title: "Any fancy bed"
+					type: "item"
+				}
+			]
+			title: "Sweet Dreams"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"02925E69DE2D7A30"
+			]
+			description: [
+				"&eAdorn&r has sofas, kitchen counters, drawers, shelves, platforms and steps. Sofas link up into big corner sofas."
+			]
+			icon: "adorn:red_sofa"
+			id: "509E72BE086FA31E"
+			rewards: [
+				{
+					id: "142C38E7DF5F114C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Adorn"
+			tasks: [
+				{
+					count: 2L
+					icon: "adorn:red_sofa"
+					id: "3C346F079FB09D5F"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "adorn:sofas"
+						}
+					}
+					title: "Any 2 sofas"
+					type: "item"
+				}
+				{
+					id: "657E8FE457726194"
+					item: "adorn:oak_kitchen_counter"
+					type: "item"
+				}
+			]
+			title: "Adorable"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"233E8D9310D0C71A"
+				"509E72BE086FA31E"
+			]
+			description: [
+				"A wardrobe for the bedroom, a desk for the study, a bookshelf for the reading nook."
+			]
+			icon: "mcwfurnitures:oak_wardrobe"
+			id: "6909DE7A5BDF6522"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1481A995C62E8007"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Room by room"
+			tasks: [
+				{
+					id: "31BF396A364E908B"
+					item: "mcwfurnitures:oak_wardrobe"
+					type: "item"
+				}
+				{
+					id: "498734BD77059208"
+					item: "mcwfurnitures:oak_desk"
+					type: "item"
+				}
+				{
+					id: "170B1BCA8A730EFB"
+					item: "mcwfurnitures:oak_bookshelf"
+					type: "item"
+				}
+			]
+			title: "Fully Furnished"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"509E72BE086FA31E"
+			]
+			description: [
+				"&eComforts&r adds &eHammocks&r for napping through the day and &eSleeping Bags&r for camping trips."
+			]
+			icon: "comforts:hammock_white"
+			id: "5218E5D2A31194BA"
+			optional: true
+			rewards: [
+				{
+					id: "5A4DBC99180C0C5A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Comforts"
+			tasks: [
+				{
+					icon: "comforts:hammock_white"
+					id: "5485B46C0A74B9E4"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "comforts:hammocks"
+						}
+					}
+					title: "Any hammock"
+					type: "item"
+				}
+				{
+					icon: "comforts:sleeping_bag_red"
+					id: "2AA57A94B4BDC553"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "comforts:sleeping_bags"
+						}
+					}
+					title: "Any sleeping bag"
+					type: "item"
+				}
+			]
+			title: "Nap Time"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"4767FBA3B5816624"
+			]
+			description: [
+				"&eMacaw's Roofs&r has roof shapes in loads of materials. They make every build look finished."
+			]
+			icon: "mcwroofs:red_terracotta_roof"
+			id: "53D303FA42848920"
+			rewards: [
+				{
+					count: 32
+					id: "69F3F1BFDFBE9C46"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+			]
+			subtitle: "Macaw's Roofs"
+			tasks: [
+				{
+					count: 8L
+					id: "6296555A09AD6650"
+					item: "mcwroofs:oak_planks_roof"
+					type: "item"
+				}
+			]
+			title: "A Roof Overhead"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"53D303FA42848920"
+			]
+			description: [
+				"&eMacaw's Doors&r, &eWindows&r and &eTrapdoors&r give your house character: cottage doors, barn doors, arched windows..."
+			]
+			icon: "mcwdoors:oak_cottage_door"
+			id: "04071D5CD66590E4"
+			rewards: [
+				{
+					count: 16
+					id: "489E589AFE81C302"
+					item: "minecraft:glass"
+					type: "item"
+				}
+			]
+			subtitle: "Doors and windows"
+			tasks: [
+				{
+					id: "61F451A186BEF8C2"
+					item: "mcwdoors:oak_cottage_door"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "46BE4FE8686771E8"
+					item: "mcwwindows:oak_window"
+					type: "item"
+				}
+			]
+			title: "Come On In"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"04071D5CD66590E4"
+			]
+			description: [
+				"Lead visitors up to your door with &eMacaw's Paths&r, fence the yard with &eMacaw's Fences&r, and cross the stream with &eMacaw's Bridges&r."
+			]
+			icon: "mcwpaths:andesite_flagstone_path"
+			id: "183D48B752B2536F"
+			rewards: [
+				{
+					id: "19048619EDD3E520"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Paths, fences, bridges"
+			tasks: [
+				{
+					count: 16L
+					id: "59BC3529EC64B058"
+					item: "mcwpaths:andesite_flagstone_path"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "65CFE4D9B24E3F98"
+					item: "mcwfences:oak_picket_fence"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "433547CBB5F1A81E"
+					item: "mcwbridges:rope_oak_bridge"
+					type: "item"
+				}
+			]
+			title: "Garden Path"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"53D303FA42848920"
+			]
+			description: [
+				"&eQuark&r adds handy building pieces: &eposts&r, &evertical slabs&r, &ehedges&r and lots of new stone types."
+			]
+			icon: "quark:oak_post"
+			id: "39798DBF22B8899F"
+			rewards: [
+				{
+					id: "542A5009635C3F7F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Posts, vertical slabs, hedges"
+			tasks: [
+				{
+					count: 2L
+					icon: "quark:oak_post"
+					id: "03F476A8EEBC5598"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "quark:posts"
+						}
+					}
+					title: "Any 2 posts"
+					type: "item"
+				}
+				{
+					count: 4L
+					icon: "quark:birch_vertical_slab"
+					id: "2B9CCCE5A7A26D11"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "quark:vertical_slabs"
+						}
+					}
+					title: "Any 4 vertical slabs"
+					type: "item"
+				}
+			]
+			title: "Quark Bits"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39798DBF22B8899F"
+			]
+			description: [
+				"&eDecorative Blocks&r adds beams, supports, seats, lattices and braziers, great for medieval builds."
+			]
+			icon: "decorative_blocks:oak_beam"
+			id: "25ECE213005B80EF"
+			optional: true
+			rewards: [
+				{
+					id: "788FEADA4C1C6EF0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Beams and supports"
+			tasks: [
+				{
+					count: 4L
+					id: "18F65F11E4AE58C9"
+					item: "decorative_blocks:oak_beam"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "335A790BFA8A2572"
+					item: "decorative_blocks:oak_support"
+					type: "item"
+				}
+			]
+			title: "Timber Frame"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"39798DBF22B8899F"
+			]
+			description: [
+				"&eStoneworks&r adds bricks, pavers and pillars for every stone. &eTwigs&r adds tables, pebbles, paper lanterns and more."
+			]
+			icon: "stoneworks:andesite_bricks"
+			id: "485C0257D3FD6724"
+			optional: true
+			rewards: [
+				{
+					id: "743597A2DB96D9EA"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Stoneworks and Twigs"
+			tasks: [
+				{
+					count: 16L
+					id: "2C88BDCADBACF19D"
+					item: "stoneworks:andesite_bricks"
+					type: "item"
+				}
+				{
+					icon: "twigs:oak_table"
+					id: "1F87D44402DC2ABD"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "twigs:tables"
+						}
+					}
+					title: "Any Twigs table"
+					type: "item"
+				}
+			]
+			title: "Stonemason"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"485C0257D3FD6724"
+			]
+			description: [
+				"&eConnected Glass&r gives you glass that joins seamlessly into big windows."
+			]
+			icon: "connectedglass:clear_glass"
+			id: "4EF1A0A8266EDBA0"
+			optional: true
+			rewards: [
+				{
+					id: "6948CBFA1D1D7B54"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Connected Glass"
+			tasks: [
+				{
+					count: 16L
+					id: "78A5DCF0EEE1377F"
+					item: "connectedglass:clear_glass"
+					type: "item"
+				}
+			]
+			title: "Crystal Clear"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"183D48B752B2536F"
+			]
+			description: [
+				"&eChisels \\& Bits&r lets you carve any block into tiny bits. Chisel away to make detailed shapes, and store bits in a &eBit Bag&r."
+			]
+			icon: "chiselsandbits:chisel_iron"
+			id: "6C56391D61F8B2A6"
+			rewards: [
+				{
+					id: "4B35D663D602908B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Chisels \\& Bits"
+			tasks: [
+				{
+					id: "7B155E12410FF4B7"
+					item: "chiselsandbits:chisel_iron"
+					type: "item"
+				}
+				{
+					id: "060A9DBF62005D7D"
+					item: "chiselsandbits:bit_bag"
+					type: "item"
+				}
+			]
+			title: "Bit by Bit"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4767FBA3B5816624"
+			]
+			description: [
+				"&eMacaw's Lights&r has lanterns, chandeliers, lamps and wall lights in many styles."
+			]
+			icon: "mcwlights:tavern_lantern"
+			id: "1E36B9FCC5C07ED7"
+			rewards: [
+				{
+					count: 16
+					id: "7C4CD9B71CA01841"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			subtitle: "Macaw's Lights"
+			tasks: [
+				{
+					count: 2L
+					id: "17792C7FFAEC11B5"
+					item: "mcwlights:tavern_lantern"
+					type: "item"
+				}
+				{
+					id: "2DFA51059433DEE6"
+					item: "mcwlights:iron_chandelier"
+					type: "item"
+				}
+			]
+			title: "Let There Be Light"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"1E36B9FCC5C07ED7"
+			]
+			description: [
+				"&eNightlights&r adds &efairy lights&r and hanging lights to string across your rooms, plus cute night lights."
+			]
+			icon: "nightlights:fairy_lights_default"
+			id: "13C6D2BA8A2339BD"
+			rewards: [
+				{
+					id: "14B872C11A26BD3B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Fairy lights"
+			tasks: [
+				{
+					count: 2L
+					icon: "nightlights:fairy_lights_default"
+					id: "54D2B6CE874A82E8"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "nightlights:fairy_lights"
+						}
+					}
+					title: "Any 2 fairy lights"
+					type: "item"
+				}
+			]
+			title: "Twinkle Twinkle"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"13C6D2BA8A2339BD"
+			]
+			description: [
+				"&eSimply Light&r adds clean modern light blocks, panels, bulbs and lamp posts."
+			]
+			icon: "simplylight:illuminant_block"
+			id: "72426A77B153AA80"
+			rewards: [
+				{
+					id: "7ADB93560727EF35"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Simple lights"
+			tasks: [
+				{
+					count: 4L
+					id: "4EB7E2D12F9448E4"
+					item: "simplylight:illuminant_panel"
+					type: "item"
+				}
+				{
+					id: "3030BD6FB69EED78"
+					item: "simplylight:lamp_post"
+					type: "item"
+				}
+			]
+			title: "Modern Lighting"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"72426A77B153AA80"
+			]
+			description: [
+				"&eArcane Lanterns&r imbues lanterns at a &eLantern Maker&r: put the catalysts in, then place a lantern on top."
+				""
+				"The &eLife Lantern&r makes nearby crops grow faster; the &eLove Lantern&r makes animals fall in love; the &eCloud Lantern&r gives slow falling."
+			]
+			icon: "arcanelanterns:life_lantern"
+			id: "25534D0DEE4A34DD"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2429DD285E547B76"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Lanterns with a purpose"
+			tasks: [
+				{
+					id: "3180410286083D26"
+					item: "arcanelanterns:lantern_maker"
+					type: "item"
+				}
+				{
+					id: "0C78924AAB8D79EE"
+					item: "arcanelanterns:life_lantern"
+					type: "item"
+				}
+			]
+			title: "Arcane Lanterns"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"39798DBF22B8899F"
+			]
+			description: [
+				"Plant flowers in &ePlanters&r and line the garden with &ehedges&r (Quark or Macaw's Fences)."
+			]
+			icon: "supplementaries:planter"
+			id: "509EE45AAB24D1B9"
+			rewards: [
+				{
+					count: 16
+					id: "51A165F99AC59B4F"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Planters and hedges"
+			tasks: [
+				{
+					count: 2L
+					id: "4F3E8341574DEFBB"
+					item: "supplementaries:planter"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2BFAB65CB417E0FF"
+					item: "mcwfences:oak_hedge"
+					type: "item"
+				}
+			]
+			title: "Green Thumb"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"509EE45AAB24D1B9"
+			]
+			description: [
+				"Hang some &eChimes&r on the porch and listen to them tinkle in the breeze."
+			]
+			icon: "chimes:bamboo_chimes"
+			id: "5A94FF23A69CFFD8"
+			optional: true
+			rewards: [
+				{
+					id: "73151C5B64ED9E2E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Chimes"
+			tasks: [
+				{
+					id: "46A5B82EB8F439F3"
+					item: "chimes:bamboo_chimes"
+					type: "item"
+				}
+			]
+			title: "Wind Chimes"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1E36B9FCC5C07ED7"
+			]
+			description: [
+				"&eSupplementaries&r adds lots of handy decor: &eJars&r to show off items, &eSacks&r for storage, &eSign Posts&r for directions, &eItem Shelves&r, and much more."
+			]
+			icon: "supplementaries:jar"
+			id: "1D0A9D510566B1DF"
+			rewards: [
+				{
+					id: "2C8E6D4503870F1B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Supplementaries"
+			tasks: [
+				{
+					id: "17F41FD8B9967D79"
+					item: "supplementaries:jar"
+					type: "item"
+				}
+				{
+					id: "2EED4B54FF5A3296"
+					item: "supplementaries:sack"
+					type: "item"
+				}
+				{
+					id: "447688FA3D72FDD8"
+					item: "supplementaries:sign_post_oak"
+					type: "item"
+				}
+			]
+			title: "Odds and Ends"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"1D0A9D510566B1DF"
+			]
+			description: [
+				"A &eGlobe&r spins when you poke it, a &eClock Block&r tells time on the wall, and a &eBlackboard&r can be drawn on."
+			]
+			icon: "supplementaries:globe"
+			id: "144AB3031257B4C7"
+			rewards: [
+				{
+					id: "00A88872FD51DD2E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Globe, clock and board"
+			tasks: [
+				{
+					id: "44FDCAD51F065779"
+					item: "supplementaries:globe"
+					type: "item"
+				}
+				{
+					id: "5A12C67ECEDAF7E1"
+					item: "supplementaries:clock_block"
+					type: "item"
+				}
+				{
+					id: "396506B7FFC7C065"
+					item: "supplementaries:blackboard"
+					type: "item"
+				}
+			]
+			title: "Study Room"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"144AB3031257B4C7"
+				"2629C4BE45FB559B"
+				"7F9CE1DF15396598"
+			]
+			description: [
+				"A home is full of little things that make it yours. A doormat, a pedestal for your best sword, a bear trophy over the fire..."
+			]
+			icon: "supplementaries:hourglass"
+			id: "4D168518CCDB30F0"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "347B16D58DEB5559"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "The little things"
+			tasks: [
+				{
+					id: "0C9E00DFABAF8B35"
+					item: "supplementaries:doormat"
+					type: "item"
+				}
+				{
+					id: "0521C4728164DFF3"
+					item: "supplementaries:pedestal"
+					type: "item"
+				}
+				{
+					id: "7CFB05454DC883ED"
+					item: "handcrafted:bear_trophy"
+					type: "item"
+				}
+			]
+			title: "Knick-Knacks"
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"144AB3031257B4C7"
+			]
+			description: [
+				"&eImmersive Melodies&r adds real instruments: lute, flute, piano, bagpipe and more. Pick one up and play a tune for your friends."
+			]
+			icon: "immersive_melodies:lute"
+			id: "2629C4BE45FB559B"
+			rewards: [
+				{
+					id: "15CBD84D8B28BB80"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Immersive Melodies"
+			tasks: [
+				{
+					id: "3B1EA821C21C5D97"
+					item: "immersive_melodies:lute"
+					type: "item"
+				}
+			]
+			title: "Making Music"
+			x: 6.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"144AB3031257B4C7"
+			]
+			description: [
+				"A &eWaterFrames&r frame shows an image (or video) from any URL. Hang your screenshots on the wall, or build a cinema with the &eProjector&r and &eTV&r."
+			]
+			icon: "waterframes:frame"
+			id: "7F9CE1DF15396598"
+			rewards: [
+				{
+					id: "350BF7A5507FB781"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "WaterFrames"
+			tasks: [
+				{
+					id: "5F0FEA35B131AB9A"
+					item: "waterframes:frame"
+					type: "item"
+				}
+			]
+			title: "Picture This"
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"4767FBA3B5816624"
+			]
+			description: [
+				"The pack adds lots of extra artwork. Hang a few paintings and see what you get!"
+			]
+			icon: "minecraft:painting"
+			id: "601D2021B8FA0D80"
+			optional: true
+			rewards: [
+				{
+					id: "1802BA1A79E91F94"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Paintings"
+			tasks: [
+				{
+					count: 4L
+					id: "674A737270A703C2"
+					item: "minecraft:painting"
+					type: "item"
+				}
+			]
+			title: "Art Gallery"
+			x: 2.0d
+			y: 4.5d
+		}
+	]
+	subtitle: [
+		"Decorate, furnish, make it yours"
+	]
+	title: "Home Sweet Home"
+}

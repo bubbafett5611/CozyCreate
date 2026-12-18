@@ -1,0 +1,72 @@
+{
+	id: "4D21E7414940E717"
+	loot_crate: {
+		color: 6269160
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "cozy_rare"
+	}
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 8
+			item: "create:brass_ingot"
+			weight: 10.0d
+		}
+		{
+			count: 2
+			item: "minecraft:diamond"
+			weight: 6.0d
+		}
+		{
+			count: 12
+			item: "minecraft:gold_ingot"
+			weight: 8.0d
+		}
+		{
+			count: 4
+			item: "minecraft:ender_pearl"
+			weight: 6.0d
+		}
+		{
+			count: 12
+			item: "minecraft:experience_bottle"
+			weight: 8.0d
+		}
+		{
+			count: 8
+			item: "ars_nouveau:source_gem"
+			weight: 6.0d
+		}
+		{
+			count: 4
+			item: "botania:manasteel_ingot"
+			weight: 5.0d
+		}
+		{
+			count: 16
+			item: "minecraft:golden_carrot"
+			weight: 8.0d
+		}
+		{
+			count: 4
+			item: "create:electron_tube"
+			weight: 6.0d
+		}
+		{
+			count: 16
+			item: "minecraft:lapis_lazuli"
+			weight: 6.0d
+		}
+		{
+			count: 4
+			item: "create:sturdy_sheet"
+			weight: 5.0d
+		}
+	]
+	title: "Sturdy Crate"
+}

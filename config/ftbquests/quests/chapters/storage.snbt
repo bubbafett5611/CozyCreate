@@ -1,0 +1,774 @@
+{
+	autofocus_id: "58C5B38A0B310F80"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "storage"
+	group: "2F7C0B1D5E3A8964"
+	icon: "sophisticatedstorage:iron_chest"
+	id: "14CACE5A6936EDCA"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Hoarding is a cozy tradition. This chapter shows the storage options in the pack, from a humble backpack to a whole storage network."
+			]
+			icon: "minecraft:chest"
+			id: "58C5B38A0B310F80"
+			rewards: [
+				{
+					count: 4
+					id: "7C0CDCC7519D6EBF"
+					item: "minecraft:chest"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "...and everything in its place"
+			tasks: [
+				{
+					id: "6A673F1518ABAD34"
+					title: "Time to tidy up"
+					type: "checkmark"
+				}
+			]
+			title: "A Place for Everything"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6D6048EBDF07AB1E"
+				"61EC225110BF0DFE"
+				"7E96329A68C1DEB0"
+				"4A55C936AFAA4386"
+			]
+			description: [
+				"Backpacks, drawers, networks and cross-dimension chests. Your stuff has never been so organised!"
+			]
+			icon: "storagenetwork:request"
+			id: "491A1411AA0A8A21"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3F7CDE6B8FB7F0CE"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "3C6A075A5745291B"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Never lose an item again"
+			tasks: [
+				{
+					id: "037EC13EC33FFAD0"
+					title: "Everything is in its place"
+					type: "checkmark"
+				}
+			]
+			title: "Master of Storage"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"58C5B38A0B310F80"
+			]
+			description: [
+				"A &eBackpack&r carries extra items. Wear it on your back or place it on the ground. Upgrade it to copper, iron, gold, diamond and netherite for more slots."
+			]
+			icon: "sophisticatedbackpacks:backpack"
+			id: "03C54454AD19AE44"
+			rewards: [
+				{
+					count: 8
+					id: "5DFE5A80D2901DEC"
+					item: "minecraft:leather"
+					type: "item"
+				}
+			]
+			subtitle: "Sophisticated Backpacks"
+			tasks: [
+				{
+					id: "23D50696F2C5AF2C"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+			]
+			title: "Pack Your Bags"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"03C54454AD19AE44"
+			]
+			description: [
+				"Backpack &eupgrades&r add features: &ePickup&r grabs items for you, &eMagnet&r pulls them in, &eFeeding&r feeds you when hungry, &eCrafting&r adds a crafting grid, and many more."
+			]
+			icon: "sophisticatedbackpacks:pickup_upgrade"
+			id: "70B60D4EEEBFE3BF"
+			rewards: [
+				{
+					id: "38E83F89486BC7EB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Upgrades"
+			tasks: [
+				{
+					count: 2L
+					icon: "sophisticatedbackpacks:pickup_upgrade"
+					id: "298351CEAD1E27A9"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "sophisticatedbackpacks:upgrade"
+						}
+					}
+					title: "Any 2 backpack upgrades"
+					type: "item"
+				}
+			]
+			title: "Gadget Backpack"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"70B60D4EEEBFE3BF"
+			]
+			description: [
+				"Upgrade your backpack to iron in a crafting grid. Everything inside stays put."
+			]
+			id: "356041E651A88920"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "30F46B3B23A58719"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Iron tier"
+			tasks: [
+				{
+					id: "64CC473BD9904725"
+					item: "sophisticatedbackpacks:iron_backpack"
+					type: "item"
+				}
+			]
+			title: "Bigger Backpack"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"356041E651A88920"
+			]
+			description: [
+				"A &eDiamond Backpack&r: loads of slots and upgrade space."
+			]
+			id: "3C795DC0131B743A"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E445FF8383B2CFE"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Diamond tier"
+			tasks: [
+				{
+					id: "6D6D793702A16D09"
+					item: "sophisticatedbackpacks:diamond_backpack"
+					type: "item"
+				}
+			]
+			title: "Bag of Holding"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"58C5B38A0B310F80"
+			]
+			description: [
+				"&eSophisticated Storage&r chests and barrels take the same kind of upgrades as backpacks, and can be upgraded in place with &etier upgrades&r. No need to empty them first!"
+			]
+			icon: "sophisticatedstorage:chest"
+			id: "74647EE95BD41860"
+			rewards: [
+				{
+					count: 16
+					id: "503651DEA40B5573"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+			]
+			subtitle: "Chests and barrels"
+			tasks: [
+				{
+					icon: "sophisticatedstorage:chest"
+					id: "0CD82B8EF0026185"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "sophisticatedstorage:all_storage"
+						}
+					}
+					title: "Any Sophisticated Storage block"
+					type: "item"
+				}
+			]
+			title: "Sophisticated Storage"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"74647EE95BD41860"
+			]
+			description: [
+				"Use a tier upgrade on a placed chest or barrel to make it bigger, contents and all."
+			]
+			icon: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+			id: "5E6DAF7C4E3FDF8C"
+			rewards: [
+				{
+					id: "169AF998D6BB455E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Tier upgrades"
+			tasks: [
+				{
+					id: "652483EF87B9B8DB"
+					item: "sophisticatedstorage:basic_to_iron_tier_upgrade"
+					type: "item"
+				}
+			]
+			title: "Level Up"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5E6DAF7C4E3FDF8C"
+			]
+			description: [
+				"A &eController&r joins adjacent Sophisticated Storage blocks so you can put items in and take them out from one place."
+			]
+			icon: "sophisticatedstorage:controller"
+			id: "1A733B4F72F0E28B"
+			optional: true
+			rewards: [
+				{
+					id: "5301018FF6E1293D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "All together now"
+			tasks: [
+				{
+					id: "71E2C4D267AC2207"
+					item: "sophisticatedstorage:controller"
+					type: "item"
+				}
+			]
+			title: "Storage Controller"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"58C5B38A0B310F80"
+			]
+			description: [
+				"A &eDrawer&r holds a huge stack of one item. Right-click to put items in, left-click to take them out. Double right-click puts in everything of that kind from your inventory."
+			]
+			icon: "functionalstorage:oak_1"
+			id: "0FD8F1B66776B6F7"
+			rewards: [
+				{
+					count: 16
+					id: "6C62F10117061823"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+			]
+			subtitle: "Functional Storage"
+			tasks: [
+				{
+					count: 2L
+					icon: "functionalstorage:oak_1"
+					id: "328C09A04E2A44E2"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "functionalstorage:drawer"
+						}
+					}
+					title: "Any 2 drawers"
+					type: "item"
+				}
+			]
+			title: "Drawers"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0FD8F1B66776B6F7"
+			]
+			description: [
+				"A &eCompacting Drawer&r turns nuggets into ingots into blocks (and back) automatically."
+			]
+			icon: "functionalstorage:compacting_drawer"
+			id: "06C0FCFDEC462455"
+			rewards: [
+				{
+					id: "68B90CBA63D9177D"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Compacting drawer"
+			tasks: [
+				{
+					id: "3516866B8A5627BF"
+					item: "functionalstorage:compacting_drawer"
+					type: "item"
+				}
+			]
+			title: "Squish"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0FD8F1B66776B6F7"
+			]
+			description: [
+				"Storage upgrades (copper, gold, diamond, netherite) multiply a drawer's capacity. A &eVoid Upgrade&r destroys extra items once it is full."
+			]
+			icon: "functionalstorage:iron_downgrade"
+			id: "729250AA78AF869B"
+			rewards: [
+				{
+					id: "0549A0E0E12B96CF"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "More of everything"
+			tasks: [
+				{
+					id: "3CA2735EBD2FDB67"
+					item: "functionalstorage:copper_upgrade"
+					type: "item"
+				}
+			]
+			title: "Drawer Upgrades"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"06C0FCFDEC462455"
+			]
+			description: [
+				"A &eStorage Controller&r links all the drawers around it (use the &eLinking Tool&r to add more). Insert or pull items from the controller and it sorts them into the right drawer."
+			]
+			icon: "functionalstorage:storage_controller"
+			id: "61EC225110BF0DFE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7307A77DD27FB503"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Storage Controller"
+			tasks: [
+				{
+					id: "4000EFC9B121759F"
+					item: "functionalstorage:storage_controller"
+					type: "item"
+				}
+				{
+					id: "641DC54E06A0DFAE"
+					item: "functionalstorage:linking_tool"
+					type: "item"
+				}
+			]
+			title: "Drawer Wall"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"61EC225110BF0DFE"
+			]
+			description: [
+				"The &eArmory Cabinet&r stores loads of unstackable items like tools and armor."
+			]
+			icon: "functionalstorage:armory_cabinet"
+			id: "405C11C4C35A72E3"
+			optional: true
+			rewards: [
+				{
+					id: "68B46F73661E8B40"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Tools and armor"
+			tasks: [
+				{
+					id: "5D12CFEA2368A3C5"
+					item: "functionalstorage:armory_cabinet"
+					type: "item"
+				}
+			]
+			title: "Armory"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"58C5B38A0B310F80"
+			]
+			description: [
+				"&eSimple Storage Network&r links all your chests into one searchable system. Start with the &eMaster&r block and run &eNetwork Cables&r towards your chests."
+			]
+			icon: "storagenetwork:master"
+			id: "4139EF8D52B283FE"
+			rewards: [
+				{
+					id: "5E80983012E58EC4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Simple Storage Network"
+			tasks: [
+				{
+					id: "48A88D7F18925A76"
+					item: "storagenetwork:master"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "48D34FD869E0F98C"
+					item: "storagenetwork:kabel"
+					type: "item"
+				}
+			]
+			title: "Storage Network"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4139EF8D52B283FE"
+			]
+			description: [
+				"A &eLink Cable&r placed next to a chest adds that chest to the network. Import and export cables move items automatically."
+			]
+			icon: "storagenetwork:storage_kabel"
+			id: "351F054FE6C8CF6F"
+			rewards: [
+				{
+					id: "36BEC7BD7647C6DD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Storage links"
+			tasks: [
+				{
+					count: 4L
+					id: "6F5C2A0ADD8EA156"
+					item: "storagenetwork:storage_kabel"
+					type: "item"
+				}
+			]
+			title: "Plug It In"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"351F054FE6C8CF6F"
+			]
+			description: [
+				"The &eRequest Table&r shows every item in the network, with search and a crafting grid. Use a &eRemote&r to reach it from anywhere."
+			]
+			icon: "storagenetwork:request"
+			id: "6D6048EBDF07AB1E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "47672BF54758BB4D"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Request Table"
+			tasks: [
+				{
+					id: "23E092A921F554C9"
+					item: "storagenetwork:request"
+					type: "item"
+				}
+			]
+			title: "One Terminal to Rule Them All"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6D6048EBDF07AB1E"
+			]
+			description: [
+				"Bind a &eRemote&r to your network and open it from anywhere."
+			]
+			icon: "storagenetwork:inventory_remote"
+			id: "71296C997BFBD98C"
+			optional: true
+			rewards: [
+				{
+					id: "0650F72026E6CD64"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Network remote"
+			tasks: [
+				{
+					id: "78AF746955E631B1"
+					item: "storagenetwork:inventory_remote"
+					type: "item"
+				}
+			]
+			title: "Remote Access"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4139EF8D52B283FE"
+			]
+			description: [
+				"A &ePocket Storage Unit&r holds lots of items of many kinds in one inventory slot. It soaks up matching items when you pick them up. Higher tiers hold more."
+			]
+			icon: "pocketstorage:psu_1"
+			id: "4C21057E0177CE77"
+			optional: true
+			rewards: [
+				{
+					id: "238E85743982B929"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Storage in your pocket"
+			tasks: [
+				{
+					id: "5003469D47203F3D"
+					item: "pocketstorage:psu_1"
+					type: "item"
+				}
+			]
+			title: "Pocket Storage"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"5E6DAF7C4E3FDF8C"
+			]
+			description: [
+				"A &eDimensional Chest&r shares its inventory with every other dimensional chest on the same frequency, even in another dimension. The &eDimensional Tank&r does the same for fluids."
+				""
+				"Your reward, the &eDimensional Tablet&r, opens a linked chest from anywhere."
+			]
+			icon: "dimstorage:dimensional_chest"
+			id: "7E96329A68C1DEB0"
+			rewards: [
+				{
+					id: "576820BFCAD80E65"
+					item: "dimstorage:dimensional_tablet"
+					type: "item"
+				}
+			]
+			subtitle: "DimStorage"
+			tasks: [
+				{
+					id: "7ACC3AADCC4AFD30"
+					item: "dimstorage:dimensional_chest"
+					type: "item"
+				}
+				{
+					id: "01691CA491CEA5A3"
+					item: "dimstorage:dimensional_tank"
+					type: "item"
+				}
+			]
+			title: "Dimensional Storage"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"58C5B38A0B310F80"
+			]
+			description: [
+				"&eFlux Networks&r moves energy wirelessly, anywhere. It all starts with &eFlux Dust&r. Check JEI to see how it is made."
+			]
+			icon: "fluxnetworks:flux_dust"
+			id: "70E7743B83BD0BF3"
+			rewards: [
+				{
+					count: 16
+					id: "41BDD8E6A58D5FA5"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			subtitle: "Flux Networks"
+			tasks: [
+				{
+					count: 8L
+					id: "78B2A995406B2482"
+					item: "fluxnetworks:flux_dust"
+					type: "item"
+				}
+			]
+			title: "Flux Dust"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"70E7743B83BD0BF3"
+			]
+			description: [
+				"A &eFlux Plug&r takes energy into a network, and a &eFlux Point&r gives it out. Link both to the same network with the &eFlux Configurator&r or their screens."
+			]
+			icon: "fluxnetworks:flux_plug"
+			id: "539D75DD4B2D6C9A"
+			rewards: [
+				{
+					id: "5FD458F4D52070F6"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Energy in, energy out"
+			tasks: [
+				{
+					id: "4DD18F2C360ADCE0"
+					item: "fluxnetworks:flux_plug"
+					type: "item"
+				}
+				{
+					id: "44F4A30045EE823C"
+					item: "fluxnetworks:flux_point"
+					type: "item"
+				}
+			]
+			title: "Plug and Point"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"539D75DD4B2D6C9A"
+			]
+			description: [
+				"A &eFlux Controller&r charges the items in your inventory from the network. Add a &eFlux Storage&r to buffer power."
+			]
+			icon: "fluxnetworks:flux_controller"
+			id: "4A55C936AFAA4386"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0F43D4D93A2A73CA"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Flux Controller"
+			tasks: [
+				{
+					id: "20A1A680125A6E6B"
+					item: "fluxnetworks:flux_controller"
+					type: "item"
+				}
+				{
+					id: "1110109818DA299A"
+					item: "fluxnetworks:basic_flux_storage"
+					type: "item"
+				}
+			]
+			title: "Power Anywhere"
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"58C5B38A0B310F80"
+			]
+			description: [
+				"Some things just need to go. A &eTrash Can&r destroys items; there are versions for fluids and energy too. Hook one up to the end of a farm for overflow."
+			]
+			icon: "trashcans:item_trash_can"
+			id: "7CD14CBB465CD7B5"
+			rewards: [
+				{
+					id: "6B3FBF6304187C77"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			subtitle: "Trash Cans"
+			tasks: [
+				{
+					id: "278F18F822AD9AAF"
+					item: "trashcans:item_trash_can"
+					type: "item"
+				}
+			]
+			title: "Take Out the Trash"
+			x: 0.0d
+			y: 3.0d
+		}
+	]
+	subtitle: [
+		"Backpacks, drawers, networks and the bin"
+	]
+	title: "A Place for Everything"
+}

@@ -4,40 +4,21 @@
 	default_quest_shape: ""
 	filename: "welcome"
 	group: "428A1E1F897E02E8"
-	icon: {
-		Count: 1b
-		id: "minecraft:wooden_pickaxe"
-		tag: {
-			Damage: 0
-		}
-	}
+	icon: "minecraft:oak_sapling"
 	id: "6FC0E33F90C54070"
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["Hello and welcome! This modpack is focused around a wonderful tech mod called Create! Have some useful items to get you started!"]
-			hide_dependency_lines: false
+			description: [
+				"Hello and welcome to &6Cozy Create&r! This pack is built around &eCreate&r, a mod full of spinning cogs, clanking machines and trains, plus a big pile of cooking, magic, decorating and adventuring mods to make your world feel like home."
+				""
+				"This book is your guide. Quests in the &aGetting Started&r tab walk you through the first day. Once you claim this one, the &dMagic&r, &dCozy Life&r and &dAdventure&r tabs open up too. Do them in any order you like!"
+				""
+				"Here are a few things for the road. Use the string, leather and chest to &l&nmake a backpack&r."
+			]
 			id: "6B4C3C6E412757D3"
 			rewards: [
-				{
-					id: "1ED9FACAC6C4F1E8"
-					item: {
-						Count: 1b
-						id: "sophisticatedbackpacks:backpack"
-						tag: {
-							contentsUuid: [I;
-								428361398
-								76303193
-								-1636007149
-								1161744923
-							]
-							inventorySlots: 27
-							upgradeSlots: 1
-						}
-					}
-					type: "item"
-				}
 				{
 					id: "5A12E10A639C7963"
 					item: "crafting_on_a_stick:crafting_table"
@@ -49,21 +30,233 @@
 					item: "croptopia:blt"
 					type: "item"
 				}
+				{
+					count: 4
+					id: "34EA4920615C605B"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "24B355402ED58F58"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					id: "277F46A887C2A549"
+					item: "minecraft:chest"
+					type: "item"
+				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 2.0d
 			subtitle: "Click here to get started!"
-			tasks: [{
-				id: "4DC2870DAD901235"
-				title: "Getting Started!"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4DC2870DAD901235"
+					title: "Getting Started!"
+					type: "checkmark"
+				}
+			]
 			title: "Welcome!"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6B4C3C6E412757D3"]
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Hover over any item and press &eR&r to see how it is made, or &eU&r to see what it is used in. The item list on the right of your inventory is searchable too: type &e@create&r to show only Create items."
+				""
+				"For Create blocks, hold &eW&r while hovering to open a &bPonder&r scene: a little animated lesson that shows exactly how the block works. You will be using it a lot!"
+			]
+			icon: "minecraft:knowledge_book"
+			id: "318E3FDB00061DE9"
+			rewards: [
+				{
+					id: "2A9E0C69C9AEFC0C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "rsquare"
+			subtitle: "Recipes, recipes everywhere"
+			tasks: [
+				{
+					id: "3B2F69D3C950B44D"
+					title: "Got it!"
+					type: "checkmark"
+				}
+			]
+			title: "Look It Up"
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"The minimap in the corner is &eXaero's Minimap&r. Press &eY&r for its settings and &eB&r to drop a waypoint where you stand. The full world map lives on &eM&r."
+				""
+				"Tip: put a waypoint on your home before your first long walk."
+			]
+			icon: "minecraft:filled_map"
+			id: "13B52BC1AE341CB0"
+			rewards: [
+				{
+					id: "3598ECA86B5D6C3B"
+					item: "minecraft:compass"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "Never get lost again"
+			tasks: [
+				{
+					id: "2057905252A54C48"
+					title: "Mapped out"
+					type: "checkmark"
+				}
+			]
+			title: "Where Am I?"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Open the &eFTB Chunks&r map from the little buttons at the top-left of your inventory. Drag across chunks with the left mouse button to &aclaim&r them; nobody else can break or place blocks there."
+				""
+				"Right-click a claimed chunk and pick &eforce load&r to keep machines running while you are away. Handy once your Create factory grows!"
+			]
+			icon: "minecraft:oak_fence"
+			id: "1B6269D4E88408DA"
+			rewards: [
+				{
+					id: "622C3C89279D0817"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "rsquare"
+			subtitle: "Mine, all mine"
+			tasks: [
+				{
+					id: "21BE5211F8126E86"
+					title: "Claimed my home"
+					type: "checkmark"
+				}
+			]
+			title: "Home Sweet Claim"
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Hold the &eUltimine&r key (&e`&r by default, the key left of &e1&r) while breaking a block to break the whole connected group at once. Great for ore veins, trees and digging out a basement."
+				""
+				"It uses extra hunger, so bring snacks."
+			]
+			icon: "minecraft:iron_pickaxe"
+			id: "0E7B9BF03157CBCD"
+			rewards: [
+				{
+					count: 8
+					id: "12E5EE9D42DE52FD"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "Why break one block when you can break twenty?"
+			tasks: [
+				{
+					id: "1E52D7C21D50D999"
+					title: "Mined a whole vein"
+					type: "checkmark"
+				}
+			]
+			title: "Vein Miner"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"If you die, your items wait for you in a &egrave&r where you fell. Only you (and your team) can open it: just walk up and right-click."
+				""
+				"Dungeon chests are &eLootr&r chests: everyone gets their own loot from them, so no need to race your friends."
+			]
+			icon: "tombstone:grave_dust"
+			id: "7638C7645D05175F"
+			rewards: [
+				{
+					id: "073EF93B15229CFE"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "rsquare"
+			subtitle: "Death is only a minor setback"
+			tasks: [
+				{
+					id: "6A120909678C8559"
+					title: "Noted!"
+					type: "checkmark"
+				}
+			]
+			title: "Rest in Pieces"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Craft a &eBackpack&r from the welcome gifts. Right-click it to open it, or wear it in your chest slot and open it with the backpack keybind (check Controls if a key clashes)."
+				""
+				"Backpacks take &eupgrades&r: pickup, magnet, feeding, crafting and more. Check the Storage chapter for the fancy ones."
+			]
+			icon: "sophisticatedbackpacks:backpack"
+			id: "71CD38D44BBB9D98"
+			rewards: [
+				{
+					count: 4
+					id: "4988BCADFB798A41"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			subtitle: "Pockets for your pockets"
+			tasks: [
+				{
+					id: "340213F132E9DE77"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+			]
+			title: "Pack Your Bags"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Every adventure starts by punching a tree. Grab a few logs of any kind."
+			]
 			icon: "minecraft:oak_log"
 			id: "7CFAB3378E2D9EAB"
 			rewards: [
@@ -74,30 +267,61 @@
 				}
 				{
 					id: "5C233AE7FF866C45"
+					item: "minecraft:stone_axe"
+					type: "item"
+				}
+			]
+			subtitle: "Go chop some trees!"
+			tasks: [
+				{
+					id: "67938600E2CEAE6D"
 					item: {
 						Count: 1b
-						id: "minecraft:stone_axe"
+						id: "itemfilters:tag"
 						tag: {
-							Damage: 0
+							value: "minecraft:logs"
 						}
 					}
 					type: "item"
 				}
 			]
-			subtitle: "Go chop some trees!"
-			tasks: [{
-				id: "67938600E2CEAE6D"
-				item: {
-					Count: 1b
-					id: "itemfilters:tag"
-					tag: {
-						value: "minecraft:logs"
-					}
-				}
-				type: "item"
-			}]
 			title: "Get Wood"
 			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7CFAB3378E2D9EAB"
+			]
+			description: [
+				"Sheep are fluffy, friendly and full of wool. Gather three blocks of any colour for a bed."
+			]
+			icon: "minecraft:white_wool"
+			id: "4D9F566C51A0B673"
+			rewards: [
+				{
+					id: "577795DCA3B87126"
+					item: "minecraft:shears"
+					type: "item"
+				}
+			]
+			subtitle: "Collect at least 3 wool."
+			tasks: [
+				{
+					count: 3L
+					id: "339F47EB7B949787"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:wool"
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Wool Collector"
+			x: 2.0d
 			y: 2.0d
 		}
 		{
@@ -105,195 +329,395 @@
 				"4D9F566C51A0B673"
 				"7CFAB3378E2D9EAB"
 			]
+			description: [
+				"A bed sets your spawn point and skips the night. Here is a sleeping bag too: sleep in it out in the wild without moving your spawn."
+			]
 			icon: "minecraft:red_bed"
 			id: "14A0078D7DE5BD93"
-			rewards: [{
-				id: "7ECC2791C5A3A5E5"
-				item: "comforts:sleeping_bag_white"
-				type: "item"
-			}]
-			subtitle: "Craft a bed!"
-			tasks: [{
-				id: "179002DEC9474323"
-				item: {
-					Count: 1b
-					id: "itemfilters:tag"
-					tag: {
-						value: "minecraft:beds"
-					}
+			rewards: [
+				{
+					id: "7ECC2791C5A3A5E5"
+					item: "comforts:sleeping_bag_white"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
+			subtitle: "Craft a bed!"
+			tasks: [
+				{
+					id: "179002DEC9474323"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:beds"
+						}
+					}
+					type: "item"
+				}
+			]
 			title: "Sleeping the Monsters Away!"
 			x: 2.0d
-			y: 4.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["7CFAB3378E2D9EAB"]
-			icon: "minecraft:white_wool"
-			id: "4D9F566C51A0B673"
-			rewards: [{
-				id: "577795DCA3B87126"
-				item: {
-					Count: 1b
-					id: "minecraft:shears"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			subtitle: "Collect at least 3 wool."
-			tasks: [{
-				count: 3L
-				id: "339F47EB7B949787"
-				item: {
-					Count: 1b
-					id: "itemfilters:tag"
-					tag: {
-						value: "minecraft:wool"
-					}
-				}
-				type: "item"
-			}]
-			title: "Wool Collector"
-			x: 2.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["7CFAB3378E2D9EAB"]
+			dependencies: [
+				"7CFAB3378E2D9EAB"
+			]
+			description: [
+				"Craft a wooden pickaxe and dig down a little. Cobblestone is the start of better tools, furnaces and a lot of Create parts."
+			]
+			icon: "minecraft:cobblestone"
 			id: "4C5D011FF4471E8C"
-			rewards: [{
-				count: 16
-				id: "001B7EE8E4E5DD98"
-				item: "minecraft:cobblestone"
-				type: "item"
-			}]
-			subtitle: "Collect some cobblestone!"
-			tasks: [{
-				count: 8L
-				icon: "minecraft:cobblestone"
-				id: "7D7D4D4FB64E0482"
-				item: {
-					Count: 1b
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:cobblestone"
-					}
+			rewards: [
+				{
+					count: 16
+					id: "001B7EE8E4E5DD98"
+					item: "minecraft:cobblestone"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
+			subtitle: "Collect some cobblestone!"
+			tasks: [
+				{
+					count: 8L
+					icon: "minecraft:cobblestone"
+					id: "7D7D4D4FB64E0482"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:cobblestone"
+						}
+					}
+					type: "item"
+				}
+			]
 			title: "Gather Stone"
 			x: 0.0d
-			y: 4.0d
+			y: 3.5d
 		}
 		{
-			dependencies: ["4C5D011FF4471E8C"]
+			dependencies: [
+				"4C5D011FF4471E8C"
+			]
+			description: [
+				"Monsters spawn in the dark. Craft a stack of torches and light up your home and your mines. Press &eF7&r to toggle the light overlay: red crosses show where mobs can spawn."
+			]
+			icon: "minecraft:torch"
+			id: "6B1CFF2128250549"
+			rewards: [
+				{
+					count: 8
+					id: "361A9C55CA2989AB"
+					item: "minecraft:coal"
+					type: "item"
+				}
+			]
+			subtitle: "Monsters hate this one trick"
+			tasks: [
+				{
+					count: 32L
+					id: "46999507D9F1839E"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			title: "Light It Up"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4C5D011FF4471E8C"
+			]
+			description: [
+				"A stone pickaxe can mine iron, copper and zinc, the three metals Create cares about most."
+				""
+				"Once you have this, the &6Create&r tab unlocks. Go have a look when you are ready!"
+			]
 			id: "39BDB2CB12A5D523"
 			rewards: [
 				{
 					id: "7A8AFF78504F8269"
-					item: {
-						Count: 1b
-						id: "minecraft:stone_axe"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "minecraft:stone_axe"
 					type: "item"
 				}
 				{
 					id: "3ACF1D3128794B32"
-					item: {
-						Count: 1b
-						id: "minecraft:stone_shovel"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "minecraft:stone_shovel"
 					type: "item"
 				}
 			]
+			shape: "hexagon"
 			subtitle: "Begin mining down!"
-			tasks: [{
-				id: "4C37294A9F3F8DF6"
-				item: {
-					Count: 1b
-					id: "minecraft:stone_pickaxe"
-					tag: {
-						Damage: 0
-					}
+			tasks: [
+				{
+					id: "4C37294A9F3F8DF6"
+					item: "minecraft:stone_pickaxe"
+					type: "item"
 				}
-				type: "item"
-			}]
+			]
 			title: "Start Mining!"
 			x: 0.0d
-			y: 6.0d
+			y: 5.0d
 		}
 		{
-			dependencies: ["39BDB2CB12A5D523"]
-			id: "4356DBD2FCB732DA"
-			optional: true
+			dependencies: [
+				"7CFAB3378E2D9EAB"
+			]
+			description: [
+				"Cook some meat or fish in a furnace or on a campfire. The bars next to your hunger show how filling each food is (thanks, AppleSkin)."
+				""
+				"Eating lots of &edifferent&r foods gives you extra hearts over time. The Kitchen chapter has more on that."
+			]
+			icon: "minecraft:cooked_beef"
+			id: "2E412F62B989CF1C"
 			rewards: [
 				{
-					id: "364AFA6139E15280"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "39DE96147C9849F9"
-					item: {
-						Count: 1b
-						id: "minecraft:potion"
-						tag: {
-							Potion: "potionsmaster:iron_sight"
-						}
-					}
+					id: "694A8CBF628E27F0"
+					item: "farmersdelight:flint_knife"
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 16L
-				id: "52A562D20ED799FA"
-				item: "minecraft:raw_iron"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 5.5d
-		}
-		{
-			dependencies: ["39BDB2CB12A5D523"]
-			id: "11907CA4AE8853FE"
-			optional: true
-			rewards: [
+			subtitle: "Raw chicken is a bad idea"
+			tasks: [
 				{
-					id: "13945E69EC3CE568"
-					type: "xp_levels"
-					xp_levels: 5
-				}
-				{
-					id: "5363B94A960AAC1D"
+					count: 4L
+					icon: "minecraft:cooked_porkchop"
+					id: "3C84C4A2BE59DC5B"
 					item: {
 						Count: 1b
-						id: "minecraft:potion"
+						id: "itemfilters:tag"
 						tag: {
-							Potion: "potionsmaster:gold_sight"
+							value: "forge:foods/meat/cooked"
 						}
 					}
+					title: "Any cooked meat"
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 16L
-				id: "0EFD793759A9707C"
-				item: "minecraft:raw_gold"
-				type: "item"
-			}]
+			title: "A Proper Meal"
 			x: -2.0d
-			y: 4.5d
+			y: 3.5d
 		}
 		{
-			dependencies: ["39BDB2CB12A5D523"]
+			dependencies: [
+				"39BDB2CB12A5D523"
+			]
+			description: [
+				"Build a furnace and smelt raw iron into ingots. Iron is in nearly everything, so keep a pile handy."
+			]
+			icon: "minecraft:iron_ingot"
+			id: "144DFE3990F97B42"
+			rewards: [
+				{
+					count: 4
+					id: "202E36F5E55A9A1A"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Smelt some iron"
+			tasks: [
+				{
+					id: "618CF458D0C8BB40"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4E78926D2CBB4A79"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			title: "Hot Stuff"
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"144DFE3990F97B42"
+			]
+			description: [
+				"An iron chestplate makes caves far less scary. Bonus points for a shield in your offhand: hold right-click to block."
+			]
+			icon: "minecraft:iron_chestplate"
+			id: "7B094BB4AA8C8618"
+			rewards: [
+				{
+					id: "10E841F39BC03663"
+					item: "minecraft:iron_helmet"
+					type: "item"
+				}
+			]
+			subtitle: "Fashion AND function"
+			tasks: [
+				{
+					id: "78409AAB7129EEE6"
+					item: "minecraft:iron_chestplate"
+					type: "item"
+				}
+				{
+					id: "0C81575D6C6E9178"
+					item: "minecraft:shield"
+					type: "item"
+				}
+			]
+			title: "Suit Up"
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"39BDB2CB12A5D523"
+			]
+			description: [
+				"An iron pickaxe opens up diamonds, gold, redstone and emeralds."
+			]
+			id: "7D4557320F2C990B"
+			rewards: [
+				{
+					count: 3
+					id: "10BCCB2CC793932B"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1909F7154E8FF51C"
+					item: "minecraft:stick"
+					type: "item"
+				}
+			]
+			subtitle: "Get an Iron Pickaxe"
+			tasks: [
+				{
+					id: "47C7715C7EF44D75"
+					item: "minecraft:iron_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Better Mining :)"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"7D4557320F2C990B"
+			]
+			description: [
+				"Diamonds! A diamond pickaxe mines obsidian, the way into the Nether."
+			]
+			id: "68AB1DD9947A39CE"
+			rewards: [
+				{
+					count: 3
+					id: "4F7048E4B9A79C5E"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "38F81E9BC362D574"
+					item: "minecraft:stick"
+					type: "item"
+				}
+			]
+			subtitle: "This baby can mine for days!"
+			tasks: [
+				{
+					id: "1BB268D25AA78C34"
+					item: "minecraft:diamond_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Ol' Faithful!"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"68AB1DD9947A39CE"
+			]
+			description: [
+				"Build an enchanting table and surround it with bookshelves. Enchanting here is boosted by &eApotheosis&r: special shelves change what you can get. The Gear \\& Enchanting chapter digs deeper."
+			]
+			icon: "minecraft:enchanting_table"
+			id: "4A04B0A193669ED1"
+			rewards: [
+				{
+					count: 16
+					id: "3890FA3DF6C692EA"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6A474768AB4BCD66"
+					item: "minecraft:bookshelf"
+					type: "item"
+				}
+			]
+			subtitle: "Sparkly tools"
+			tasks: [
+				{
+					id: "35B30D6E371B85EA"
+					item: "minecraft:enchanting_table"
+					type: "item"
+				}
+			]
+			title: "A Little Magic"
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"68AB1DD9947A39CE"
+			]
+			description: [
+				"Netherite: the toughest stuff around. Mine ancient debris deep in the Nether, smelt it into scrap and combine it with gold."
+			]
+			id: "72428D49BE37CDB7"
+			optional: true
+			rewards: [
+				{
+					id: "1CA85110D71F9BBD"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "576BA7A29CED4FF9"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25152B3A46FF3A17"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Does this mean I'm mining with a stone pick again?"
+			tasks: [
+				{
+					id: "43A9D3DC9AB9E966"
+					item: "minecraft:netherite_pickaxe"
+					type: "item"
+				}
+			]
+			title: "Was it worth it?"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: [
+				"39BDB2CB12A5D523"
+			]
+			description: [
+				"Bring back 16 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
 			id: "3D6636B8683C385E"
 			optional: true
 			rewards: [
@@ -314,17 +738,25 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 16L
-				id: "7390F4A78448B01E"
-				item: "minecraft:raw_copper"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 6.5d
+			tasks: [
+				{
+					count: 16L
+					id: "7390F4A78448B01E"
+					item: "minecraft:raw_copper"
+					type: "item"
+				}
+			]
+			title: "Copper Collector"
+			x: -2.5d
+			y: 5.0d
 		}
 		{
-			dependencies: ["39BDB2CB12A5D523"]
+			dependencies: [
+				"39BDB2CB12A5D523"
+			]
+			description: [
+				"Bring back 16 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
 			id: "10AE6AC8664EDA16"
 			optional: true
 			rewards: [
@@ -345,50 +777,103 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 16L
-				id: "31FDEA874F104878"
-				item: "create:raw_zinc"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 7.5d
-		}
-		{
-			dependencies: ["39BDB2CB12A5D523"]
-			id: "7D4557320F2C990B"
-			rewards: [
+			tasks: [
 				{
-					count: 3
-					id: "10BCCB2CC793932B"
-					item: "minecraft:iron_ingot"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "1909F7154E8FF51C"
-					item: "minecraft:stick"
+					count: 16L
+					id: "31FDEA874F104878"
+					item: "create:raw_zinc"
 					type: "item"
 				}
 			]
-			subtitle: "Get an Iron Pickaxe"
-			tasks: [{
-				id: "47C7715C7EF44D75"
-				item: {
-					Count: 1b
-					id: "minecraft:iron_pickaxe"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			title: "Better Mining :)"
-			x: 0.0d
-			y: 9.5d
+			title: "Zinc About It"
+			x: -2.5d
+			y: 6.0d
 		}
 		{
-			dependencies: ["7D4557320F2C990B"]
+			dependencies: [
+				"39BDB2CB12A5D523"
+			]
+			description: [
+				"Bring back 16 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
+			id: "4356DBD2FCB732DA"
+			optional: true
+			rewards: [
+				{
+					id: "364AFA6139E15280"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "39DE96147C9849F9"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {
+							Potion: "potionsmaster:iron_sight"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "52A562D20ED799FA"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+			]
+			title: "Pumping Iron"
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"7D4557320F2C990B"
+			]
+			description: [
+				"Bring back 16 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
+			id: "11907CA4AE8853FE"
+			optional: true
+			rewards: [
+				{
+					id: "13945E69EC3CE568"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5363B94A960AAC1D"
+					item: {
+						Count: 1b
+						id: "minecraft:potion"
+						tag: {
+							Potion: "potionsmaster:gold_sight"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "0EFD793759A9707C"
+					item: "minecraft:raw_gold"
+					type: "item"
+				}
+			]
+			title: "All That Glitters"
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"7D4557320F2C990B"
+			]
+			description: [
+				"Bring back 16 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
 			id: "5109EA792CC23CED"
 			optional: true
 			rewards: [
@@ -409,17 +894,25 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 16L
-				id: "5167E5690ACDEC5D"
-				item: "minecraft:redstone"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 8.5d
+			tasks: [
+				{
+					count: 16L
+					id: "5167E5690ACDEC5D"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			title: "Seeing Red"
+			x: -2.5d
+			y: 9.0d
 		}
 		{
-			dependencies: ["7D4557320F2C990B"]
+			dependencies: [
+				"7D4557320F2C990B"
+			]
+			description: [
+				"Bring back 16 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
 			id: "25EC9DE79AB4D6DE"
 			optional: true
 			rewards: [
@@ -440,17 +933,25 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 16L
-				id: "2F53662ED741A57C"
-				item: "minecraft:emerald"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 9.5d
+			tasks: [
+				{
+					count: 16L
+					id: "2F53662ED741A57C"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			title: "Green With Envy"
+			x: -2.5d
+			y: 10.0d
 		}
 		{
-			dependencies: ["7D4557320F2C990B"]
+			dependencies: [
+				"7D4557320F2C990B"
+			]
+			description: [
+				"Bring back 16 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
 			id: "45CCB6D309D0445D"
 			optional: true
 			rewards: [
@@ -471,17 +972,25 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 16L
-				id: "35525D6CDE719A87"
-				item: "minecraft:diamond"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 10.5d
+			tasks: [
+				{
+					count: 16L
+					id: "35525D6CDE719A87"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			title: "Shine Bright"
+			x: -2.5d
+			y: 11.0d
 		}
 		{
-			dependencies: ["68AB1DD9947A39CE"]
+			dependencies: [
+				"68AB1DD9947A39CE"
+			]
+			description: [
+				"Ten obsidian is enough for a Nether portal. Light it with this flint and steel."
+			]
 			id: "2B625C9A9CCC6F70"
 			optional: true
 			rewards: [
@@ -492,60 +1001,30 @@
 				}
 				{
 					id: "4FB518701E3EBBFE"
-					item: {
-						Count: 1b
-						id: "minecraft:flint_and_steel"
-						tag: {
-							Damage: 0
-						}
-					}
+					item: "minecraft:flint_and_steel"
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 10L
-				id: "7B841EC786F9D8EE"
-				item: "minecraft:obsidian"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 11.5d
-		}
-		{
-			dependencies: ["7D4557320F2C990B"]
-			id: "68AB1DD9947A39CE"
-			rewards: [
+			subtitle: "Ten blocks of purple-black"
+			tasks: [
 				{
-					count: 3
-					id: "4F7048E4B9A79C5E"
-					item: "minecraft:diamond"
-					type: "item"
-				}
-				{
-					count: 2
-					id: "38F81E9BC362D574"
-					item: "minecraft:stick"
+					count: 10L
+					id: "7B841EC786F9D8EE"
+					item: "minecraft:obsidian"
 					type: "item"
 				}
 			]
-			subtitle: "This baby can mine for days!"
-			tasks: [{
-				id: "1BB268D25AA78C34"
-				item: {
-					Count: 1b
-					id: "minecraft:diamond_pickaxe"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			title: "Ol' Faithful!"
-			x: 0.0d
-			y: 11.5d
+			title: "Portal Material"
+			x: -2.5d
+			y: 12.0d
 		}
 		{
-			dependencies: ["68AB1DD9947A39CE"]
+			dependencies: [
+				"68AB1DD9947A39CE"
+			]
+			description: [
+				"Ancient debris hides near the bottom of the Nether. Bring back 4 and earn a &bsight potion&r: drink it to see that ore glowing through the stone for a while."
+			]
 			id: "1DE0EBE15060345B"
 			optional: true
 			rewards: [
@@ -566,49 +1045,21 @@
 					type: "item"
 				}
 			]
-			tasks: [{
-				count: 4L
-				id: "0DF7907CCC231D05"
-				item: "minecraft:ancient_debris"
-				type: "item"
-			}]
-			title: "Road to Netherite!"
-			x: -2.0d
-			y: 12.5d
-		}
-		{
-			dependencies: ["68AB1DD9947A39CE"]
-			id: "72428D49BE37CDB7"
-			optional: true
-			rewards: [
+			tasks: [
 				{
-					id: "1CA85110D71F9BBD"
-					item: "minecraft:netherite_ingot"
-					type: "item"
-				}
-				{
-					id: "576BA7A29CED4FF9"
-					item: "minecraft:netherite_upgrade_smithing_template"
+					count: 4L
+					id: "0DF7907CCC231D05"
+					item: "minecraft:ancient_debris"
 					type: "item"
 				}
 			]
-			subtitle: "Does this mean I'm mining with a stone pick again?"
-			tasks: [{
-				id: "43A9D3DC9AB9E966"
-				item: {
-					Count: 1b
-					id: "minecraft:netherite_pickaxe"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			title: "Was it worth it?"
-			x: 0.0d
-			y: 13.5d
+			title: "Road to Netherite!"
+			x: -2.5d
+			y: 13.0d
 		}
 	]
-	subtitle: ["Take your first steps!"]
-	title: "First Steps!"
+	subtitle: [
+		"Take your first steps!"
+	]
+	title: "Welcome to Cozy Create"
 }

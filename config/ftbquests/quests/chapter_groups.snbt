@@ -1,6 +1,24 @@
 {
 	chapter_groups: [
-		{ id: "428A1E1F897E02E8", title: "Primary Quests" }
-		{ id: "3B5C83FCB565F8F8", title: "Extra Quests" }
+		{
+			id: "428A1E1F897E02E8"
+			title: "{\"text\":\"Getting Started\",\"color\":\"#7FD36B\"}"
+		}
+		{
+			id: "5C1A3D2E9B7F4A10"
+			title: "{\"text\":\"Create\",\"color\":\"#E0A84A\"}"
+		}
+		{
+			id: "1E6B9A0C4D2F7853"
+			title: "{\"text\":\"Magic\",\"color\":\"#B07CE8\"}"
+		}
+		{
+			id: "2F7C0B1D5E3A8964"
+			title: "{\"text\":\"Cozy Life\",\"color\":\"#F08FA0\"}"
+		}
+		{
+			id: "3B5C83FCB565F8F8"
+			title: "{\"text\":\"Adventure\",\"color\":\"#5FB3E8\"}"
+		}
 	]
 }

@@ -1,0 +1,964 @@
+{
+	autofocus_id: "724F99D892A701E0"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "witchcraft"
+	group: "1E6B9A0C4D2F7853"
+	icon: "hexerei:willow_broom"
+	id: "7A076C5910E2EBCA"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Up top: &5Hexerei&r, a cosy witchcraft mod with herbs, cauldrons, candles, crows and flying brooms."
+				""
+				"Down below: &aMystical Agriculture&r, where you grow resources (iron, diamonds, even mob drops) as crops."
+			]
+			icon: "hexerei:mandrake_flowers"
+			id: "724F99D892A701E0"
+			rewards: [
+				{
+					id: "3C5B38B63AC5D1A9"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Two kinds of green magic"
+			tasks: [
+				{
+					id: "4DF81C7C978740FE"
+					title: "Let's get growing"
+					type: "checkmark"
+				}
+			]
+			title: "Witchcraft \\& Seeds"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"724F99D892A701E0"
+			]
+			description: [
+				"Hexerei's herbs (&eMandrake&r, &eBelladonna&r, &eYellow Dock&r and &eMugwort&r) grow wild, especially around swamps. &eSage&r seeds come from breaking grass. Pick flowers off the plants like berries; they grow back."
+			]
+			icon: "hexerei:belladonna_flowers"
+			id: "1BB878DD6A3FB9B5"
+			rewards: [
+				{
+					count: 4
+					id: "4A291DE339EBEB6D"
+					item: "hexerei:sage_seed"
+					type: "item"
+				}
+			]
+			subtitle: "Witchy plants"
+			tasks: [
+				{
+					id: "4C2447C54D01F24E"
+					item: "hexerei:mandrake_flowers"
+					type: "item"
+				}
+				{
+					id: "6A1017E9D8EF19FC"
+					item: "hexerei:belladonna_flowers"
+					type: "item"
+				}
+				{
+					id: "74C6541EBCECE8BC"
+					item: "hexerei:yellow_dock_flowers"
+					type: "item"
+				}
+				{
+					id: "6F04D0FEC481D6C6"
+					item: "hexerei:mugwort_flowers"
+					type: "item"
+				}
+			]
+			title: "Herb Garden"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"1BB878DD6A3FB9B5"
+			]
+			description: [
+				"Right-click herbs onto a &eHerb Drying Rack&r and wait. Dried herbs are used in most Hexerei recipes, and the rack looks lovely in a cottage."
+			]
+			icon: "hexerei:herb_drying_rack"
+			id: "00545A6461B7286F"
+			rewards: [
+				{
+					id: "79E76A6EFE1ED4BD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Drying rack"
+			tasks: [
+				{
+					id: "38E307E8E0C38D63"
+					item: "hexerei:herb_drying_rack"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6D77FFF45AC33B92"
+					item: "hexerei:dried_mandrake_flowers"
+					type: "item"
+				}
+			]
+			title: "Hang Them to Dry"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"00545A6461B7286F"
+			]
+			description: [
+				"Right-click ingredients into the &ePestle and Mortar&r and it grinds automatically once the recipe is complete. Hoppers can feed it."
+			]
+			id: "38127258D8449BAC"
+			rewards: [
+				{
+					id: "11AB66C82DC946AC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Pestle and Mortar"
+			tasks: [
+				{
+					id: "2CA8306A51E11E3D"
+					item: "hexerei:pestle_and_mortar"
+					type: "item"
+				}
+			]
+			title: "Grind It Fine"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"38127258D8449BAC"
+			]
+			description: [
+				"The &eMixing Cauldron&r mixes all sorts of witchy recipes. Fill it with a fluid, add the ingredients, and see what bubbles up."
+			]
+			id: "19DEDE65A109AD9F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "281B3F0D8DE17329"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Mixing Cauldron"
+			tasks: [
+				{
+					id: "6595E217841F7F6B"
+					item: "hexerei:mixing_cauldron"
+					type: "item"
+				}
+			]
+			title: "Bubble, Bubble"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"19DEDE65A109AD9F"
+			]
+			description: [
+				"Make &eTallow&r from animal fat (JEI shows how), fill a Mixing Cauldron with it, and put a &eCandle Dipper&r on top. Give the dipper string to start dipping candles."
+			]
+			icon: "hexerei:candle"
+			id: "754BE3E2848D1355"
+			rewards: [
+				{
+					id: "4CE6E1537E120A3B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Dip, dip, dip"
+			tasks: [
+				{
+					id: "6720A0AB790360AD"
+					item: "hexerei:tallow_bottle"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "588C77AEA603E181"
+					item: "hexerei:candle"
+					type: "item"
+				}
+			]
+			title: "Candle Making"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"00545A6461B7286F"
+			]
+			description: [
+				"Put a &eDried Sage Bundle&r on a &eSage Burning Plate&r and light it with flint and steel. While it burns, mobs will not spawn nearby."
+			]
+			icon: "hexerei:sage_burning_plate"
+			id: "19F9247C26ED87A4"
+			rewards: [
+				{
+					count: 4
+					id: "469C88633709F390"
+					item: "hexerei:sage_seed"
+					type: "item"
+				}
+			]
+			subtitle: "Keep the monsters away"
+			tasks: [
+				{
+					id: "7A16E4EE9C76AA45"
+					item: "hexerei:sage_burning_plate"
+					type: "item"
+				}
+				{
+					id: "6C007C99ED126825"
+					item: "hexerei:dried_sage_bundle"
+					type: "item"
+				}
+			]
+			title: "Smudging"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"1BB878DD6A3FB9B5"
+			]
+			description: [
+				"Craft a &eWillow Broom&r: slow, precise and cheap, perfect for building. Place it, hop on and fly! The &eMahogany Broom&r is faster and fireproof, great for exploring."
+			]
+			id: "40AED89D63E04F7C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3C8322E9DC273220"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "A witch's broom"
+			tasks: [
+				{
+					id: "5FAA8E2AC7A47A37"
+					item: "hexerei:willow_broom"
+					type: "item"
+				}
+			]
+			title: "Fly Me to the Moon"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"40AED89D63E04F7C"
+			]
+			description: [
+				"Brooms take attachments: &eSatchels&r add storage, &ebrushes&r change how it flies, and tips let it fly through water or lava for a while. Crouch and right-click a placed broom to open it."
+			]
+			icon: "hexerei:small_satchel"
+			id: "5A782C1709E8FA56"
+			rewards: [
+				{
+					id: "1DDECAA765DCCA82"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Broom attachments"
+			tasks: [
+				{
+					id: "5C3024EB5870951A"
+					item: "hexerei:small_satchel"
+					type: "item"
+				}
+			]
+			title: "Pimp My Broom"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5A782C1709E8FA56"
+			]
+			description: [
+				"The &eMahogany Broom&r is quick and fire resistant. Good for long trips."
+			]
+			id: "06481A5EA8149611"
+			optional: true
+			rewards: [
+				{
+					id: "2855461E34E12AB3"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Mahogany Broom"
+			tasks: [
+				{
+					id: "7FF99EDFD2EFD14E"
+					item: "hexerei:mahogany_broom"
+					type: "item"
+				}
+			]
+			title: "Speed Witch"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"19DEDE65A109AD9F"
+			]
+			description: [
+				"Crows love &eSeed Mixture&r: feed one to befriend it. A &eCrow Flute&r tells your crows to follow, sit, wander or help, and helping crows can gather items, harvest crops or even pickpocket."
+			]
+			icon: "hexerei:crow_flute"
+			id: "646A89606EAB841A"
+			rewards: [
+				{
+					id: "0D244062B1DD3145"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "A feathered friend"
+			tasks: [
+				{
+					id: "625A915EC89FFF74"
+					item: "hexerei:seed_mixture"
+					type: "item"
+				}
+				{
+					id: "2AAF45F8692BDEDC"
+					item: "hexerei:crow_flute"
+					type: "item"
+				}
+			]
+			title: "Murder of Crows"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"646A89606EAB841A"
+			]
+			description: [
+				"&eSelenite&r grows in geodes under jungles and swamps (a Hexerei &eDowsing Rod&r helps find those biomes). A &eCrystal Ball&r tells you the time and moon phase."
+			]
+			icon: "hexerei:selenite_shard"
+			id: "14D4838725420632"
+			optional: true
+			rewards: [
+				{
+					id: "7F6A3A8389B96CC5"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Selenite and crystal balls"
+			tasks: [
+				{
+					count: 4L
+					id: "7281A6E9B0D4D294"
+					item: "hexerei:selenite_shard"
+					type: "item"
+				}
+				{
+					id: "251FA2E659518232"
+					item: "hexerei:crystal_ball"
+					type: "item"
+				}
+			]
+			title: "Moonstone"
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"14D4838725420632"
+			]
+			description: [
+				"A witch's most valued outfit. Each piece you wear adds more effects."
+			]
+			icon: "hexerei:witch_helmet"
+			id: "7E3C0B745B3F79F5"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D8F150E8F988966"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "The full outfit"
+			tasks: [
+				{
+					id: "23735589C978E1EB"
+					item: "hexerei:witch_helmet"
+					type: "item"
+				}
+				{
+					id: "2EA8206ADAEFEBD2"
+					item: "hexerei:witch_chestplate"
+					type: "item"
+				}
+				{
+					id: "7DA8115A23491B59"
+					item: "hexerei:witch_boots"
+					type: "item"
+				}
+			]
+			title: "Witchy Wardrobe"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"724F99D892A701E0"
+			]
+			description: [
+				"The &eBook of Shadows&r is Hexerei's guidebook. Set it on an altar to read it in style."
+			]
+			icon: "hexerei:book_of_shadows"
+			id: "2D197159D7902C86"
+			rewards: [
+				{
+					id: "067E013CE2CF12ED"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Your witch's guide"
+			tasks: [
+				{
+					id: "44C8B104F708D12B"
+					item: "hexerei:book_of_shadows"
+					type: "item"
+				}
+			]
+			title: "Book of Shadows"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"724F99D892A701E0"
+			]
+			description: [
+				"&eInferium Ore&r is common underground and drops &eInferium Essence&r, the base of everything in Mystical Agriculture."
+			]
+			icon: "mysticalagriculture:inferium_essence"
+			id: "34AD153562FF4C0C"
+			rewards: [
+				{
+					count: 16
+					id: "0D6E45549F26DAF2"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+			]
+			subtitle: "Magic in the stone"
+			tasks: [
+				{
+					count: 32L
+					id: "7BFA7B24C99E3797"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+			]
+			title: "Inferium"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"34AD153562FF4C0C"
+			]
+			description: [
+				"&eProsperity Ore&r gives &eProsperity Shards&r, used to make seed bases and the Infusion Crystal."
+			]
+			id: "0FCF8859E26BAC9C"
+			rewards: [
+				{
+					id: "6AB43BBED564369C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Shiny shards"
+			tasks: [
+				{
+					count: 8L
+					id: "48CE2DA666207636"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			title: "Prosperity"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"34AD153562FF4C0C"
+			]
+			description: [
+				"Four essence of one tier around an &eInfusion Crystal&r crafts one essence of the next tier. The crystal is reusable (the Master version never breaks)."
+			]
+			id: "3732B9FBDD8C5171"
+			rewards: [
+				{
+					id: "6F455B07E1477C8F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Upgrading essence"
+			tasks: [
+				{
+					id: "5A0387FEB90C959E"
+					item: "mysticalagriculture:infusion_crystal"
+					type: "item"
+				}
+			]
+			title: "Infusion Crystal"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0FCF8859E26BAC9C"
+				"3732B9FBDD8C5171"
+			]
+			description: [
+				"&eInferium Seeds&r grow more inferium essence. Plant them on farmland; better farmland (made with essence) gives better yields."
+			]
+			icon: "mysticalagriculture:inferium_seeds"
+			id: "5A1034725E8CDA05"
+			rewards: [
+				{
+					count: 16
+					id: "32A71F90990AD35B"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+			]
+			subtitle: "Grow essence"
+			tasks: [
+				{
+					count: 4L
+					id: "5826EA352CFF94E1"
+					item: "mysticalagriculture:inferium_seeds"
+					type: "item"
+				}
+			]
+			title: "Inferium Seeds"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"5A1034725E8CDA05"
+			]
+			description: [
+				"Build an &eInfusion Altar&r with eight &eInfusion Pedestals&r around it. Put a seed base in the altar and ingredients on the pedestals, then right-click the altar with a &eWand&r to craft resource seeds."
+			]
+			id: "4C7A37456100D284"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1284E23F809BD4B3"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Make resource seeds"
+			tasks: [
+				{
+					id: "2AFE97869C3EA709"
+					item: "mysticalagriculture:infusion_altar"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2095C0B58BAC8C21"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+			]
+			title: "Infusion Altar"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4C7A37456100D284"
+			]
+			description: [
+				"Craft your first &eresource seed&r. Coal is an easy start. Higher-tier seeds need higher-tier essence, and some need a special block (a crux) under the farmland."
+			]
+			icon: "mysticalagriculture:coal_seeds"
+			id: "6ADB5D9D5BD3464D"
+			rewards: [
+				{
+					id: "2D440E21C6293584"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Coal on a stalk"
+			tasks: [
+				{
+					id: "1CF14AB1FA0D4D4E"
+					item: "mysticalagriculture:coal_seeds"
+					type: "item"
+				}
+			]
+			title: "Growing Resources"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6ADB5D9D5BD3464D"
+				"0CDB1E8BD2DA8555"
+			]
+			description: [
+				"&eIron Seeds&r: never mine for iron again."
+			]
+			icon: "mysticalagriculture:iron_seeds"
+			id: "27EE0DFB0E757DD5"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7E5BD89EE80E85E5"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Literally"
+			tasks: [
+				{
+					id: "58DD02411C602AEE"
+					item: "mysticalagriculture:iron_seeds"
+					type: "item"
+				}
+			]
+			title: "Iron Farm"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3732B9FBDD8C5171"
+			]
+			description: [
+				"Upgrade inferium into &ePrudentium Essence&r with the Infusion Crystal."
+			]
+			id: "7BD293FDA5888ECA"
+			rewards: [
+				{
+					id: "22F0FEF30AC7C981"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Tier 2"
+			tasks: [
+				{
+					count: 8L
+					id: "0127D02887C37A1E"
+					item: "mysticalagriculture:prudentium_essence"
+					type: "item"
+				}
+			]
+			title: "Prudentium"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7BD293FDA5888ECA"
+			]
+			description: [
+				"&eTertium Essence&r: needed for many common metal seeds."
+			]
+			id: "0CDB1E8BD2DA8555"
+			rewards: [
+				{
+					id: "423C59B9E641B29C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Tier 3"
+			tasks: [
+				{
+					count: 8L
+					id: "7CA56BA81FB21449"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+			]
+			title: "Tertium"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0CDB1E8BD2DA8555"
+			]
+			description: [
+				"&eImperium Essence&r unlocks seeds for rarer things like diamonds."
+			]
+			id: "23B7AA71DCB2AFB1"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7DE464623F83EA39"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Tier 4"
+			tasks: [
+				{
+					count: 8L
+					id: "281996554B55F284"
+					item: "mysticalagriculture:imperium_essence"
+					type: "item"
+				}
+			]
+			title: "Imperium"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"23B7AA71DCB2AFB1"
+			]
+			description: [
+				"&eSupremium Essence&r: the top of the regular tiers. Supremium gear is excellent."
+			]
+			id: "7A2EBE0C5D3145C4"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "737557F171105698"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "3D26DFAD9001FF16"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Tier 5"
+			tasks: [
+				{
+					count: 8L
+					id: "57000B6B4FB08C22"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+			]
+			title: "Supremium"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7A2EBE0C5D3145C4"
+			]
+			description: [
+				"The &eAwakening Altar&r, with its pedestals and essence vessels, creates &eAwakened Supremium&r for the very best gear."
+			]
+			icon: "mysticalagriculture:awakening_altar"
+			id: "6500AF21167244D3"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "27FFED98B8BEB985"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+			]
+			subtitle: "Awakened Supremium"
+			tasks: [
+				{
+					id: "2602E0108603B4FE"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+				{
+					id: "09D22B4AF44C1E9A"
+					item: "mysticalagriculture:awakened_supremium_ingot"
+					type: "item"
+				}
+			]
+			title: "Awakening"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7A2EBE0C5D3145C4"
+			]
+			description: [
+				"&eMystical Agradditions&r adds a sixth tier, &eInsanium&r, plus seeds for things like nether stars and dragon eggs (each with its own crux)."
+			]
+			icon: "mysticalagradditions:insanium_essence"
+			id: "1DE98EE746800985"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "48327F2F0543307F"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+			]
+			subtitle: "Mystical Agradditions"
+			tasks: [
+				{
+					count: 4L
+					id: "5D652F3E7A557A76"
+					item: "mysticalagradditions:insanium_essence"
+					type: "item"
+				}
+			]
+			title: "Insanium"
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"34AD153562FF4C0C"
+			]
+			description: [
+				"A &eWatering Can&r speeds up crops while you hold right-click. &eGrowth Accelerators&r under farmland make plants above them grow faster, forever."
+			]
+			icon: "mysticalagriculture:watering_can"
+			id: "677958DA0557468F"
+			rewards: [
+				{
+					id: "1A2ECC0CAEF5B8C4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Watering can and accelerators"
+			tasks: [
+				{
+					id: "5316E7476C9B7229"
+					item: "mysticalagriculture:watering_can"
+					type: "item"
+				}
+				{
+					id: "7D2830BCF21D781B"
+					item: "mysticalagriculture:inferium_growth_accelerator"
+					type: "item"
+				}
+			]
+			title: "Gardening Tools"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"677958DA0557468F"
+			]
+			description: [
+				"Mob seeds (zombie, skeleton, blaze...) need &esouls&r. Kill mobs with a &eSoul Jar&r in your inventory to collect them; a &eSoulium Dagger&r gathers extra."
+			]
+			icon: "mysticalagriculture:soul_jar"
+			id: "58BC77EB4EBEB359"
+			rewards: [
+				{
+					id: "1A222DC7303760B4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Mob seeds"
+			tasks: [
+				{
+					id: "2F688BF760895B4F"
+					item: "mysticalagriculture:soul_jar"
+					type: "item"
+				}
+				{
+					id: "3DC82B44FF2ABCB4"
+					item: "mysticalagriculture:soulium_dagger"
+					type: "item"
+				}
+			]
+			title: "Soul Collector"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"7BD293FDA5888ECA"
+			]
+			description: [
+				"At a &eTinkering Table&r you can add &eaugments&r to essence tools and armor: night vision, speed, step assist, flight and more."
+			]
+			icon: "mysticalagriculture:tinkering_table"
+			id: "19DA618549A22F89"
+			optional: true
+			rewards: [
+				{
+					id: "57CDB2DA9F890E00"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Upgrade your gear"
+			tasks: [
+				{
+					id: "03FFE342047E1407"
+					item: "mysticalagriculture:tinkering_table"
+					type: "item"
+				}
+			]
+			title: "Augments"
+			x: 4.0d
+			y: 4.5d
+		}
+	]
+	subtitle: [
+		"Hexerei and Mystical Agriculture"
+	]
+	title: "Witchcraft \\& Seeds"
+}

@@ -1,0 +1,857 @@
+{
+	autofocus_id: "296538DBC508B316"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gear"
+	group: "3B5C83FCB565F8F8"
+	icon: "minecraft:diamond_sword"
+	id: "4222F8150EC41715"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"6B4C3C6E412757D3"
+			]
+			description: [
+				"Adventuring is more fun when you are well equipped. This chapter covers enchanting with &5Apotheosis&r, loot with affixes and gems, special armor, and handy &eArtifacts&r."
+			]
+			icon: "minecraft:iron_chestplate"
+			id: "296538DBC508B316"
+			rewards: [
+				{
+					count: 8
+					id: "214FEB9B05A7487E"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Ready for anything"
+			tasks: [
+				{
+					id: "66B4B0627A42769F"
+					title: "Suit up"
+					type: "checkmark"
+				}
+			]
+			title: "Gearing Up"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"39697848DD8C29F3"
+				"03417D0A5DCE5B72"
+				"51939235CF4668FE"
+				"2EF5ECB32341FF9C"
+			]
+			description: [
+				"Top-tier enchantments, mythic loot and a pocketful of artifacts. Monsters should be afraid of you now."
+			]
+			icon: "minecraft:netherite_chestplate"
+			id: "7676AFA02B14F6BE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C5A3B3E6D8D83A9"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+				{
+					id: "29294214E22BD4AE"
+					type: "xp_levels"
+					xp_levels: 25
+				}
+			]
+			shape: "gear"
+			size: 1.75d
+			subtitle: "Armed to the teeth"
+			tasks: [
+				{
+					id: "2CCACD9718B04FC7"
+					title: "Nothing can stop me"
+					type: "checkmark"
+				}
+			]
+			title: "Legendary Hero"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"296538DBC508B316"
+			]
+			description: [
+				"&5Apotheosis&r reworks enchanting. Bookshelves now give three stats: &eEterna&r (max level), &eQuanta&r (randomness) and &eArcana&r (more and rarer enchantments). The table shows your stats, and JEI shows what each shelf adds."
+			]
+			icon: "minecraft:enchanting_table"
+			id: "19AB70BF08172E88"
+			rewards: [
+				{
+					count: 16
+					id: "35C2AA4F980CEA0B"
+					item: "minecraft:lapis_lazuli"
+					type: "item"
+				}
+			]
+			subtitle: "Apotheosis enchanting"
+			tasks: [
+				{
+					advancement: "apotheosis:enchanting/30ench"
+					criterion: ""
+					icon: "minecraft:enchanting_table"
+					id: "13E8E4697A6F7B0D"
+					title: "Enchant an item at level 30"
+					type: "advancement"
+				}
+			]
+			title: "The Secrets of Enchanting"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"19AB70BF08172E88"
+			]
+			description: [
+				"Better shelves mean higher levels. The &cHellshelf&r is made with Nether materials, the &bSeashelf&r with ocean ones."
+			]
+			icon: "apotheosis:hellshelf"
+			id: "04B6990BDC40FA3C"
+			rewards: [
+				{
+					id: "20E9FE1497773465"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Hellshelf and Seashelf"
+			tasks: [
+				{
+					id: "3C3D59B5DF041FB2"
+					item: "apotheosis:hellshelf"
+					type: "item"
+				}
+				{
+					id: "68EF65133335F5DE"
+					item: "apotheosis:seashelf"
+					type: "item"
+				}
+			]
+			title: "Shelves from Hell"
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"04B6990BDC40FA3C"
+			]
+			description: [
+				"Infuse your shelves (enchant them in the table!) to push past level 30. Enchant something at level 60."
+			]
+			icon: "apotheosis:infused_hellshelf"
+			id: "01D1E0908AC798A6"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "77D9A8B5370F451C"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Level 60"
+			tasks: [
+				{
+					advancement: "apotheosis:enchanting/60ench"
+					criterion: ""
+					icon: "apotheosis:infused_hellshelf"
+					id: "422B2A33A48CB69B"
+					title: "Enchant at level 60"
+					type: "advancement"
+				}
+			]
+			title: "Mastering Hell and Sea"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"01D1E0908AC798A6"
+			]
+			description: [
+				"The &eDeepshelf&r reaches even higher. Activate a Dormant Deepshelf and enchant at level 80."
+			]
+			icon: "apotheosis:deepshelf"
+			id: "39697848DD8C29F3"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6344BDA042936E94"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Level 80"
+			tasks: [
+				{
+					advancement: "apotheosis:enchanting/80ench"
+					criterion: ""
+					icon: "apotheosis:deepshelf"
+					id: "119D8213B131A715"
+					title: "Enchant at level 80"
+					type: "advancement"
+				}
+			]
+			title: "From the Depths"
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"39697848DD8C29F3"
+			]
+			description: [
+				"The &eEndshelf&r needs Infused Dragon's Breath. With the best shelves you can enchant at level 100!"
+			]
+			icon: "apotheosis:draconic_endshelf"
+			id: "73AC426CA1588571"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "561D15A582EEAFDD"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+			]
+			subtitle: "Level 100"
+			tasks: [
+				{
+					advancement: "apotheosis:enchanting/100ench"
+					criterion: ""
+					icon: "apotheosis:draconic_endshelf"
+					id: "02C4E978059311CA"
+					title: "Enchant at level 100"
+					type: "advancement"
+				}
+			]
+			title: "Draconic Enchanting"
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"01D1E0908AC798A6"
+			]
+			description: [
+				"The &eEnchantment Library&r stores enchantments from books, so you can pull out exactly the book you want later."
+			]
+			icon: "apotheosis:library"
+			id: "68A61F50B2B1B8E7"
+			optional: true
+			rewards: [
+				{
+					id: "0E3C6F18F84AE00A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Store your books"
+			tasks: [
+				{
+					id: "0BCFE8DD28EFC85A"
+					item: "apotheosis:library"
+					type: "item"
+				}
+			]
+			title: "Enchantment Library"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"19AB70BF08172E88"
+			]
+			description: [
+				"The &eEnchanting Infuser&r lets you choose exactly which enchantments you want, for a price in levels. The &eAdvanced&r version can also modify, remove and repair."
+			]
+			icon: "enchantinginfuser:enchanting_infuser"
+			id: "5E835F6BADB26415"
+			rewards: [
+				{
+					id: "5A40476CD28BD222"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Enchanting Infuser"
+			tasks: [
+				{
+					id: "0E4A5688FE103AAA"
+					item: "enchantinginfuser:enchanting_infuser"
+					type: "item"
+				}
+			]
+			title: "Pick and Choose"
+			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5E835F6BADB26415"
+			]
+			description: [
+				"Choose, modify and remove enchantments, and repair your gear with levels."
+			]
+			icon: "enchantinginfuser:advanced_enchanting_infuser"
+			id: "6E015BA8EE4A8900"
+			optional: true
+			rewards: [
+				{
+					id: "111393FD2FB3BEC8"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Advanced Enchanting Infuser"
+			tasks: [
+				{
+					id: "002E5AEDEF92AD7F"
+					item: "enchantinginfuser:advanced_enchanting_infuser"
+					type: "item"
+				}
+			]
+			title: "Fine Tuning"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"296538DBC508B316"
+			]
+			description: [
+				"Monsters and chests can drop gear with &eaffixes&r: bonus stats and special powers, sorted by rarity."
+			]
+			icon: "apotheosis:common_material"
+			id: "6D661B410E72402E"
+			rewards: [
+				{
+					id: "5C5F6BDE499C3246"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Apothic affixes"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/root"
+					criterion: ""
+					icon: "minecraft:iron_sword"
+					id: "28BE7803AFF36C56"
+					title: "Find an item with an affix"
+					type: "advancement"
+				}
+			]
+			title: "Loot!"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6D661B410E72402E"
+			]
+			description: [
+				"Break unwanted affix gear down at a &eSalvaging Table&r for rarity materials."
+			]
+			icon: "apotheosis:salvaging_table"
+			id: "24A078BBEB8EA7BB"
+			rewards: [
+				{
+					id: "78A865A5BEDCDC01"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Salvaging Table"
+			tasks: [
+				{
+					id: "3F2837C2DEC2DC1E"
+					item: "apotheosis:salvaging_table"
+					type: "item"
+				}
+			]
+			title: "Waste Not"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"24A078BBEB8EA7BB"
+			]
+			description: [
+				"Use rarity materials at a &eReforging Table&r to reroll an item's affixes, or raise its rarity."
+			]
+			icon: "apotheosis:reforging_table"
+			id: "2EAC11995D25380F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "63CE5DFB91FC99DB"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Reforging Table"
+			tasks: [
+				{
+					id: "0804270D710C343F"
+					item: "apotheosis:reforging_table"
+					type: "item"
+				}
+			]
+			title: "Reforged"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2EAC11995D25380F"
+			]
+			description: [
+				"Get your hands on a &9Rare&r affix item, then an &5Epic&r one."
+			]
+			icon: "apotheosis:rare_material"
+			id: "0A14375C11EB1F9D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "58298CD8AB227DC0"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Rare and epic loot"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/rare"
+					criterion: ""
+					icon: "apotheosis:rare_material"
+					id: "40F80296C24F1603"
+					title: "Rare affix item"
+					type: "advancement"
+				}
+				{
+					advancement: "apotheosis:affix/epic"
+					criterion: ""
+					icon: "apotheosis:epic_material"
+					id: "5D975BADCFF0A06D"
+					title: "Epic affix item"
+					type: "advancement"
+				}
+			]
+			title: "Rare Find"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0A14375C11EB1F9D"
+			]
+			description: [
+				"&6Mythic&r loot is extremely rare and extremely powerful."
+			]
+			icon: "apotheosis:mythic_material"
+			id: "03417D0A5DCE5B72"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B183369B271D585"
+					table_id: 2893836879149437615L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "The best of the best"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/mythic"
+					criterion: ""
+					icon: "apotheosis:mythic_material"
+					id: "5544804C0F94DAB2"
+					title: "Mythic affix item"
+					type: "advancement"
+				}
+			]
+			title: "Mythic"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"6D661B410E72402E"
+			]
+			description: [
+				"&eGems&r drop from monsters. Put them into gear with &esockets&r for extra bonuses. A &eSigil of Socketing&r adds a socket."
+			]
+			icon: "apotheosis:gem"
+			id: "3126E15E5926F2A1"
+			rewards: [
+				{
+					id: "6358D5CA38F72500"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Gems and sockets"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/gem"
+					criterion: ""
+					icon: "apotheosis:gem"
+					id: "6D9714446F64554D"
+					title: "Find a gem"
+					type: "advancement"
+				}
+				{
+					advancement: "apotheosis:affix/socket"
+					criterion: ""
+					icon: "apotheosis:sigil_of_socketing"
+					id: "1BA1D941A26CEA6E"
+					title: "Socket a gem"
+					type: "advancement"
+				}
+			]
+			title: "Shiny Rocks"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3126E15E5926F2A1"
+			]
+			description: [
+				"The &eGem Cutting Table&r uses gem dust and rarity materials to upgrade gems."
+			]
+			icon: "apotheosis:gem_cutting_table"
+			id: "4B325EEE130E561A"
+			optional: true
+			rewards: [
+				{
+					id: "3AF82C8ADD1AE6A4"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Upgrade your gems"
+			tasks: [
+				{
+					id: "1699DFE1EF2474CB"
+					item: "apotheosis:gem_cutting_table"
+					type: "item"
+				}
+			]
+			title: "Gem Cutter"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0A14375C11EB1F9D"
+			]
+			description: [
+				"Sometimes a monster spawns as a &cboss&r: tougher, decked out in affix gear and ready to drop it. Defeat one!"
+			]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "6199183E474D9A43"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "708A063945A4CC43"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Apothic bosses"
+			tasks: [
+				{
+					advancement: "apotheosis:affix/boss"
+					criterion: ""
+					icon: "minecraft:wither_skeleton_skull"
+					id: "20C298EE58F36DC7"
+					title: "Defeat a boss"
+					type: "advancement"
+				}
+			]
+			title: "Boss Fight"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"296538DBC508B316"
+			]
+			description: [
+				"&eImmersive Armors&r adds armor sets with special perks: bone, wooden, slime, heavy, warrior, robe, steampunk, prismarine, wither and divine. Craft any piece."
+			]
+			icon: "immersive_armors:warrior_chestplate"
+			id: "7F97A31BA1FFF145"
+			rewards: [
+				{
+					id: "70BD63A858605067"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Immersive Armors"
+			tasks: [
+				{
+					icon: "immersive_armors:warrior_chestplate"
+					id: "0D6899DA91C7578F"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "immersive_armors:armor"
+						}
+					}
+					title: "Any Immersive Armors piece"
+					type: "item"
+				}
+			]
+			title: "Dress for Success"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"7F97A31BA1FFF145"
+			]
+			description: [
+				"&eDivine&r armor can deflect a hit once a minute."
+			]
+			icon: "immersive_armors:divine_chestplate"
+			id: "7E170C1A895576F2"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D2C9BE00BB48399"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			subtitle: "Divine armor"
+			tasks: [
+				{
+					id: "6219557E2E944E36"
+					item: "immersive_armors:divine_chestplate"
+					type: "item"
+				}
+			]
+			title: "Divine Protection"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"296538DBC508B316"
+			]
+			description: [
+				"Dig deep in the Nether for &eAncient Debris&r and make netherite."
+			]
+			icon: "minecraft:netherite_ingot"
+			id: "19AFA57DDAD8CB34"
+			rewards: [
+				{
+					id: "21C795716CF686D2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			subtitle: "Netherite"
+			tasks: [
+				{
+					id: "59DEA24FD4275F78"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			title: "Ancient Debris"
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"19AFA57DDAD8CB34"
+			]
+			description: [
+				"&eAdvanced Netherite&r upgrades netherite with iron, gold, emerald or diamond for better tools and armor with extra perks."
+			]
+			icon: "advancednetherite:netherite_diamond_ingot"
+			id: "51939235CF4668FE"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1FAB3C572E1C1670"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Advanced Netherite"
+			tasks: [
+				{
+					id: "5B2B26DB7A28C8F8"
+					item: "advancednetherite:netherite_iron_ingot"
+					type: "item"
+				}
+			]
+			title: "Even Better Netherite"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"296538DBC508B316"
+			]
+			description: [
+				"&eArtifacts&r are magical trinkets hidden in chests and dungeons: flippers, running shoes, a cloud in a bottle and many more. Wear them in your accessory slots."
+			]
+			icon: "artifacts:flippers"
+			id: "362329CB887FF457"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "216233724E5D278A"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Artifacts"
+			tasks: [
+				{
+					advancement: "artifacts:amateur_archaeologist"
+					criterion: ""
+					icon: "artifacts:flippers"
+					id: "38193D336860EC34"
+					title: "Find an artifact"
+					type: "advancement"
+				}
+			]
+			title: "Treasure Hunter"
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"362329CB887FF457"
+			]
+			description: [
+				"Not every chest is a chest. Some are &cMimics&r! Defeat one for a chance at an artifact."
+			]
+			icon: "artifacts:mimic_spawn_egg"
+			id: "0DD8C0564E96829E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "131A36FE7477B28B"
+					table_id: 8760363617949925918L
+					type: "loot"
+				}
+			]
+			subtitle: "Watch your fingers"
+			tasks: [
+				{
+					advancement: "artifacts:chest_slayer"
+					criterion: ""
+					icon: "artifacts:mimic_spawn_egg"
+					id: "525D93DED110FE67"
+					title: "Kill a mimic"
+					type: "advancement"
+				}
+			]
+			title: "Chest Slayer"
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"0DD8C0564E96829E"
+			]
+			description: [
+				"Collect any three artifacts. Which one is your favourite?"
+			]
+			icon: "artifacts:cloud_in_a_bottle"
+			id: "2EF5ECB32341FF9C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6E88058A3607EB0A"
+					table_id: 5557977682739783447L
+					type: "loot"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Three trinkets"
+			tasks: [
+				{
+					count: 3L
+					icon: "artifacts:cloud_in_a_bottle"
+					id: "684B68AD9A61C4B2"
+					item: {
+						Count: 1b
+						id: "itemfilters:tag"
+						tag: {
+							value: "artifacts:artifacts"
+						}
+					}
+					title: "Any 3 artifacts"
+					type: "item"
+				}
+			]
+			title: "Collector"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"2EF5ECB32341FF9C"
+			]
+			description: [
+				"Some artifacts are edible. Have a bite."
+			]
+			icon: "artifacts:eternal_steak"
+			id: "7BF89E93A16D9BF9"
+			optional: true
+			rewards: [
+				{
+					id: "43718344FF8500EA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Wait, you can eat that?"
+			tasks: [
+				{
+					advancement: "artifacts:adventurous_eater"
+					criterion: ""
+					icon: "artifacts:eternal_steak"
+					id: "34C3E72398AA1B67"
+					title: "Eat an artifact"
+					type: "advancement"
+				}
+			]
+			title: "Adventurous Eater"
+			x: 6.0d
+			y: 6.0d
+		}
+	]
+	subtitle: [
+		"Enchanting, loot, armor and trinkets"
+	]
+	title: "Gearing Up"
+}
